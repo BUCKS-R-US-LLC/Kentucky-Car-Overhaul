@@ -1768,6 +1768,11 @@ addEntry("SC_FordCrownVictoria85", Std, { Commuter, Drinker, Smoker })
 addEntry("SC_FordCrownVictoria85_Taxi", Std, nil)
 addEntry("SC_FordCrownVictoria92", Std, { Commuter, Drinker, Smoker })
 addEntry("SC_ChevroletCaprice85", Std, { Commuter, Drinker, Groceries, Smoker })
+addEntry("SC_ChevroletCaprice85SmashedFront", Std, { Commuter, Drinker, Groceries, Smoker })
+addEntry("SC_ChevroletCaprice85SmashedRear", Std, { Commuter, Drinker, Groceries, Smoker })
+addEntry("SC_ChevroletCaprice85SmashedLeft", Std, { Commuter, Drinker, Groceries, Smoker })
+addEntry("SC_ChevroletCaprice85SmashedRight", Std, { Commuter, Drinker, Groceries, Smoker })
+addEntry("SC_ChevroletCaprice85SmashedRoof", Std, { Commuter, Drinker, Groceries, Smoker })
 addEntry("SC_FordTaurus",        Std, { Commuter, Groceries, Drinker, Nurse })
 
 -- Wagons / vans
