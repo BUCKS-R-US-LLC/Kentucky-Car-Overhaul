@@ -831,7 +831,7 @@ module Base
             category = SCUCKaccessories,
             itemType = SCKCO.M35TarpSC,
             parent = M35A2TarpFrame,
-            area = M35A2TarpFrame,
+            area = TruckBed,
         }
 
         part M35A2TarpFrame
@@ -845,12 +845,12 @@ module Base
 
             table install
             {
-                requireUninstalled - M35A2Tarp,
+                requireUninstalled = M35A2Tarp,
             }
 
             table uninstall
             {
-                requireUninstalled - M35A2Tarp,
+                requireUninstalled = M35A2Tarp,
             }
 
             lua
