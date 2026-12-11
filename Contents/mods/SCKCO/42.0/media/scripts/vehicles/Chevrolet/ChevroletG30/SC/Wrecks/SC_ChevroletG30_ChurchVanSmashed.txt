@@ -1,0 +1,5868 @@
+module Base
+{
+	model SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedFront|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedFront|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedFront|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|RearSeat_obj,
+		shader = vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedFront|RearDoorWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|SlideDoorWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|SlideDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = SlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,        
+		static = FALSE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedFront
+	{
+		mesh = vehicles/Wrecks/SportsVAN_Vehicle_G30VanNormal_SC_SmashedFront,
+		texture = Vehicles/ChevroletG30/ChevyVan,
+		
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|HoodArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|RearLeftWindowArmor_obj,
+		   
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+        static = TRUE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|MiddleRightWindowArmor_obj,
+		
+        static = TRUE,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|MiddleLeftWindowArmor_obj,
+		
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedFront|WindshieldArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletG30_ChurchVanSmashedFront
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedFront,
+			scale = 0.5900,
+			offset = 0.0000 0.1864 0.0339,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Canaan,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30MtZion,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Northeast,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30ParishBus,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_mask,
+		textureLights = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_lights,
+		textureDamage1Shell = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage1,
+		textureDamage2Shell= Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage2,
+		textureDamage1Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+		textureDamage2Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+
+		sound
+		{
+			engine = VehicleEngineVan,
+			engineStart = VehicleEngineVan,
+			engineTurnOff = VehicleEngineVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailVan,
+		}
+
+		extents = 3.3220 3.0847 7.4318,
+		mass = 600,
+		physicsChassisShape = 3.3220 3.0847 7.4318,
+		centerOfMassOffset = 0.0000 1.5593 -1.2332,
+		shadowExtents = 3.3295 7.4325,
+		shadowOffset = -0.0042 -1.2408,
+		maxSpeed = 60f,
+		engineForce = 5500,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 2.0f,
+		frontEndHealth = 1700,
+		rearEndHealth = 1300,
+		seats = 6,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2266 0.0847 1.3889,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.3035 0.0847 1.6054,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2712 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2712 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat6,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8136 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7458 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8983 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.1525 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0759 3.6860 3.3220 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.4240 0.7541 1.1186 1.1186,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.4237 0.7671 1.1186 1.1186,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = -2.4237 -0.7627 1.1186 1.1186,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -2.4237 -0.7627 1.1186 1.1186,
+		}
+
+		area GasTank
+		{
+			xywh = 2.3729 -3.9322 1.0169 0.5763,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.5934 1.3728 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6865 1.7009 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6610 -3.0169 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6610 -3.0169 0.0000 0.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0000 -5.5932 3.3220 1.0169,
+		}
+
+		template = G30SportLogo,
+		template = G30SeatsAttachments,
+		template = Seat/part/SeatFrontLeft,
+		template = Seat/part/SeatFrontRight,
+		template = Seat/part/SeatRearLeft,
+		template = Seat/part/SeatRearRight,
+		template = GloveBox,
+		template = Trunk/part/TruckBed,
+		template = GasTank,
+		template = Battery,
+		template = Engine,
+		template = Muffler,
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedFront,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30RearDoorsSC,
+		}
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedFront,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedFront,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedFront,
+			}
+		}
+
+		part SeatRearRight
+		{
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyG30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearRight,
+		template = Window/part/WindowRearLeft,
+
+		part TruckBed
+		{
+			container
+			{
+				capacity = 100,
+				conditionAffectsCapacity = FALSE,
+				test = Vehicles.ContainerAccess.BackOfTruck,
+			}
+		}
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowMiddleLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowML
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedFront,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatMiddleLeft,
+		}
+
+		part WindowMiddleRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedFront,
+			}
+			
+			parent = DoorRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearRight,
+		}
+
+		part WindowRearRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedFront,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part WindowRearLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedFront,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part SCArmorRearRightWindow
+        {
+            model Default { file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedFront, }
+			
+			parent = DoorRearRight,
+            itemType = SCKCO.ChevyG30WindowArmorSC2,
+        }
+
+		template = Tire,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Suspension,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Radio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.4576 -1.2163,
+			extents = 3.3220 2.8983 7.4148,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.3390 -4.9661,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0701 0.3390 2.4160,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part G30SportLogo
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedFront,
+			}
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRear|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRear|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRear|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|RearSeat_obj,
+		shader = vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRear|RearDoorWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|SlideDoorWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|SlideDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = SlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,        
+		static = FALSE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedRear
+	{
+		mesh = vehicles/Wrecks/SportsVAN_Vehicle_G30VanNormal_SC_SmashedRear,
+		texture = Vehicles/ChevroletG30/ChevyVan,
+		
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|HoodArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|RearLeftWindowArmor_obj,
+		   
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+        static = TRUE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|MiddleRightWindowArmor_obj,
+		
+        static = TRUE,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|MiddleLeftWindowArmor_obj,
+		
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRear|WindshieldArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletG30_ChurchVanSmashedRear
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedRear,
+			scale = 0.5900,
+			offset = 0.0000 0.1864 0.0339,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Canaan,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30MtZion,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Northeast,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30ParishBus,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_mask,
+		textureLights = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_lights,
+		textureDamage1Shell = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage1,
+		textureDamage2Shell= Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage2,
+		textureDamage1Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+		textureDamage2Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+
+		sound
+		{
+			engine = VehicleEngineVan,
+			engineStart = VehicleEngineVan,
+			engineTurnOff = VehicleEngineVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailVan,
+		}
+
+		extents = 3.3220 3.0847 7.5318,
+		mass = 600,
+		physicsChassisShape = 3.3220 3.0847 7.5318,
+		centerOfMassOffset = 0.0000 1.5593 -0.4099,
+		shadowExtents = 3.3295 7.5325,
+		shadowOffset = -0.0042 -0.4175,
+		maxSpeed = 60f,
+		engineForce = 5500,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 2.0f,
+		frontEndHealth = 1700,
+		rearEndHealth = 1300,
+		seats = 6,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2712 0.0847 1.9322,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2712 0.0847 1.9153,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2713 0.0847 -2.9679,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2634 0.0847 -2.9007,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat6,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8136 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7458 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8983 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.1525 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 4.5593 3.3220 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.4237 0.7797 1.1186 1.1186,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.4237 0.7797 1.1186 1.1186,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = -2.4237 -0.7627 1.1186 1.1186,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -2.4237 -0.7627 1.1186 1.1186,
+		}
+
+		area GasTank
+		{
+			xywh = 2.4201 -3.5698 1.0169 0.5763,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6610 2.0000 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6610 2.0000 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6625 -2.9291 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6542 -2.8541 0.0000 0.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0726 -4.8199 3.3220 1.0169,
+		}
+
+		template = G30SportLogo,
+		template = G30SeatsAttachments,
+		template = Seat/part/SeatFrontLeft,
+		template = Seat/part/SeatFrontRight,
+		template = Seat/part/SeatRearLeft,
+		template = Seat/part/SeatRearRight,
+		template = GloveBox,
+		template = Trunk/part/TruckBed,
+		template = GasTank,
+		template = Battery,
+		template = Engine,
+		template = Muffler,
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedRear,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30RearDoorsSC,
+		}
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedRear,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedRear,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedRear,
+			}
+		}
+
+		part SeatRearRight
+		{
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyG30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearRight,
+		template = Window/part/WindowRearLeft,
+
+		part TruckBed
+		{
+			container
+			{
+				capacity = 100,
+				conditionAffectsCapacity = FALSE,
+				test = Vehicles.ContainerAccess.BackOfTruck,
+			}
+		}
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowMiddleLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowML
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedRear,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatMiddleLeft,
+		}
+
+		part WindowMiddleRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedRear,
+			}
+			
+			parent = DoorRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearRight,
+		}
+
+		part WindowRearRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedRear,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part WindowRearLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedRear,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part SCArmorRearRightWindow
+        {
+            model Default { file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRear, }
+			
+			parent = DoorRearRight,
+            itemType = SCKCO.ChevyG30WindowArmorSC2,
+        }
+
+		template = Tire,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Suspension,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Radio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.4576 -0.3930,
+			extents = 3.3220 2.8983 7.5148,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0726 0.3390 -4.1928,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.3390 3.2881,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part G30SportLogo
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedRear,
+			}
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedLeft|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedLeft|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedLeft|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|RearSeat_obj,
+		shader = vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedLeft|RearDoorWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|SlideDoorWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|SlideDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = SlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,        
+		static = FALSE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/SportsVAN_Vehicle_G30VanNormal_SC_SmashedLeft,
+		texture = Vehicles/ChevroletG30/ChevyVan,
+		
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|HoodArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|RearLeftWindowArmor_obj,
+		   
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+        static = TRUE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|MiddleRightWindowArmor_obj,
+		
+        static = TRUE,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|MiddleLeftWindowArmor_obj,
+		
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedLeft|WindshieldArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletG30_ChurchVanSmashedLeft
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedLeft,
+			scale = 0.5900,
+			offset = 0.0000 0.1864 0.0339,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Canaan,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30MtZion,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Northeast,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30ParishBus,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_mask,
+		textureLights = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_lights,
+		textureDamage1Shell = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage1,
+		textureDamage2Shell= Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage2,
+		textureDamage1Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+		textureDamage2Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+
+		sound
+		{
+			engine = VehicleEngineVan,
+			engineStart = VehicleEngineVan,
+			engineTurnOff = VehicleEngineVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailVan,
+		}
+
+		extents = 3.3220 3.0847 8.3051,
+		mass = 600,
+		physicsChassisShape = 3.3220 3.0847 8.3051,
+		centerOfMassOffset = 0.0000 1.5593 -0.7966,
+		shadowExtents = 3.3295 8.3058,
+		shadowOffset = -0.0042 -0.8042,
+		maxSpeed = 60f,
+		engineForce = 5500,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 2.0f,
+		frontEndHealth = 1700,
+		rearEndHealth = 1300,
+		seats = 6,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2224 0.0847 1.9322,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.3189 0.0847 1.9153,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2316 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.3105 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat6,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8136 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7458 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8983 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.1525 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0189 4.5593 3.3220 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.2587 0.7807 1.1186 1.1186,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.4964 0.7797 1.1186 1.1186,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = -2.5068 -0.7627 1.1186 1.1186,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -2.5068 -0.7627 1.1186 1.1186,
+		}
+
+		area GasTank
+		{
+			xywh = 2.3504 -3.9322 1.0169 0.5763,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6138 2.0000 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.7067 2.0000 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6196 -3.0169 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.7019 -3.0169 0.0000 0.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0094 -5.5932 3.3220 1.0169,
+		}
+
+		template = G30SportLogo,
+		template = G30SeatsAttachments,
+		template = Seat/part/SeatFrontLeft,
+		template = Seat/part/SeatFrontRight,
+		template = Seat/part/SeatRearLeft,
+		template = Seat/part/SeatRearRight,
+		template = GloveBox,
+		template = Trunk/part/TruckBed,
+		template = GasTank,
+		template = Battery,
+		template = Engine,
+		template = Muffler,
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedLeft,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30RearDoorsSC,
+		}
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedLeft,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedLeft,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedLeft,
+			}
+		}
+
+		part SeatRearRight
+		{
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyG30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearRight,
+		template = Window/part/WindowRearLeft,
+
+		part TruckBed
+		{
+			container
+			{
+				capacity = 100,
+				conditionAffectsCapacity = FALSE,
+				test = Vehicles.ContainerAccess.BackOfTruck,
+			}
+		}
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowMiddleLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowML
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedLeft,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatMiddleLeft,
+		}
+
+		part WindowMiddleRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedLeft,
+			}
+			
+			parent = DoorRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearRight,
+		}
+
+		part WindowRearRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedLeft,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part WindowRearLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedLeft,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part SCArmorRearRightWindow
+        {
+            model Default { file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedLeft, }
+			
+			parent = DoorRearRight,
+            itemType = SCKCO.ChevyG30WindowArmorSC2,
+        }
+
+		template = Tire,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Suspension,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Radio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.4576 -0.7797,
+			extents = 3.3220 2.8983 8.2881,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0094 0.3390 -4.9661,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0199 0.3390 3.2881,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part G30SportLogo
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedLeft,
+			}
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRight|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRight|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRight|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|RearSeat_obj,
+		shader = vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRight|RearDoorWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|SlideDoorWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|SlideDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = SlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,        
+		static = FALSE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedRight
+	{
+		mesh = vehicles/Wrecks/SportsVAN_Vehicle_G30VanNormal_SC_SmashedRight,
+		texture = Vehicles/ChevroletG30/ChevyVan,
+		
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|HoodArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|RearLeftWindowArmor_obj,
+		   
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+        static = TRUE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|MiddleRightWindowArmor_obj,
+		
+        static = TRUE,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|MiddleLeftWindowArmor_obj,
+		
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRight|WindshieldArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletG30_ChurchVanSmashedRight
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedRight,
+			scale = 0.5900,
+			offset = 0.0000 0.1864 0.0339,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Canaan,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30MtZion,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Northeast,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30ParishBus,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_mask,
+		textureLights = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_lights,
+		textureDamage1Shell = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage1,
+		textureDamage2Shell= Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage2,
+		textureDamage1Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+		textureDamage2Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+
+		sound
+		{
+			engine = VehicleEngineVan,
+			engineStart = VehicleEngineVan,
+			engineTurnOff = VehicleEngineVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailVan,
+		}
+
+		extents = 3.3220 3.0847 8.3051,
+		mass = 600,
+		physicsChassisShape = 3.3220 3.0847 8.3051,
+		centerOfMassOffset = 0.0000 1.5593 -0.7966,
+		shadowExtents = 3.3295 8.3058,
+		shadowOffset = -0.0042 -0.8042,
+		maxSpeed = 60f,
+		engineForce = 5500,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 2.0f,
+		frontEndHealth = 1700,
+		rearEndHealth = 1300,
+		seats = 6,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2992 0.0847 1.9322,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2429 0.0847 1.9153,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.3312 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.1995 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat6,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8136 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7458 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8983 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.1525 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0085 4.5593 3.3220 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.4771 0.7797 1.1186 1.1186,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.3643 0.7797 1.1186 1.1186,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = -2.0728 -0.7651 1.1186 1.1186,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -2.0728 -0.7651 1.1186 1.1186,
+		}
+
+		area GasTank
+		{
+			xywh = 2.4133 -3.9322 1.0169 0.5763,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6877 2.0000 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6343 2.0000 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.7226 -3.0169 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.5782 -3.0169 0.0000 0.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0205 -5.5932 3.3220 1.0169,
+		}
+
+		template = G30SportLogo,
+		template = G30SeatsAttachments,
+		template = Seat/part/SeatFrontLeft,
+		template = Seat/part/SeatFrontRight,
+		template = Seat/part/SeatRearLeft,
+		template = Seat/part/SeatRearRight,
+		template = GloveBox,
+		template = Trunk/part/TruckBed,
+		template = GasTank,
+		template = Battery,
+		template = Engine,
+		template = Muffler,
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedRight,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30RearDoorsSC,
+		}
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedRight,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedRight,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedRight,
+			}
+		}
+
+		part SeatRearRight
+		{
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyG30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearRight,
+		template = Window/part/WindowRearLeft,
+
+		part TruckBed
+		{
+			container
+			{
+				capacity = 100,
+				conditionAffectsCapacity = FALSE,
+				test = Vehicles.ContainerAccess.BackOfTruck,
+			}
+		}
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowMiddleLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowML
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedRight,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatMiddleLeft,
+		}
+
+		part WindowMiddleRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedRight,
+			}
+			
+			parent = DoorRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearRight,
+		}
+
+		part WindowRearRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedRight,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part WindowRearLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedRight,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part SCArmorRearRightWindow
+        {
+            model Default { file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRight, }
+			
+			parent = DoorRearRight,
+            itemType = SCKCO.ChevyG30WindowArmorSC2,
+        }
+
+		template = Tire,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Suspension,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Radio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.4576 -0.7797,
+			extents = 3.3220 2.8983 8.2881,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0205 0.3390 -4.9661,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0091 0.3390 3.2881,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part G30SportLogo
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedRight,
+			}
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRoof|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRoof|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRoof|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|RearSeat_obj,
+		shader = vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Windowless_SC_Vehicle_G30VanNormal_SC_SmashedRoof|RearDoorWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearDoorRightBone 1.0,
+		boneWeight = RearDoorLeftBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|SlideDoorWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|SlideDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = SlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,        
+		static = FALSE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/SportsVAN_Vehicle_G30VanNormal_SC_SmashedRoof,
+		texture = Vehicles/ChevroletG30/ChevyVan,
+		
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|HoodArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|RearLeftWindowArmor_obj,
+		   
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+        static = TRUE,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|MiddleRightWindowArmor_obj,
+		
+        static = TRUE,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|MiddleLeftWindowArmor_obj,
+		
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindowARmor,
+		scale = 1,
+	}
+
+	model SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanNormal_SC_SmashedRoof|WindshieldArmor_obj,
+        texture = Vehicles/ChevroletG30/Vehicle_G30WindBull,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletG30_ChurchVanSmashedRoof
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletG30_ChurchVan_SC_G30Seats_SmashedRoof,
+			scale = 0.5900,
+			offset = 0.0000 0.1864 0.0339,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Canaan,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30MtZion,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30Northeast,
+		}
+
+		skin
+		{
+			texture = Vehicles/ChevroletG30/Vehicle_G30ParishBus,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_mask,
+		textureLights = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_lights,
+		textureDamage1Shell = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage1,
+		textureDamage2Shell= Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_Damage2,
+		textureDamage1Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+		textureDamage2Overlay = Vehicles/ChevroletG30/Vehicle_G30VanNormalSC_blood,
+
+		sound
+		{
+			engine = VehicleEngineVan,
+			engineStart = VehicleEngineVan,
+			engineTurnOff = VehicleEngineVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailVan,
+		}
+
+		extents = 3.3220 2.7403 8.3051,
+		mass = 600,
+		physicsChassisShape = 3.3220 2.7403 8.3051,
+		centerOfMassOffset = 0.0000 1.5593 -0.7966,
+		shadowExtents = 3.3295 8.3058,
+		shadowOffset = -0.0042 -0.8042,
+		maxSpeed = 60f,
+		engineForce = 5500,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 2.0f,
+		frontEndHealth = 1700,
+		rearEndHealth = 1300,
+		seats = 6,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2642 0.0847 1.9322,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2711 0.0847 1.9153,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2712 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2709 0.0847 -3.0847,
+			radius = 0.63f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat6,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8136 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7458 1.2373 0.5424,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8983 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.1525 1.2373 -1.0508,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3559 -0.5763 1.5593,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 4.5593 3.3220 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.4237 0.7797 1.1186 1.1186,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.4123 0.7797 1.1186 1.1186,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = -2.4237 -0.7627 1.1186 1.1186,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -2.4237 -0.7627 1.1186 1.1186,
+		}
+
+		area GasTank
+		{
+			xywh = 2.3729 -3.9322 1.0169 0.5763,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6496 2.0000 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6610 2.0000 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6610 -3.0169 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6608 -3.0169 0.0000 0.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0000 -5.5932 3.3220 1.0169,
+		}
+
+		template = G30SportLogo,
+		template = G30SeatsAttachments,
+		template = Seat/part/SeatFrontLeft,
+		template = Seat/part/SeatFrontRight,
+		template = Seat/part/SeatRearLeft,
+		template = Seat/part/SeatRearRight,
+		template = GloveBox,
+		template = Trunk/part/TruckBed,
+		template = GasTank,
+		template = Battery,
+		template = Engine,
+		template = Muffler,
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessTrunk_SmashedRoof,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30RearDoorsSC,
+		}
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessDriver_SmashedRoof,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessPassenger_SmashedRoof,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearRight
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRear_SmashedRoof,
+			}
+		}
+
+		part SeatRearRight
+		{
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessHood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyG30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletG30_ChurchVan_G30VanWindowlessRearWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearRight,
+		template = Window/part/WindowRearLeft,
+
+		part TruckBed
+		{
+			container
+			{
+				capacity = 100,
+				conditionAffectsCapacity = FALSE,
+				test = Vehicles.ContainerAccess.BackOfTruck,
+			}
+		}
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowMiddleLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowML
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsMiddleLeftWindow_SmashedRoof,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatMiddleLeft,
+		}
+
+		part WindowMiddleRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRR
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingWindow_SmashedRoof,
+			}
+			
+			parent = DoorRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearRight,
+		}
+
+		part WindowRearRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindow_SmashedRoof,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part WindowRearLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowRL
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindow_SmashedRoof,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyG30WindowSC,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsSlidingRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = SlideDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = SlideDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ChevyG30DoorSC,
+		}
+
+		part SCArmorRearRightWindow
+        {
+            model Default { file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRoof, }
+			
+			parent = DoorRearRight,
+            itemType = SCKCO.ChevyG30WindowArmorSC2,
+        }
+
+		template = Tire,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = G30Vanwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Suspension,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = Radio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.2854 -0.7797,
+			extents = 3.3220 2.5539 8.2881,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.3390 -4.9661,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.3390 3.2881,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part G30SportLogo
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SportAttachment_SmashedRoof,
+			}
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsBumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsFrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsRearLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30WindowedMiddleLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletG30_ChurchVan_G30SeatsWindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

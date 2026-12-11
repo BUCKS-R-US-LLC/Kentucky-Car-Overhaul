@@ -1,0 +1,4303 @@
+module Base
+{
+	model SC_JeepCJ7_SC_JeepCJ7_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Driver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Passenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Hood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Windshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|WindShield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Trunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+		boneWeight = WheelBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Bumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontBumper_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|WindshieldArmor_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FRWA_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FLWA_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_CJ7softtop_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedFront|Softtop_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCJ7SmashedFront
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCJ7_SC_JeepCJ7_SmashedFront,
+			scale = 0.5900,
+			offset = 0.0000 0.0000 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_RedDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlueDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlackDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_DarkGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Orange,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Saxon,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_SmokeGray,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_WhiteDual,
+		}
+
+		textureMask = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Mask,
+		textureLights = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Lights,
+		textureDamage1Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage2Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage1Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage1,
+		textureDamage2Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 2.4746 2.0000 4.6475,
+		mass = 675,
+		physicsChassisShape = 2.4746 2.0000 4.6475,
+		centerOfMassOffset = 0.0000 1.0169 -0.2017,
+		shadowExtents = 2.7117 5.2015,
+		shadowOffset = -0.0032 -0.0862,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 50,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.60f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 330,
+		rearEndHealth = 210,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9390 0.2203 1.5419,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0585 0.2203 1.7324,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0000 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0169 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6102 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0508 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5932 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1525 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0787 3.2069 2.4746 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0000 -3.4915 2.4746 1.7627,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.0678 -0.2203 1.3898 1.3898,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.0678 -0.2203 1.3898 1.3898,
+		}
+
+		area GasTank
+		{
+			xywh = -0.9322 -2.9322 0.6102 0.6441,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1795 1.4845 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2746 1.6969 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2373 -1.5254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.2373 -1.5254 0.0000 0.0000,
+		}
+
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerOld,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCJ7_JeepCJ7Driver_SmashedFront,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCJ7_JeepCJ7Passenger_SmashedFront,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCJ7_JeepCJ7Hood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCJ7HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = CJ7Attachments,
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCJ7_JeepCJ7Windshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Trunk_SmashedFront,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7TrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireOld,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+		
+		physics box
+		{
+			offset = 0.0000 1.0169 -0.2017,
+			extents = 2.4746 2.0000 4.6475,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.6949 -2.4576,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0787 0.7288 2.1899,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Bumper_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FRWA_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FLWA_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part CJ7softtop
+		{
+			model CJ7softtop
+			{
+				file = SC_JeepCJ7_CJ7softtop_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCJ7_SC_JeepCJ7_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Driver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Passenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Hood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Windshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|WindShield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Trunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+		boneWeight = WheelBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Bumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontBumper_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|WindshieldArmor_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FRWA_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FLWA_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_CJ7softtop_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRear|Softtop_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCJ7SmashedRear
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCJ7_SC_JeepCJ7_SmashedRear,
+			scale = 0.5900,
+			offset = 0.0000 0.0000 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_RedDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlueDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlackDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_DarkGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Orange,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Saxon,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_SmokeGray,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_WhiteDual,
+		}
+
+		textureMask = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Mask,
+		textureLights = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Lights,
+		textureDamage1Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage2Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage1Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage1,
+		textureDamage2Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 2.4746 2.0000 4.7995,
+		mass = 675,
+		physicsChassisShape = 2.4746 2.0000 4.7995,
+		centerOfMassOffset = 0.0000 1.0169 0.2612,
+		shadowExtents = 2.7117 5.3535,
+		shadowOffset = -0.0032 0.3767,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 50,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.60f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 330,
+		rearEndHealth = 210,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0000 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0169 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0084 0.2203 -1.4398,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0101 0.2203 -1.3822,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6102 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0508 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5932 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1525 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 3.7458 2.4746 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0411 -3.1046 2.4746 1.7627,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.0678 -0.2203 1.3898 1.3898,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.0678 -0.2203 1.3898 1.3898,
+		}
+
+		area GasTank
+		{
+			xywh = -0.8433 -2.4694 0.6102 0.6441,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.2373 1.9322 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2373 1.9322 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2465 -1.4318 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.2274 -1.3672 0.0000 0.0000,
+		}
+
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerOld,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCJ7_JeepCJ7Driver_SmashedRear,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCJ7_JeepCJ7Passenger_SmashedRear,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCJ7_JeepCJ7Hood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCJ7HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = CJ7Attachments,
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCJ7_JeepCJ7Windshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Trunk_SmashedRear,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7TrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireOld,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+		
+		physics box
+		{
+			offset = 0.0000 1.0169 0.2612,
+			extents = 2.4746 2.0000 4.7995,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0476 0.6949 -2.0731,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.7288 2.7288,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Bumper_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FRWA_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FLWA_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part CJ7softtop
+		{
+			model CJ7softtop
+			{
+				file = SC_JeepCJ7_CJ7softtop_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCJ7_SC_JeepCJ7_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Driver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Passenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Hood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Windshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|WindShield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Trunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+		boneWeight = WheelBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Bumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontBumper_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|WindshieldArmor_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FRWA_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FLWA_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_CJ7softtop_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedLeft|Softtop_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCJ7SmashedLeft
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCJ7_SC_JeepCJ7_SmashedLeft,
+			scale = 0.5900,
+			offset = 0.0000 0.0000 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_RedDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlueDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlackDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_DarkGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Orange,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Saxon,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_SmokeGray,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_WhiteDual,
+		}
+
+		textureMask = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Mask,
+		textureLights = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Lights,
+		textureDamage1Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage2Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage1Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage1,
+		textureDamage2Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 2.4746 2.0000 5.1864,
+		mass = 675,
+		physicsChassisShape = 2.4746 2.0000 5.1864,
+		centerOfMassOffset = 0.0000 1.0169 0.0678,
+		shadowExtents = 2.7117 5.7404,
+		shadowOffset = -0.0032 0.1833,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 50,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.60f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 330,
+		rearEndHealth = 210,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9669 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0499 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 0.9715 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0453 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6102 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0508 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5932 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1525 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0162 3.7458 2.4746 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0081 -3.4915 2.4746 1.7627,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.8449 -0.2219 1.3898 1.3898,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.1349 -0.2203 1.3898 1.3898,
+		}
+
+		area GasTank
+		{
+			xywh = -0.9403 -2.9322 0.6102 0.6441,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.2013 1.9322 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2729 1.9322 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2083 -1.5254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.2662 -1.5254 0.0000 0.0000,
+		}
+
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerOld,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCJ7_JeepCJ7Driver_SmashedLeft,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCJ7_JeepCJ7Passenger_SmashedLeft,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCJ7_JeepCJ7Hood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCJ7HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = CJ7Attachments,
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCJ7_JeepCJ7Windshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Trunk_SmashedLeft,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7TrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireOld,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+		
+		physics box
+		{
+			offset = 0.0000 1.0169 0.0678,
+			extents = 2.4746 2.0000 5.1864,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0090 0.6949 -2.4576,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0162 0.7288 2.7288,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Bumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FRWA_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FLWA_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part CJ7softtop
+		{
+			model CJ7softtop
+			{
+				file = SC_JeepCJ7_CJ7softtop_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCJ7_SC_JeepCJ7_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Driver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Passenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Hood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Windshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|WindShield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Trunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+		boneWeight = WheelBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Bumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontBumper_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|WindshieldArmor_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FRWA_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FLWA_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_CJ7softtop_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRight|Softtop_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCJ7SmashedRight
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCJ7_SC_JeepCJ7_SmashedRight,
+			scale = 0.5900,
+			offset = 0.0000 0.0000 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_RedDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlueDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlackDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_DarkGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Orange,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Saxon,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_SmokeGray,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_WhiteDual,
+		}
+
+		textureMask = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Mask,
+		textureLights = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Lights,
+		textureDamage1Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage2Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage1Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage1,
+		textureDamage2Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 2.4746 2.0000 5.1864,
+		mass = 675,
+		physicsChassisShape = 2.4746 2.0000 5.1864,
+		centerOfMassOffset = 0.0000 1.0169 0.0678,
+		shadowExtents = 2.7117 5.7404,
+		shadowOffset = -0.0032 0.1833,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 50,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.60f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 330,
+		rearEndHealth = 210,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0181 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9988 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0458 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9680 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6102 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0508 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5932 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1525 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0073 3.7458 2.4746 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0176 -3.4915 2.4746 1.7627,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.1403 -0.2203 1.3898 1.3898,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.6969 -0.2221 1.3898 1.3898,
+		}
+
+		area GasTank
+		{
+			xywh = -0.9146 -2.9322 0.6102 0.6441,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.2573 1.9322 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2172 1.9322 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2837 -1.5254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1862 -1.5254 0.0000 0.0000,
+		}
+
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerOld,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCJ7_JeepCJ7Driver_SmashedRight,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCJ7_JeepCJ7Passenger_SmashedRight,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCJ7_JeepCJ7Hood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCJ7HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = CJ7Attachments,
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCJ7_JeepCJ7Windshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Trunk_SmashedRight,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7TrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireOld,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+		
+		physics box
+		{
+			offset = 0.0000 1.0169 0.0678,
+			extents = 2.4746 2.0000 5.1864,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0191 0.6949 -2.4576,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0073 0.7288 2.7288,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Bumper_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FRWA_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FLWA_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part CJ7softtop
+		{
+			model CJ7softtop
+			{
+				file = SC_JeepCJ7_CJ7softtop_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCJ7_SC_JeepCJ7_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Driver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Passenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Hood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Windshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|WindShield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Trunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+		boneWeight = WheelBone 1.0,
+	}
+
+	model SC_JeepCJ7_JeepCJ7Bumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontBumper_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|WindshieldArmor_obj,
+        texture = Vehicles/JeepCJ7/JeepCJ7ArmorParts1,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FRWA_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FLWA_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontRightDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		boneWeight = FrontLeftDoorBone 1.0,
+		scale = 1,
+	}
+
+	model SC_JeepCJ7_CJ7softtop_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCJ7_SC_SmashedRoof|Softtop_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCJ7SmashedRoof
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCJ7_SC_JeepCJ7_SmashedRoof,
+			scale = 0.5900,
+			offset = 0.0000 0.0000 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_RedDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlueDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_BlackDual,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_DarkGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Orange,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Saxon,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_SmokeGray,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCJ7/Vehicle_JeepCJ7_WhiteDual,
+		}
+
+		textureMask = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Mask,
+		textureLights = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Lights,
+		textureDamage1Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage2Overlay = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Blood,
+		textureDamage1Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage1,
+		textureDamage2Shell = Vehicles/JeepCJ7/Vehicle_JeepCJ7_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 2.4746 1.6902 5.1864,
+		mass = 675,
+		physicsChassisShape = 2.4746 1.6902 5.1864,
+		centerOfMassOffset = 0.0000 1.0169 0.0678,
+		shadowExtents = 2.7117 5.7404,
+		shadowOffset = -0.0032 0.1833,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 50,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.60f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 90,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 330,
+		rearEndHealth = 210,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9978 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0169 0.2203 2.0169,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0000 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0168 0.2203 -1.5424,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6102 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0508 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5932 1.3051 -0.4407,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1525 -0.4237 0.5085,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 3.7458 2.4746 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0000 -3.4915 2.4746 1.7627,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.0675 -0.2203 1.3898 1.3898,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.0678 -0.2203 1.3898 1.3898,
+		}
+
+		area GasTank
+		{
+			xywh = -0.9322 -2.9322 0.6102 0.6441,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.2310 1.9322 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2373 1.9322 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2373 -1.5254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.2370 -1.5254 0.0000 0.0000,
+		}
+
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerOld,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCJ7_JeepCJ7Driver_SmashedRoof,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCJ7_JeepCJ7Passenger_SmashedRoof,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCJ7_JeepCJ7Hood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCJ7HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = CJ7Attachments,
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCJ7_JeepCJ7Windshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCJ7WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7DoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Trunk_SmashedRoof,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCJ7TrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireOld,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCJ7wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+		
+		physics box
+		{
+			offset = 0.0000 0.8620 0.0678,
+			extents = 2.4746 1.6902 5.1864,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.6949 -2.4576,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.7288 2.7288,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7Bumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7WindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FRWA_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FLWA_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCJ7_JeepCJ7FrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part CJ7softtop
+		{
+			model CJ7softtop
+			{
+				file = SC_JeepCJ7_CJ7softtop_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

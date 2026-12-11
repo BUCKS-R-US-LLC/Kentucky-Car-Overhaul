@@ -1,0 +1,4353 @@
+module Base
+{
+	model SC_FordF15092_SC_FordF150_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Driver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Passenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Hood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_FordF15092_F150Windshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150RearWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150Trunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_FordF15092_F150Bumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150WindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FRWA_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FLWA_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedFront|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_FordF15092SmashedFront
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_FordF15092_SC_FordF150_SmashedFront,
+			scale = 0.6300,
+			offset = 0.0000 -0.0952 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Silver,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_SilverBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlackGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Magenta,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_RedBrown,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Red,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/FordF150/Vehicle_F1501992_masks,
+		textureLights = Vehicles/FordF150/Vehicle_F1501992_lights,
+		textureDamage1Shell = Vehicles/FordF150/Vehicle_F1501992_Damage1,
+		textureDamage2Shell = Vehicles/FordF150/Vehicle_F1501992_Damage2,
+		textureDamage1Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+		textureDamage2Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.7302 2.5714 6.4506,
+		mass = 925,
+		physicsChassisShape = 2.7302 2.5714 6.4506,
+		centerOfMassOffset = 0.0000 1.2857 -0.5048,
+		shadowExtents = 2.9601 7.0147,
+		shadowOffset = 0.0000 -0.4826,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 120,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 750,
+		rearEndHealth = 510,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.1624 0.4286 1.7843,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2364 0.4286 2.0514,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2222 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2222 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0794 0.0794 0.0159,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.0476 0.0794 0.1429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0424 3.7866 2.8571 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0476 -4.7143 2.8571 1.7460,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.1905 0.4762 1.2381 1.2381,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.1905 0.4762 1.2381 1.2381,
+		}
+
+		area GasTank
+		{
+			xywh = 2.1111 -1.0635 1.0794 0.5714,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4557 1.7712 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.3748 2.0619 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.4286 -1.8254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.4286 -1.8254 0.0000 0.0000,
+		}
+
+		template = F150Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_FordF15092_F150Driver_SmashedFront,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_FordF15092_F150Passenger_SmashedFront,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_FordF15092_F150Hood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.FordOBSHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model WindshieldFront
+			{
+				file = SC_FordF15092_F150Windshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSFrontWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model WindshieldRear
+			{
+				file = SC_FordF15092_F150RearWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSRearWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_FordF15092_F150FrontRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_FordF15092_F150FrontLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_FordF15092_F150Trunk_SmashedFront,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBedOpen,
+		template = SCTireNormal,
+		
+
+		part TruckBedOpen
+		{
+			container
+			{
+				capacity = 100,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.3016 -0.5048,
+			extents = 2.7302 2.5873 6.4665,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.5238 -3.7143,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0913 0.5397 2.6188,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150Bumper_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150WindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FRWA_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FLWA_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_FordF15092_SC_FordF150_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Driver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Passenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Hood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_FordF15092_F150Windshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150RearWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150Trunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_FordF15092_F150Bumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150WindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FRWA_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FLWA_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRear|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_FordF15092SmashedRear
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_FordF15092_SC_FordF150_SmashedRear,
+			scale = 0.6300,
+			offset = 0.0000 -0.0952 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Silver,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_SilverBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlackGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Magenta,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_RedBrown,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Red,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/FordF150/Vehicle_F1501992_masks,
+		textureLights = Vehicles/FordF150/Vehicle_F1501992_lights,
+		textureDamage1Shell = Vehicles/FordF150/Vehicle_F1501992_Damage1,
+		textureDamage2Shell = Vehicles/FordF150/Vehicle_F1501992_Damage2,
+		textureDamage1Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+		textureDamage2Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.7302 2.5714 6.5440,
+		mass = 925,
+		physicsChassisShape = 2.7302 2.5714 6.5440,
+		centerOfMassOffset = 0.0000 1.2857 0.2042,
+		shadowExtents = 2.9601 7.1081,
+		shadowOffset = 0.0000 0.2264,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 120,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 750,
+		rearEndHealth = 510,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2222 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2222 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2231 0.4286 -1.7942,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2219 0.4286 -1.7710,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0794 0.0794 0.0159,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.0476 0.0794 0.1429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0476 4.5556 2.8571 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.1076 -4.0578 2.8571 1.7460,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.1905 0.4762 1.2381 1.2381,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.1905 0.4762 1.2381 1.2381,
+		}
+
+		area GasTank
+		{
+			xywh = 2.1111 -1.0635 1.0794 0.5714,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4921 2.3333 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.3651 2.3333 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.4288 -1.7956 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.4278 -1.7698 0.0000 0.0000,
+		}
+
+		template = F150Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_FordF15092_F150Driver_SmashedRear,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_FordF15092_F150Passenger_SmashedRear,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_FordF15092_F150Hood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.FordOBSHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model WindshieldFront
+			{
+				file = SC_FordF15092_F150Windshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSFrontWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model WindshieldRear
+			{
+				file = SC_FordF15092_F150RearWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSRearWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_FordF15092_F150FrontRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_FordF15092_F150FrontLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_FordF15092_F150Trunk_SmashedRear,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBedOpen,
+		template = SCTireNormal,
+		
+
+		part TruckBedOpen
+		{
+			container
+			{
+				capacity = 100,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.3016 0.2042,
+			extents = 2.7302 2.5873 6.5599,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0599 0.5238 -3.0525,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0159 0.5397 3.3651,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150Bumper_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150WindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FRWA_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FLWA_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_FordF15092_SC_FordF150_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Driver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Passenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Hood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_FordF15092_F150Windshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150RearWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150Trunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_FordF15092_F150Bumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150WindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FRWA_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FLWA_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedLeft|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_FordF15092SmashedLeft
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_FordF15092_SC_FordF150_SmashedLeft,
+			scale = 0.6300,
+			offset = 0.0000 -0.0952 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Silver,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_SilverBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlackGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Magenta,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_RedBrown,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Red,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/FordF150/Vehicle_F1501992_masks,
+		textureLights = Vehicles/FordF150/Vehicle_F1501992_lights,
+		textureDamage1Shell = Vehicles/FordF150/Vehicle_F1501992_Damage1,
+		textureDamage2Shell = Vehicles/FordF150/Vehicle_F1501992_Damage2,
+		textureDamage1Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+		textureDamage2Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.7302 2.5714 7.2063,
+		mass = 925,
+		physicsChassisShape = 2.7302 2.5714 7.2063,
+		centerOfMassOffset = 0.0000 1.2857 -0.1270,
+		shadowExtents = 2.9601 7.7704,
+		shadowOffset = 0.0000 -0.1048,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 120,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 750,
+		rearEndHealth = 510,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.1840 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2595 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.1818 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2613 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0794 0.0794 0.0159,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.0476 0.0794 0.1429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0319 4.5556 2.8571 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0397 -4.7143 2.8571 1.7460,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.8478 0.4743 1.2381 1.2381,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.2600 0.4762 1.2381 1.2381,
+		}
+
+		area GasTank
+		{
+			xywh = 2.0153 -1.0640 1.0794 0.5714,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4537 2.3333 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.4024 2.3333 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.3880 -1.8254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.4677 -1.8254 0.0000 0.0000,
+		}
+
+		template = F150Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_FordF15092_F150Driver_SmashedLeft,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_FordF15092_F150Passenger_SmashedLeft,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_FordF15092_F150Hood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.FordOBSHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model WindshieldFront
+			{
+				file = SC_FordF15092_F150Windshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSFrontWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model WindshieldRear
+			{
+				file = SC_FordF15092_F150RearWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSRearWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_FordF15092_F150FrontRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_FordF15092_F150FrontLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_FordF15092_F150Trunk_SmashedLeft,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBedOpen,
+		template = SCTireNormal,
+		
+
+		part TruckBedOpen
+		{
+			container
+			{
+				capacity = 100,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.3016 -0.1270,
+			extents = 2.7302 2.5873 7.2222,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0080 0.5238 -3.7143,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0333 0.5397 3.3651,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150Bumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150WindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FRWA_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FLWA_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_FordF15092_SC_FordF150_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Driver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Passenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Hood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_FordF15092_F150Windshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150RearWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150Trunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_FordF15092_F150Bumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150WindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FRWA_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FLWA_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRight|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_FordF15092SmashedRight
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_FordF15092_SC_FordF150_SmashedRight,
+			scale = 0.6300,
+			offset = 0.0000 -0.0952 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Silver,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_SilverBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlackGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Magenta,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_RedBrown,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Red,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/FordF150/Vehicle_F1501992_masks,
+		textureLights = Vehicles/FordF150/Vehicle_F1501992_lights,
+		textureDamage1Shell = Vehicles/FordF150/Vehicle_F1501992_Damage1,
+		textureDamage2Shell = Vehicles/FordF150/Vehicle_F1501992_Damage2,
+		textureDamage1Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+		textureDamage2Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.7302 2.5714 7.2063,
+		mass = 925,
+		physicsChassisShape = 2.7302 2.5714 7.2063,
+		centerOfMassOffset = 0.0000 1.2857 -0.1270,
+		shadowExtents = 2.9601 7.7704,
+		shadowOffset = 0.0000 -0.1048,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 120,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 750,
+		rearEndHealth = 510,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2438 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2006 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2782 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.1324 0.4286 -1.8246,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0794 0.0794 0.0159,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.0476 0.0794 0.1429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0547 4.5556 2.8571 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0647 -4.7143 2.8571 1.7460,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.2509 0.4762 1.2381 1.2381,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.0523 0.4749 1.2381 1.2381,
+		}
+
+		area GasTank
+		{
+			xywh = 2.1788 -1.0635 1.0794 0.5714,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.5137 2.3333 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.3435 2.3333 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.4846 -1.8254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.3315 -1.8251 0.0000 0.0000,
+		}
+
+		template = F150Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_FordF15092_F150Driver_SmashedRight,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_FordF15092_F150Passenger_SmashedRight,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_FordF15092_F150Hood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.FordOBSHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model WindshieldFront
+			{
+				file = SC_FordF15092_F150Windshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSFrontWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model WindshieldRear
+			{
+				file = SC_FordF15092_F150RearWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSRearWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_FordF15092_F150FrontRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_FordF15092_F150FrontLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_FordF15092_F150Trunk_SmashedRight,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBedOpen,
+		template = SCTireNormal,
+		
+
+		part TruckBedOpen
+		{
+			container
+			{
+				capacity = 100,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.3016 -0.1270,
+			extents = 2.7302 2.5873 7.2222,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0173 0.5238 -3.7143,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0079 0.5397 3.3651,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150Bumper_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150WindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FRWA_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FLWA_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_FordF15092_SC_FordF150_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Driver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Passenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150Hood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_FordF15092_F150Windshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150RearWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_FordF15092_F150Trunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_FordF15092_F150Bumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150WindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FRWA_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FLWA_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_FordF15092_F150FrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_FordF15092_F150FrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_F1501992_SC_SmashedRoof|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_FordF15092SmashedRoof
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_FordF15092_SC_FordF150_SmashedRoof,
+			scale = 0.6300,
+			offset = 0.0000 -0.0952 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Silver,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_SilverBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlackGreen,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueBlack,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_BlueWhite,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Magenta,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_RedBrown,
+		}
+
+		skin
+		{
+			texture = Vehicles/FordF150/Vehicle_F1501992_Red,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/FordF150/Vehicle_F1501992_masks,
+		textureLights = Vehicles/FordF150/Vehicle_F1501992_lights,
+		textureDamage1Shell = Vehicles/FordF150/Vehicle_F1501992_Damage1,
+		textureDamage2Shell = Vehicles/FordF150/Vehicle_F1501992_Damage2,
+		textureDamage1Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+		textureDamage2Overlay = Vehicles/FordF150/Vehicle_F1501992_blood,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.7302 2.2396 7.2063,
+		mass = 925,
+		physicsChassisShape = 2.7302 2.2396 7.2063,
+		centerOfMassOffset = 0.0000 1.2857 -0.1270,
+		shadowExtents = 2.9601 7.7704,
+		shadowOffset = 0.0000 -0.1048,
+		engineForce = 4500,
+		engineQuality = 80,
+		engineLoudness = 120,
+		maxSpeed = 110f,
+		brakingForce = 100,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 750,
+		rearEndHealth = 510,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.1992 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2221 0.4286 2.3333,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2215 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.2222 0.4286 -1.8254,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0794 0.0794 0.0159,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.6190 1.2857 0.2540,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.0476 0.0794 0.1429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0476 4.5556 2.8571 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0476 -4.7143 2.8571 1.7460,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.1905 0.4762 1.2381 1.2381,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.1735 0.4762 1.2381 1.2381,
+		}
+
+		area GasTank
+		{
+			xywh = 2.0845 -1.0635 1.0794 0.5714,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4715 2.3333 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.3651 2.3333 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.4279 -1.8254 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.4286 -1.8254 0.0000 0.0000,
+		}
+
+		template = F150Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_FordF15092_F150Driver_SmashedRoof,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_FordF15092_F150Passenger_SmashedRoof,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_FordF15092_F150Hood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.FordOBSHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model WindshieldFront
+			{
+				file = SC_FordF15092_F150Windshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSFrontWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model WindshieldRear
+			{
+				file = SC_FordF15092_F150RearWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.FordOBSRearWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_FordF15092_F150FrontRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_FordF15092_F150FrontLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.FordOBSWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_FordF15092_F150Trunk_SmashedRoof,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.FordOBSTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBedOpen,
+		template = SCTireNormal,
+		
+
+		part TruckBedOpen
+		{
+			container
+			{
+				capacity = 100,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = F150wheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.1357 -0.1270,
+			extents = 2.7302 2.2555 7.2222,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.5238 -3.7143,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0159 0.5397 3.3651,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150Bumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150WindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FRWA_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FLWA_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_FordF15092_F150FrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

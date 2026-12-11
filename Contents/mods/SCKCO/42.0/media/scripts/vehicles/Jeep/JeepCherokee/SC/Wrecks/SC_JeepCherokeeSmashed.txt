@@ -1,0 +1,6213 @@
+module Base
+{
+	model SC_JeepCherokee_SC_JeepCherokee_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDriver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeePassenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDouble_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeHood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|MiddleRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeTrunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeBumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|Bullbar_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|MiddleRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|MiddleLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeSpareTire_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedFront|SpareTire_obj,
+		texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_wheel,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCherokeeSmashedFront
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCherokee_SC_JeepCherokee_SmashedFront,
+			scale = 0.7000,
+			offset = 0.0000 -0.2571 -0.1571,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Coffee,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkBlue,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkGrey,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Grenadine,
+		}
+
+		textureMask = Vehicles/JeepCherokee/Vehicle_JeepCherokee_mask,
+		textureLights = Vehicles/JeepCherokee/Vehicle_JeepCherokee_lights,
+		textureDamage1Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage2Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage1Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage1,
+		textureDamage2Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.2571 1.9429 5.0891,
+		mass = 775,
+		physicsChassisShape = 2.2571 1.9429 5.0891,
+		centerOfMassOffset = 0.0000 0.9714 -0.2983,
+		shadowExtents = 2.2525 5.1003,
+		shadowOffset = -0.0032 -0.2952,
+		engineForce = 4500,
+		gearRatioCount = 4,
+		maxSpeed = 110f,
+		engineLoudness = 100,
+		engineQuality = 80,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 510,
+		rearEndHealth = 300,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9590 0.4000 1.5562,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0345 0.4000 1.7810,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0000 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0000 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5857 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0607 2.7177 2.2571 0.8000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0000 -3.2143 2.2571 0.6000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.8000 0.3571 1.1714 1.1714,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.8000 0.3571 1.1714 1.1714,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.8000 -0.8000 1.1714 1.1714,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.8000 -0.8000 1.1714 1.1714,
+		}
+
+		area GasTank
+		{
+			xywh = 1.7571 -2.0143 1.1143 0.6571,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1315 1.5414 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2235 1.8032 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2000 -1.5714 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.2000 -1.5714 0.0000 0.0000,
+		}
+
+		template = JeepCherokeeAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDriver_SmashedFront,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCherokee_JeepCherokeePassenger_SmashedFront,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedFront,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedFront,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCherokee_JeepCherokeeHood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCherokeeHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedFront,
+			}
+
+			parent = TrunkDoor,
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleRight
+		{
+			model windowMR
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedFront,
+			}
+
+			area = SeatRearRight,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleLeft
+		{
+			model windowML
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedFront,
+			}
+
+			area = SeatRearLeft,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearRight,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeTrunk_SmashedFront,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TruckBed
+		{
+			itemType = Base.NormalTrunk,
+
+			container
+			{
+				capacity = 50,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9714 -0.2983,
+			extents = 2.2571 1.9429 5.1034,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.6286 -2.7714,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0607 0.4857 2.3891,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeBumper_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part JeepCherokeeSpareWheel
+		{
+			model jeepspare
+			{
+				file = SC_JeepCherokee_JeepCherokeeSpareTire_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCherokee_SC_JeepCherokee_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDriver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeePassenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDouble_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeHood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|MiddleRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeTrunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeBumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|Bullbar_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|MiddleRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|MiddleLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeSpareTire_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRear|SpareTire_obj,
+		texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_wheel,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCherokeeSmashedRear
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCherokee_SC_JeepCherokee_SmashedRear,
+			scale = 0.7000,
+			offset = 0.0000 -0.2571 -0.1571,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Coffee,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkBlue,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkGrey,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Grenadine,
+		}
+
+		textureMask = Vehicles/JeepCherokee/Vehicle_JeepCherokee_mask,
+		textureLights = Vehicles/JeepCherokee/Vehicle_JeepCherokee_lights,
+		textureDamage1Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage2Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage1Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage1,
+		textureDamage2Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.2571 1.9429 5.1581,
+		mass = 775,
+		physicsChassisShape = 2.2571 1.9429 5.1581,
+		centerOfMassOffset = 0.0000 0.9714 0.2638,
+		shadowExtents = 2.2525 5.1693,
+		shadowOffset = -0.0032 0.2669,
+		engineForce = 4500,
+		gearRatioCount = 4,
+		maxSpeed = 110f,
+		engineLoudness = 100,
+		engineQuality = 80,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 510,
+		rearEndHealth = 300,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0000 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0000 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0003 0.4000 -1.4939,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9975 0.4000 -1.4396,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5857 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 3.3143 2.2571 0.8000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0712 -2.6867 2.2571 0.6000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.8000 0.3571 1.1714 1.1714,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.8000 0.3571 1.1714 1.1714,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.8000 -0.8000 1.1714 1.1714,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.8000 -0.8000 1.1714 1.1714,
+		}
+
+		area GasTank
+		{
+			xywh = 1.7775 -1.8111 1.1143 0.6571,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.2000 2.0571 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2000 2.0571 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.1995 -1.4995 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1941 -1.4359 0.0000 0.0000,
+		}
+
+		template = JeepCherokeeAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDriver_SmashedRear,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCherokee_JeepCherokeePassenger_SmashedRear,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedRear,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedRear,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCherokee_JeepCherokeeHood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCherokeeHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedRear,
+			}
+
+			parent = TrunkDoor,
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleRight
+		{
+			model windowMR
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedRear,
+			}
+
+			area = SeatRearRight,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleLeft
+		{
+			model windowML
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedRear,
+			}
+
+			area = SeatRearLeft,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearRight,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeTrunk_SmashedRear,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TruckBed
+		{
+			itemType = Base.NormalTrunk,
+
+			container
+			{
+				capacity = 50,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9714 0.2638,
+			extents = 2.2571 1.9429 5.1724,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0663 0.6286 -2.2500,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.4857 2.9857,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeBumper_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part JeepCherokeeSpareWheel
+		{
+			model jeepspare
+			{
+				file = SC_JeepCherokee_JeepCherokeeSpareTire_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCherokee_SC_JeepCherokee_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDriver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeePassenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDouble_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeHood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|MiddleRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeTrunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeBumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|Bullbar_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|MiddleRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|MiddleLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeSpareTire_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedLeft|SpareTire_obj,
+		texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_wheel,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCherokeeSmashedLeft
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCherokee_SC_JeepCherokee_SmashedLeft,
+			scale = 0.7000,
+			offset = 0.0000 -0.2571 -0.1571,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Coffee,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkBlue,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkGrey,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Grenadine,
+		}
+
+		textureMask = Vehicles/JeepCherokee/Vehicle_JeepCherokee_mask,
+		textureLights = Vehicles/JeepCherokee/Vehicle_JeepCherokee_lights,
+		textureDamage1Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage2Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage1Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage1,
+		textureDamage2Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.2571 1.9429 5.6857,
+		mass = 775,
+		physicsChassisShape = 2.2571 1.9429 5.6857,
+		centerOfMassOffset = 0.0000 0.9714 0.0000,
+		shadowExtents = 2.2525 5.6969,
+		shadowOffset = -0.0032 0.0031,
+		engineForce = 4500,
+		gearRatioCount = 4,
+		maxSpeed = 110f,
+		engineLoudness = 100,
+		engineQuality = 80,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 510,
+		rearEndHealth = 300,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9699 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0298 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 0.9716 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0282 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5857 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0136 3.3143 2.2571 0.8000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0068 -3.2143 2.2571 0.6000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.4981 0.3547 1.1714 1.1714,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.8605 0.3571 1.1714 1.1714,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.7287 -0.8002 1.1714 1.1714,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.8468 -0.8000 1.1714 1.1714,
+		}
+
+		area GasTank
+		{
+			xywh = 1.7385 -2.0143 1.1143 0.6571,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1701 2.0571 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2294 2.0571 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.1716 -1.5714 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.2282 -1.5714 0.0000 0.0000,
+		}
+
+		template = JeepCherokeeAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDriver_SmashedLeft,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCherokee_JeepCherokeePassenger_SmashedLeft,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedLeft,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedLeft,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCherokee_JeepCherokeeHood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCherokeeHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedLeft,
+			}
+
+			parent = TrunkDoor,
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleRight
+		{
+			model windowMR
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedLeft,
+			}
+
+			area = SeatRearRight,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleLeft
+		{
+			model windowML
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedLeft,
+			}
+
+			area = SeatRearLeft,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearRight,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeTrunk_SmashedLeft,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TruckBed
+		{
+			itemType = Base.NormalTrunk,
+
+			container
+			{
+				capacity = 50,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9714 0.0000,
+			extents = 2.2571 1.9429 5.7000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0075 0.6286 -2.7714,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0136 0.4857 2.9857,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeBumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part JeepCherokeeSpareWheel
+		{
+			model jeepspare
+			{
+				file = SC_JeepCherokee_JeepCherokeeSpareTire_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCherokee_SC_JeepCherokee_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDriver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeePassenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDouble_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeHood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|MiddleRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeTrunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeBumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|Bullbar_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|MiddleRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|MiddleLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeSpareTire_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRight|SpareTire_obj,
+		texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_wheel,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCherokeeSmashedRight
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCherokee_SC_JeepCherokee_SmashedRight,
+			scale = 0.7000,
+			offset = 0.0000 -0.2571 -0.1571,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Coffee,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkBlue,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkGrey,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Grenadine,
+		}
+
+		textureMask = Vehicles/JeepCherokee/Vehicle_JeepCherokee_mask,
+		textureLights = Vehicles/JeepCherokee/Vehicle_JeepCherokee_lights,
+		textureDamage1Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage2Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage1Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage1,
+		textureDamage2Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.2571 1.9429 5.6857,
+		mass = 775,
+		physicsChassisShape = 2.2571 1.9429 5.6857,
+		centerOfMassOffset = 0.0000 0.9714 0.0000,
+		shadowExtents = 2.2525 5.6969,
+		shadowOffset = -0.0032 0.0031,
+		engineForce = 4500,
+		gearRatioCount = 4,
+		maxSpeed = 110f,
+		engineLoudness = 100,
+		engineQuality = 80,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 510,
+		rearEndHealth = 300,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0168 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9832 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0430 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9482 0.4000 -1.5716,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5857 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0061 3.3143 2.2571 0.8000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0147 -3.2143 2.2571 0.6000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.8543 0.3571 1.1714 1.1714,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.6540 0.3560 1.1714 1.1714,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.8578 -0.8000 1.1714 1.1714,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.5661 -0.7970 1.1714 1.1714,
+		}
+
+		area GasTank
+		{
+			xywh = 1.7893 -2.0143 1.1143 0.6571,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.2165 2.0571 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.1835 2.0571 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2430 -1.5714 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1443 -1.5714 0.0000 0.0000,
+		}
+
+		template = JeepCherokeeAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDriver_SmashedRight,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCherokee_JeepCherokeePassenger_SmashedRight,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedRight,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedRight,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCherokee_JeepCherokeeHood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCherokeeHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedRight,
+			}
+
+			parent = TrunkDoor,
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleRight
+		{
+			model windowMR
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedRight,
+			}
+
+			area = SeatRearRight,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleLeft
+		{
+			model windowML
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedRight,
+			}
+
+			area = SeatRearLeft,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearRight,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeTrunk_SmashedRight,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TruckBed
+		{
+			itemType = Base.NormalTrunk,
+
+			container
+			{
+				capacity = 50,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9714 0.0000,
+			extents = 2.2571 1.9429 5.7000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0159 0.6286 -2.7714,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0061 0.4857 2.9857,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeBumper_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part JeepCherokeeSpareWheel
+		{
+			model jeepspare
+			{
+				file = SC_JeepCherokee_JeepCherokeeSpareTire_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_JeepCherokee_SC_JeepCherokee_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDriver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeePassenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeDouble_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeHood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|MiddleRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|MiddleLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeTrunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|TrunkDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeBumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|Bullbar_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+        static = FALSE,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|MiddleRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|MiddleLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_JeepCherokee_JeepCherokeeSpareTire_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_JeepCherokee_SC_SmashedRoof|SpareTire_obj,
+		texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_wheel,
+		scale = 1,
+	}
+
+	vehicle SC_JeepCherokeeSmashedRoof
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_JeepCherokee_SC_JeepCherokee_SmashedRoof,
+			scale = 0.7000,
+			offset = 0.0000 -0.2571 -0.1571,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Black,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Coffee,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkBlue,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_DarkGrey,
+		}
+
+		skin
+		{
+			texture = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Grenadine,
+		}
+
+		textureMask = Vehicles/JeepCherokee/Vehicle_JeepCherokee_mask,
+		textureLights = Vehicles/JeepCherokee/Vehicle_JeepCherokee_lights,
+		textureDamage1Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage2Overlay = Vehicles/JeepCherokee/Vehicle_JeepCherokee_blood,
+		textureDamage1Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage1,
+		textureDamage2Shell = Vehicles/JeepCherokee/Vehicle_JeepCherokee_Damage2,
+	    textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSUV,
+			engineStart = VehicleEngineSUV,
+			engineTurnOff = VehicleEngineSUV,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSUV,
+		}
+
+		extents = 2.2571 1.5488 5.6857,
+		mass = 775,
+		physicsChassisShape = 2.2571 1.5488 5.6857,
+		centerOfMassOffset = 0.0000 0.9714 0.0000,
+		shadowExtents = 2.2525 5.6969,
+		shadowOffset = -0.0032 0.0031,
+		engineForce = 4500,
+		gearRatioCount = 4,
+		maxSpeed = 110f,
+		engineLoudness = 100,
+		engineQuality = 80,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 510,
+		rearEndHealth = 300,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9931 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0000 0.4000 2.0429,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0000 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9999 0.4000 -1.5714,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5857 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 0.1000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 0.5143,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5714 1.0000 -0.9714,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1429 -0.4286 -0.6429,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 3.3143 2.2571 0.8000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0000 -3.2143 2.2571 0.6000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.8000 0.3571 1.1714 1.1714,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.7975 0.3571 1.1714 1.1714,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.7942 -0.8000 1.1714 1.1714,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.8000 -0.8000 1.1714 1.1714,
+		}
+
+		area GasTank
+		{
+			xywh = 1.7571 -2.0143 1.1143 0.6571,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1932 2.0571 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.2000 2.0571 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.2000 -1.5714 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1999 -1.5714 0.0000 0.0000,
+		}
+
+		template = JeepCherokeeAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDriver_SmashedRoof,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_JeepCherokee_JeepCherokeePassenger_SmashedRoof,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedRoof,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_JeepCherokee_JeepCherokeeDouble_SmashedRoof,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_JeepCherokee_JeepCherokeeHood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.JeepCherokeeHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearWindshield_SmashedRoof,
+			}
+
+			parent = TrunkDoor,
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowMiddleLeft,
+		template = Window/part/WindowMiddleRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleRight
+		{
+			model windowMR
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindow_SmashedRoof,
+			}
+
+			area = SeatRearRight,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowMiddleLeft
+		{
+			model windowML
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindow_SmashedRoof,
+			}
+
+			area = SeatRearLeft,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearRight,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.JeepCherokeeWindowSC,
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeTrunk_SmashedRoof,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.JeepCherokeeTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TruckBed
+		{
+			itemType = Base.NormalTrunk,
+
+			container
+			{
+				capacity = 50,
+			}
+		}
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = JeepCherokeewheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.7743 0.0000,
+			extents = 2.2571 1.5488 5.7000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.6286 -2.7714,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.4857 2.9857,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeBumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeWindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeFrontLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeRearLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorMiddleRightWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorMiddleLeftWindow
+		{
+			model Default
+			{
+				file = SC_JeepCherokee_JeepCherokeeMiddleLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part JeepCherokeeSpareWheel
+		{
+			model jeepspare
+			{
+				file = SC_JeepCherokee_JeepCherokeeSpareTire_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

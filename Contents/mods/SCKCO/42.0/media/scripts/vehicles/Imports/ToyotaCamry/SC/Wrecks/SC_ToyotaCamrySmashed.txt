@@ -1,0 +1,5708 @@
+module Base
+{
+	model SC_ToyotaCamry_SC_ToyotaCamry_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDriver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryPassenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDouble_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryHood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+		boneWeight = RearRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+		boneWeight = RearLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryTrunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_ToyotaCamry_CamryBumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryWindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedFront|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_ToyotaCamrySmashedFront
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ToyotaCamry_SC_ToyotaCamry_SmashedFront,
+			scale = 0.6100,
+			offset = 0.0000 0.0984 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_White,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_BrownCream,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Green,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_DarkGrey,
+		}
+
+		textureMask = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_mask,
+		textureLights = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_lights,
+		textureDamage1Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage2Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage1Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage1,
+		textureDamage2Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineCarNormal,
+			engineStart = VehicleEngineCarNormal,
+			engineTurnOff = VehicleEngineCarNormal,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailCarNormal,
+		}
+
+		extents = 2.5574 1.8689 5.9533,
+		mass = 600,
+		physicsChassisShape = 2.5574 1.8689 5.9533,
+		centerOfMassOffset = 0.0000 0.9180 -0.3512,
+		shadowExtents = 2.5295 6.4970,
+		shadowOffset = -0.0032 -0.4052,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 100,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 540,
+		rearEndHealth = 390,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0576 -0.1148 1.7109,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0755 -0.1148 1.8919,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0820 -0.1148 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0656 -0.0984 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6066 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0855 3.6255 2.5574 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0000 -4.2131 2.5574 1.7705,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9508 0.6721 1.3443 1.3443,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9508 0.6721 1.3443 1.3443,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9508 -0.8033 1.3443 1.3443,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9508 -0.8033 1.3443 1.3443,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8361 -2.0656 1.1148 0.6230,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4590 1.8309 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.5583 2.1637 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.5246 -1.9836 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.5246 -1.9836 0.0000 0.0000,
+		}
+
+		template = CamryAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDriver_SmashedFront,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryPassenger_SmashedFront,
+			}
+
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedFront,
+			}
+
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedFront,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ToyotaCamry_ToyotaCamryHood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ToyotaCamryHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ToyotaCamry_ToyotaCamryWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearRight,
+			area = SeatRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryTrunk_SmashedFront,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9683 -0.3353,
+			extents = 2.4918 1.8525 5.9206,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.2131 -3.2787,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0855 0.1967 2.6255,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryBumper_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ToyotaCamry_SC_ToyotaCamry_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDriver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryPassenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDouble_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryHood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+		boneWeight = RearRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+		boneWeight = RearLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryTrunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_ToyotaCamry_CamryBumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryWindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRear|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_ToyotaCamrySmashedRear
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ToyotaCamry_SC_ToyotaCamry_SmashedRear,
+			scale = 0.6100,
+			offset = 0.0000 0.0984 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_White,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_BrownCream,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Green,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_DarkGrey,
+		}
+
+		textureMask = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_mask,
+		textureLights = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_lights,
+		textureDamage1Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage2Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage1Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage1,
+		textureDamage2Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineCarNormal,
+			engineStart = VehicleEngineCarNormal,
+			engineTurnOff = VehicleEngineCarNormal,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailCarNormal,
+		}
+
+		extents = 2.5574 1.8689 6.0402,
+		mass = 600,
+		physicsChassisShape = 2.5574 1.8689 6.0402,
+		centerOfMassOffset = 0.0000 0.9180 0.3077,
+		shadowExtents = 2.5295 6.5839,
+		shadowOffset = -0.0032 0.2537,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 100,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 540,
+		rearEndHealth = 390,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0820 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0656 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0846 -0.1148 -1.7338,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0622 -0.0984 -1.6777,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6066 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 4.3279 2.5574 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0561 -3.5976 2.5574 1.7705,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9508 0.6721 1.3443 1.3443,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9508 0.6721 1.3443 1.3443,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9508 -0.8033 1.3443 1.3443,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9508 -0.8033 1.3443 1.3443,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8452 -1.9136 1.1148 0.6230,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.5246 2.4754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.5246 2.4754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.5301 -1.8553 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.5140 -1.7509 0.0000 0.0000,
+		}
+
+		template = CamryAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDriver_SmashedRear,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryPassenger_SmashedRear,
+			}
+
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedRear,
+			}
+
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedRear,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ToyotaCamry_ToyotaCamryHood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ToyotaCamryHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ToyotaCamry_ToyotaCamryWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearRight,
+			area = SeatRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryTrunk_SmashedRear,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9683 0.3236,
+			extents = 2.4918 1.8525 6.0075,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0523 0.2131 -2.6631,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.1967 3.3279,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryBumper_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ToyotaCamry_SC_ToyotaCamry_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDriver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryPassenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDouble_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryHood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+		boneWeight = RearRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+		boneWeight = RearLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryTrunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_ToyotaCamry_CamryBumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryWindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedLeft|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_ToyotaCamrySmashedLeft
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ToyotaCamry_SC_ToyotaCamry_SmashedLeft,
+			scale = 0.6100,
+			offset = 0.0000 0.0984 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_White,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_BrownCream,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Green,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_DarkGrey,
+		}
+
+		textureMask = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_mask,
+		textureLights = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_lights,
+		textureDamage1Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage2Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage1Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage1,
+		textureDamage2Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineCarNormal,
+			engineStart = VehicleEngineCarNormal,
+			engineTurnOff = VehicleEngineCarNormal,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailCarNormal,
+		}
+
+		extents = 2.5574 1.8689 6.6557,
+		mass = 600,
+		physicsChassisShape = 2.5574 1.8689 6.6557,
+		centerOfMassOffset = 0.0000 0.9180 0.0000,
+		shadowExtents = 2.5295 7.1994,
+		shadowOffset = -0.0032 -0.0540,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 100,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 540,
+		rearEndHealth = 390,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0420 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.1038 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0510 -0.1148 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0963 -0.0984 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6066 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0146 4.3279 2.5574 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0073 -4.2131 2.5574 1.7705,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.6552 0.6705 1.3443 1.3443,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.0146 0.6721 1.3443 1.3443,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.8524 -0.8025 1.3443 1.3443,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -2.0038 -0.8033 1.3443 1.3443,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8105 -2.0656 1.1148 0.6230,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4941 2.4754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.5548 2.4754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.4972 -1.9836 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.5518 -1.9836 0.0000 0.0000,
+		}
+
+		template = CamryAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDriver_SmashedLeft,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryPassenger_SmashedLeft,
+			}
+
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedLeft,
+			}
+
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedLeft,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ToyotaCamry_ToyotaCamryHood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ToyotaCamryHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ToyotaCamry_ToyotaCamryWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearRight,
+			area = SeatRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryTrunk_SmashedLeft,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9683 0.0159,
+			extents = 2.4918 1.8525 6.6230,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0077 0.2131 -3.2787,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0146 0.1967 3.3279,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryBumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ToyotaCamry_SC_ToyotaCamry_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDriver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryPassenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDouble_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryHood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+		boneWeight = RearRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+		boneWeight = RearLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryTrunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_ToyotaCamry_CamryBumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryWindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRight|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_ToyotaCamrySmashedRight
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ToyotaCamry_SC_ToyotaCamry_SmashedRight,
+			scale = 0.6100,
+			offset = 0.0000 0.0984 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_White,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_BrownCream,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Green,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_DarkGrey,
+		}
+
+		textureMask = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_mask,
+		textureLights = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_lights,
+		textureDamage1Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage2Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage1Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage1,
+		textureDamage2Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineCarNormal,
+			engineStart = VehicleEngineCarNormal,
+			engineTurnOff = VehicleEngineCarNormal,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailCarNormal,
+		}
+
+		extents = 2.5574 1.8689 6.6557,
+		mass = 600,
+		physicsChassisShape = 2.5574 1.8689 6.6557,
+		centerOfMassOffset = 0.0000 0.9180 0.0000,
+		shadowExtents = 2.5295 7.1994,
+		shadowOffset = -0.0032 -0.0540,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 100,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 540,
+		rearEndHealth = 390,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.1050 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0426 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.1287 -0.1148 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0076 -0.0984 -1.8201,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6066 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0066 4.3279 2.5574 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0158 -4.2131 2.5574 1.7705,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.0047 0.6721 1.3443 1.3443,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.8435 0.6718 1.3443 1.3443,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 2.0142 -0.8033 1.3443 1.3443,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.6786 -0.8000 1.3443 1.3443,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8773 -2.0656 1.1148 0.6230,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.5413 2.4754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.5079 2.4754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.5677 -1.9836 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.4747 -1.9836 0.0000 0.0000,
+		}
+
+		template = CamryAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDriver_SmashedRight,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryPassenger_SmashedRight,
+			}
+
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedRight,
+			}
+
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedRight,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ToyotaCamry_ToyotaCamryHood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ToyotaCamryHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ToyotaCamry_ToyotaCamryWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearRight,
+			area = SeatRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryTrunk_SmashedRight,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.9683 0.0159,
+			extents = 2.4918 1.8525 6.6230,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0166 0.2131 -3.2787,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0066 0.1967 3.3279,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryBumper_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ToyotaCamry_SC_ToyotaCamry_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDriver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryPassenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryDouble_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryHood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightWindowBone 1.0,
+		boneWeight = RearRightWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftWindowBone 1.0,
+		boneWeight = RearLeftWindowArmorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ToyotaCamry_ToyotaCamryTrunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_ToyotaCamry_CamryBumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryWindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_ToyotaCamry_SC_SmashedRoof|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	vehicle SC_ToyotaCamrySmashedRoof
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ToyotaCamry_SC_ToyotaCamry_SmashedRoof,
+			scale = 0.6100,
+			offset = 0.0000 0.0984 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_White,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_BrownCream,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Green,
+		}
+
+		skin
+		{
+			texture = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_DarkGrey,
+		}
+
+		textureMask = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_mask,
+		textureLights = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_lights,
+		textureDamage1Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage2Overlay = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_blood,
+		textureDamage1Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage1,
+		textureDamage2Shell = Vehicles/ToyotaCamry/Vehicle_ToyotaCamry_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineCarNormal,
+			engineStart = VehicleEngineCarNormal,
+			engineTurnOff = VehicleEngineCarNormal,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailCarNormal,
+		}
+
+		extents = 2.5574 1.5977 6.6557,
+		mass = 600,
+		physicsChassisShape = 2.5574 1.5977 6.6557,
+		centerOfMassOffset = 0.0000 0.9180 0.0000,
+		shadowExtents = 2.5295 7.1994,
+		shadowOffset = -0.0032 -0.0540,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 100,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 540,
+		rearEndHealth = 390,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.0722 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.0653 -0.1148 2.1148,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0820 -0.1148 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0646 -0.0984 -1.8197,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.6066 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 0.0984,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 0.5082,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0492 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.5902 0.3279 -1.0656,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1475 -0.4262 -0.6393,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 4.3279 2.5574 2.0000,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0000 -4.2131 2.5574 1.7705,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9508 0.6721 1.3443 1.3443,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9189 0.6721 1.3443 1.3443,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9230 -0.8033 1.3443 1.3443,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9508 -0.8033 1.3443 1.3443,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8361 -2.0656 1.1148 0.6230,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.4822 2.4754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.5246 2.4754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.5246 -1.9836 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.5205 -1.9836 0.0000 0.0000,
+		}
+
+		template = CamryAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankNormal,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDriver_SmashedRoof,
+			}
+
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryPassenger_SmashedRoof,
+			}
+
+		}
+
+		part SeatRearRight
+		{
+			model SeatRearRight
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedRoof,
+			}
+
+		}
+
+		part SeatRearLeft
+		{
+			model SeatRearLeft
+			{
+				file = SC_ToyotaCamry_ToyotaCamryDouble_SmashedRoof,
+			}
+
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ToyotaCamry_ToyotaCamryHood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ToyotaCamryHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ToyotaCamry_ToyotaCamryWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearLeft,
+		template = Door/part/DoorRearRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearRightWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearRight,
+			area = SeatRearRight,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = RearLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			parent = DoorRearLeft,
+			area = SeatRearLeft,
+			category = SCUCKwindows,
+			itemType = SCKCO.ToyotaCamryWindowSC,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryFrontLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearRight
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		part DoorRearLeft
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryRearLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_ToyotaCamry_ToyotaCamryTrunk_SmashedRoof,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.ToyotaCamryTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = ToyotaCamrywheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.8327 0.0159,
+			extents = 2.4918 1.5813 6.6230,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.2131 -3.2787,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.1967 3.3279,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryBumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryFrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearLeftDoor
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryRearLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ToyotaCamry_CamryWindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

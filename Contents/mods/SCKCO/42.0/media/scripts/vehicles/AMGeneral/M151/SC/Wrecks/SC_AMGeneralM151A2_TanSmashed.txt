@@ -1,0 +1,5028 @@
+module Base
+{
+	model SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Driver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Passenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Double_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Hood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|WindshieldFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Windshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontRightWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+		boneWeight = FrontRightDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+		boneWeight = FrontLeftDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Radio_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|Radio_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Radio,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		static = TRUE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|WindshieldArmor_obj,
+		texture = Vehicles/HMMWV/HMMWVWindshieldArmor,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|Roof_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|SideTarp_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|TarpFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|SpareWheel_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_wheel,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Antenna_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedFront|RadioAntenna_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Antenna,
+		scale = 1,
+	}
+
+	vehicle SC_AMGeneralM151A2_TanSmashedFront
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 0.5,
+		neverSpawnKey = true,
+
+		model
+		{
+			file = SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedFront,
+			scale = 0.2500,
+			offset = 0.0000 -0.1868 -0.0400,
+		}
+
+		skin
+		{
+			texture = Vehicles/M151A2/Vehicle_HM151_Tan,
+		}
+
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/M151A2/Vehicle_HM151_mask,
+		textureLights = Vehicles/M151A2/Vehicle_HM151_lights,
+		textureDamage1Shell = Vehicles/M151A2/Vehicle_HM151_Damage1,
+		textureDamage2Shell= Vehicles/M151A2/Vehicle_HM151_Damage2,
+		textureDamage1Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+		textureDamage2Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 5.6800 2.3200 9.6414,
+		mass = 550,
+		physicsChassisShape = 5.6800 2.3200 9.6414,
+		centerOfMassOffset = 0.0000 1.9200 -0.3793,
+		shadowExtents = 5.6749 9.7955,
+		shadowOffset = -0.0032 -0.3626,
+		engineForce = 6000,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 76,
+		brakingForce = 70,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.06,
+		steeringClamp = 0.8,
+		suspensionStiffness = 180,
+		suspensionCompression = 8.00,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 2.0f,
+		frontEndHealth = 360,
+		rearEndHealth = 225,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 2.2290 0.8800 3.2500,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -2.5055 0.8800 3.6947,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 2.4000 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -2.4000 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.2109 5.6814 5.6800 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 4.2400 0.6000 2.8000 2.8000,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -4.2400 0.6000 2.8000 2.8000,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 4.2400 -1.4000 2.8000 2.8000,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -4.2400 -1.4000 2.8000 2.8000,
+		}
+
+		area GasTank
+		{
+			xywh = 3.4800 -0.2800 1.2800 1.0400,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 2.7395 3.1481 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -2.9353 3.6421 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 2.8800 -3.4000 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -2.8800 -3.4000 0.0000 0.0000,
+		}
+
+		template = M151Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerModern,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Driver_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Passenger_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Engine
+		{
+			table partVariation
+			{
+				militaryIgnition = true,
+				additionalVehicleFunc = Engine,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+				update = Vehicles.Update.SCKCO_militaryEngine,
+				checkEngine = Vehicles.CheckEngine.Engine,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Hood_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.M151HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+
+		part M151WindshieldFrame
+		{
+			model WindshieldFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			table install
+			{
+			}
+
+			table uninstall
+			{
+				requireUninstalled = Windshield,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKaccessories,
+			itemType = SCKCO.M151WindshieldFrameSC,
+		}
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Windshield_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			parent = M151WindshieldFrame,
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedFront,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		template = SCTireModern,
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionModern,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Radio
+		{
+			model M151Radio
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Radio_SmashedFront,
+			}
+
+			mechanicArea = Engine,
+			area = Engine,
+			itemType = SCKCO.PRC119SC;SCKCO.RT524SC;SCKCO.PRC113SC,
+			specificItem = false,
+			durability = 2,
+			table install
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.InstallTest.Default,
+				complete = Vehicles.InstallComplete.Radio,
+			}
+			table uninstall
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.UninstallTest.Default,
+			}
+			lua
+			{
+				create = Vehicles.Create.Radio_HAM,
+				update = Vehicles.Update.Radio,
+			}
+		}
+
+		template = SCRadio_Military_119,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.6400 -0.4993,
+			extents = 5.6400 2.5200 9.6014,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 1.6364 -5.7273,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.2109 1.6970 4.9020,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedFront,
+			}
+		}
+
+		part M151SoftTop
+		{
+			model M151SoftTop
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedFront,
+			}
+		}
+
+		part M151SideTarp
+		{
+			model M151SideTarp
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedFront,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedFront,
+			}
+		}
+
+		part M151SpareWheel
+		{
+			model M151SpareWheel
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedFront,
+			}
+		}
+
+		part M151Antenna
+		{
+			model M151Antenna
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Antenna_SmashedFront,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Driver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Passenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Double_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Hood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|WindshieldFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Windshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontRightWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+		boneWeight = FrontRightDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+		boneWeight = FrontLeftDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Radio_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|Radio_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Radio,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		static = TRUE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|WindshieldArmor_obj,
+		texture = Vehicles/HMMWV/HMMWVWindshieldArmor,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|Roof_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|SideTarp_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|TarpFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|SpareWheel_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_wheel,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Antenna_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRear|RadioAntenna_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Antenna,
+		scale = 1,
+	}
+
+	vehicle SC_AMGeneralM151A2_TanSmashedRear
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 0.5,
+		neverSpawnKey = true,
+
+		model
+		{
+			file = SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedRear,
+			scale = 0.2500,
+			offset = 0.0000 -0.1868 -0.0400,
+		}
+
+		skin
+		{
+			texture = Vehicles/M151A2/Vehicle_HM151_Tan,
+		}
+
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/M151A2/Vehicle_HM151_mask,
+		textureLights = Vehicles/M151A2/Vehicle_HM151_lights,
+		textureDamage1Shell = Vehicles/M151A2/Vehicle_HM151_Damage1,
+		textureDamage2Shell= Vehicles/M151A2/Vehicle_HM151_Damage2,
+		textureDamage1Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+		textureDamage2Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 5.6800 2.3200 9.7999,
+		mass = 550,
+		physicsChassisShape = 5.6800 2.3200 9.7999,
+		centerOfMassOffset = 0.0000 1.9200 0.7001,
+		shadowExtents = 5.6749 9.9540,
+		shadowOffset = -0.0032 0.7168,
+		engineForce = 6000,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 76,
+		brakingForce = 70,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.06,
+		steeringClamp = 0.8,
+		suspensionStiffness = 180,
+		suspensionCompression = 8.00,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 2.0f,
+		frontEndHealth = 360,
+		rearEndHealth = 225,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 2.4000 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -2.4000 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 2.4045 0.8800 -3.0520,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -2.3525 0.8800 -2.8385,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 6.8400 5.6800 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 4.2400 0.6000 2.8000 2.8000,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -4.2400 0.6000 2.8000 2.8000,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 4.2400 -1.4000 2.8000 2.8000,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -4.2400 -1.4000 2.8000 2.8000,
+		}
+
+		area GasTank
+		{
+			xywh = 3.4800 -0.2800 1.2800 1.0400,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 2.8800 4.1200 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -2.8800 4.1200 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 2.9040 -3.0864 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -2.8189 -2.8183 0.0000 0.0000,
+		}
+
+		template = M151Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerModern,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Driver_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Passenger_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Engine
+		{
+			table partVariation
+			{
+				militaryIgnition = true,
+				additionalVehicleFunc = Engine,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+				update = Vehicles.Update.SCKCO_militaryEngine,
+				checkEngine = Vehicles.CheckEngine.Engine,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Hood_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.M151HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+
+		part M151WindshieldFrame
+		{
+			model WindshieldFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			table install
+			{
+			}
+
+			table uninstall
+			{
+				requireUninstalled = Windshield,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKaccessories,
+			itemType = SCKCO.M151WindshieldFrameSC,
+		}
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Windshield_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			parent = M151WindshieldFrame,
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedRear,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		template = SCTireModern,
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionModern,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Radio
+		{
+			model M151Radio
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Radio_SmashedRear,
+			}
+
+			mechanicArea = Engine,
+			area = Engine,
+			itemType = SCKCO.PRC119SC;SCKCO.RT524SC;SCKCO.PRC113SC,
+			specificItem = false,
+			durability = 2,
+			table install
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.InstallTest.Default,
+				complete = Vehicles.InstallComplete.Radio,
+			}
+			table uninstall
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.UninstallTest.Default,
+			}
+			lua
+			{
+				create = Vehicles.Create.Radio_HAM,
+				update = Vehicles.Update.Radio,
+			}
+		}
+
+		template = SCRadio_Military_119,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.6400 0.5801,
+			extents = 5.6400 2.5200 9.7599,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.1510 1.6364 -4.7272,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 1.6970 6.0606,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedRear,
+			}
+		}
+
+		part M151SoftTop
+		{
+			model M151SoftTop
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedRear,
+			}
+		}
+
+		part M151SideTarp
+		{
+			model M151SideTarp
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedRear,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRear,
+			}
+		}
+
+		part M151SpareWheel
+		{
+			model M151SpareWheel
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedRear,
+			}
+		}
+
+		part M151Antenna
+		{
+			model M151Antenna
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Antenna_SmashedRear,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Driver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Passenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Double_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Hood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|WindshieldFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Windshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+		boneWeight = FrontRightDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+		boneWeight = FrontLeftDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Radio_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|Radio_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Radio,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		static = TRUE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|WindshieldArmor_obj,
+		texture = Vehicles/HMMWV/HMMWVWindshieldArmor,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|Roof_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|SideTarp_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|TarpFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|SpareWheel_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_wheel,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Antenna_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedLeft|RadioAntenna_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Antenna,
+		scale = 1,
+	}
+
+	vehicle SC_AMGeneralM151A2_TanSmashedLeft
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 0.5,
+		neverSpawnKey = true,
+
+		model
+		{
+			file = SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedLeft,
+			scale = 0.2500,
+			offset = 0.0000 -0.1868 -0.0400,
+		}
+
+		skin
+		{
+			texture = Vehicles/M151A2/Vehicle_HM151_Tan,
+		}
+
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/M151A2/Vehicle_HM151_mask,
+		textureLights = Vehicles/M151A2/Vehicle_HM151_lights,
+		textureDamage1Shell = Vehicles/M151A2/Vehicle_HM151_Damage1,
+		textureDamage2Shell= Vehicles/M151A2/Vehicle_HM151_Damage2,
+		textureDamage1Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+		textureDamage2Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 5.6800 2.3200 10.8000,
+		mass = 550,
+		physicsChassisShape = 5.6800 2.3200 10.8000,
+		centerOfMassOffset = 0.0000 1.9200 0.2000,
+		shadowExtents = 5.6749 10.9541,
+		shadowOffset = -0.0032 0.2167,
+		engineForce = 6000,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 76,
+		brakingForce = 70,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.06,
+		steeringClamp = 0.8,
+		suspensionStiffness = 180,
+		suspensionCompression = 8.00,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 2.0f,
+		frontEndHealth = 360,
+		rearEndHealth = 225,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 2.3310 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -2.4686 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 2.3472 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -2.4528 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0341 6.8400 5.6800 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 3.4271 0.6065 2.8000 2.8000,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -4.3922 0.6000 2.8000 2.8000,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 4.0713 -1.4009 2.8000 2.8000,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -4.3551 -1.4000 2.8000 2.8000,
+		}
+
+		area GasTank
+		{
+			xywh = 2.9532 -0.2827 1.2800 1.0400,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 2.8054 4.1200 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -2.9536 4.1200 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 2.8272 -3.4000 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -2.9328 -3.4000 0.0000 0.0000,
+		}
+
+		template = M151Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerModern,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Driver_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Passenger_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Engine
+		{
+			table partVariation
+			{
+				militaryIgnition = true,
+				additionalVehicleFunc = Engine,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+				update = Vehicles.Update.SCKCO_militaryEngine,
+				checkEngine = Vehicles.CheckEngine.Engine,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Hood_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.M151HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+
+		part M151WindshieldFrame
+		{
+			model WindshieldFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			table install
+			{
+			}
+
+			table uninstall
+			{
+				requireUninstalled = Windshield,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKaccessories,
+			itemType = SCKCO.M151WindshieldFrameSC,
+		}
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Windshield_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			parent = M151WindshieldFrame,
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedLeft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		template = SCTireModern,
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionModern,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Radio
+		{
+			model M151Radio
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Radio_SmashedLeft,
+			}
+
+			mechanicArea = Engine,
+			area = Engine,
+			itemType = SCKCO.PRC119SC;SCKCO.RT524SC;SCKCO.PRC113SC,
+			specificItem = false,
+			durability = 2,
+			table install
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.InstallTest.Default,
+				complete = Vehicles.InstallComplete.Radio,
+			}
+			table uninstall
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.UninstallTest.Default,
+			}
+			lua
+			{
+				create = Vehicles.Create.Radio_HAM,
+				update = Vehicles.Update.Radio,
+			}
+		}
+
+		template = SCRadio_Military_119,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.6400 0.0800,
+			extents = 5.6400 2.5200 10.7600,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0171 1.6364 -5.7273,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0341 1.6970 6.0606,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part M151SoftTop
+		{
+			model M151SoftTop
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedLeft,
+			}
+		}
+
+		part M151SideTarp
+		{
+			model M151SideTarp
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedLeft,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedLeft,
+			}
+		}
+
+		part M151SpareWheel
+		{
+			model M151SpareWheel
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedLeft,
+			}
+		}
+
+		part M151Antenna
+		{
+			model M151Antenna
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Antenna_SmashedLeft,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Driver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Passenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Double_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Hood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|WindshieldFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Windshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontRightWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+		boneWeight = FrontRightDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+		boneWeight = FrontLeftDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Radio_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|Radio_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Radio,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		static = TRUE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|WindshieldArmor_obj,
+		texture = Vehicles/HMMWV/HMMWVWindshieldArmor,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|Roof_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|SideTarp_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|TarpFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|SpareWheel_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_wheel,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Antenna_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRight|RadioAntenna_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Antenna,
+		scale = 1,
+	}
+
+	vehicle SC_AMGeneralM151A2_TanSmashedRight
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 0.5,
+		neverSpawnKey = true,
+
+		model
+		{
+			file = SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedRight,
+			scale = 0.2500,
+			offset = 0.0000 -0.1868 -0.0400,
+		}
+
+		skin
+		{
+			texture = Vehicles/M151A2/Vehicle_HM151_Tan,
+		}
+
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/M151A2/Vehicle_HM151_mask,
+		textureLights = Vehicles/M151A2/Vehicle_HM151_lights,
+		textureDamage1Shell = Vehicles/M151A2/Vehicle_HM151_Damage1,
+		textureDamage2Shell= Vehicles/M151A2/Vehicle_HM151_Damage2,
+		textureDamage1Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+		textureDamage2Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 5.6800 2.3200 10.8000,
+		mass = 550,
+		physicsChassisShape = 5.6800 2.3200 10.8000,
+		centerOfMassOffset = 0.0000 1.9200 0.2000,
+		shadowExtents = 5.6749 10.9541,
+		shadowOffset = -0.0032 0.2167,
+		engineForce = 6000,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 76,
+		brakingForce = 70,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.06,
+		steeringClamp = 0.8,
+		suspensionStiffness = 180,
+		suspensionCompression = 8.00,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 2.0f,
+		frontEndHealth = 360,
+		rearEndHealth = 225,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 2.4376 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -2.3624 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 2.4882 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -2.3083 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0154 6.8400 5.6800 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 4.3822 0.6000 2.8000 2.8000,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -3.7435 0.5912 2.8000 2.8000,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 4.3839 -1.4000 2.8000 2.8000,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -3.6882 -1.3960 2.8000 2.8000,
+		}
+
+		area GasTank
+		{
+			xywh = 3.6320 -0.2800 1.2800 1.0400,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 2.9212 4.1200 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -2.8388 4.1200 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 2.9682 -3.4000 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -2.7871 -3.4000 0.0000 0.0000,
+		}
+
+		template = M151Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerModern,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Driver_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Passenger_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Engine
+		{
+			table partVariation
+			{
+				militaryIgnition = true,
+				additionalVehicleFunc = Engine,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+				update = Vehicles.Update.SCKCO_militaryEngine,
+				checkEngine = Vehicles.CheckEngine.Engine,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Hood_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.M151HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+
+		part M151WindshieldFrame
+		{
+			model WindshieldFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			table install
+			{
+			}
+
+			table uninstall
+			{
+				requireUninstalled = Windshield,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKaccessories,
+			itemType = SCKCO.M151WindshieldFrameSC,
+		}
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Windshield_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			parent = M151WindshieldFrame,
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedRight,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		template = SCTireModern,
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionModern,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Radio
+		{
+			model M151Radio
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Radio_SmashedRight,
+			}
+
+			mechanicArea = Engine,
+			area = Engine,
+			itemType = SCKCO.PRC119SC;SCKCO.RT524SC;SCKCO.PRC113SC,
+			specificItem = false,
+			durability = 2,
+			table install
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.InstallTest.Default,
+				complete = Vehicles.InstallComplete.Radio,
+			}
+			table uninstall
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.UninstallTest.Default,
+			}
+			lua
+			{
+				create = Vehicles.Create.Radio_HAM,
+				update = Vehicles.Update.Radio,
+			}
+		}
+
+		template = SCRadio_Military_119,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.6400 0.0800,
+			extents = 5.6400 2.5200 10.7600,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0370 1.6364 -5.7273,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0154 1.6970 6.0606,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedRight,
+			}
+		}
+
+		part M151SoftTop
+		{
+			model M151SoftTop
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedRight,
+			}
+		}
+
+		part M151SideTarp
+		{
+			model M151SideTarp
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedRight,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRight,
+			}
+		}
+
+		part M151SpareWheel
+		{
+			model M151SpareWheel
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedRight,
+			}
+		}
+
+		part M151Antenna
+		{
+			model M151Antenna
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Antenna_SmashedRight,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Driver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Passenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|PassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Double_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|RearDoubleSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Hood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|WindshieldFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Windshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoor1 1.0,
+		boneWeight = FrontRightDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoor1 1.0,
+		boneWeight = FrontLeftDoor2 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Radio_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|Radio_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Radio,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		static = TRUE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontRightDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|FrontLeftDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|WindshieldArmor_obj,
+		texture = Vehicles/HMMWV/HMMWVWindshieldArmor,
+		scale = 1.0,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|Roof_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|SideTarp_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|TarpFrame_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|SpareWheel_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_wheel,
+		scale = 1,
+	}
+
+	model SC_AMGeneralM151A2_Tan_M151Antenna_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HM151A2_SC_SmashedRoof|RadioAntenna_obj,
+		texture = Vehicles/M151A2/Vehicle_HM151_Antenna,
+		scale = 1,
+	}
+
+	vehicle SC_AMGeneralM151A2_TanSmashedRoof
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 0.5,
+		neverSpawnKey = true,
+
+		model
+		{
+			file = SC_AMGeneralM151A2_Tan_SC_M151A2_SmashedRoof,
+			scale = 0.2500,
+			offset = 0.0000 -0.1868 -0.0400,
+		}
+
+		skin
+		{
+			texture = Vehicles/M151A2/Vehicle_HM151_Tan,
+		}
+
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/M151A2/Vehicle_HM151_mask,
+		textureLights = Vehicles/M151A2/Vehicle_HM151_lights,
+		textureDamage1Shell = Vehicles/M151A2/Vehicle_HM151_Damage1,
+		textureDamage2Shell= Vehicles/M151A2/Vehicle_HM151_Damage2,
+		textureDamage1Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+		textureDamage2Overlay = Vehicles/M151A2/Vehicle_HM151_blood,
+
+		sound
+		{
+			engine = VehicleEngineOffRoad,
+			engineStart = VehicleEngineOffRoad,
+			engineTurnOff = VehicleEngineOffRoad,
+			horn = VehicleHornJeep,
+			ignitionFail = VehicleIgnitionFailOffRoad,
+		}
+
+		extents = 5.6800 1.6893 10.8000,
+		mass = 550,
+		physicsChassisShape = 5.6800 1.6893 10.8000,
+		centerOfMassOffset = 0.0000 1.9200 0.2000,
+		shadowExtents = 5.6749 10.9541,
+		shadowOffset = -0.0032 0.2167,
+		engineForce = 6000,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 76,
+		brakingForce = 70,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.06,
+		steeringClamp = 0.8,
+		suspensionStiffness = 180,
+		suspensionCompression = 8.00,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 2.0f,
+		frontEndHealth = 360,
+		rearEndHealth = 225,
+		seats = 4,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 2.3670 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -2.4000 0.8800 4.2800,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 2.4000 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -2.3930 0.8800 -3.4000,
+			radius = 1.30f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -1.4000 2.7200 -0.8800,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 1.1200,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 4.7200 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.8800 3.0800 -4.3600,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -4.6000 0.1200 -1.0000,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 6.8400 5.6800 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 4.2400 0.6000 2.8000 2.8000,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -4.2387 0.6000 2.8000 2.8000,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 4.2105 -1.4000 2.8000 2.8000,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -4.2400 -1.4000 2.8000 2.8000,
+		}
+
+		area GasTank
+		{
+			xywh = 3.4792 -0.2800 1.2800 1.0400,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 2.8421 4.1200 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -2.8800 4.1200 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 2.8800 -3.4000 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -2.8709 -3.4000 0.0000 0.0000,
+		}
+
+		template = M151Attachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerModern,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Driver_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Passenger_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Double_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Engine
+		{
+			table partVariation
+			{
+				militaryIgnition = true,
+				additionalVehicleFunc = Engine,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+				update = Vehicles.Update.SCKCO_militaryEngine,
+				checkEngine = Vehicles.CheckEngine.Engine,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Hood_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.M151HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+
+		part M151WindshieldFrame
+		{
+			model WindshieldFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldFrame_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			table install
+			{
+			}
+
+			table uninstall
+			{
+				requireUninstalled = Windshield,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKaccessories,
+			itemType = SCKCO.M151WindshieldFrameSC,
+		}
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Windshield_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			parent = M151WindshieldFrame,
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightWindow_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftWindow_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.M151WindowSC,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoor_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoor_SmashedRoof,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.M151DoorSC,
+		}
+
+		template = SCTireModern,
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelleft,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = M151wheelright,
+				offset = 0.0000 0.0000 0.0000,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionModern,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		part Radio
+		{
+			model M151Radio
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Radio_SmashedRoof,
+			}
+
+			mechanicArea = Engine,
+			area = Engine,
+			itemType = SCKCO.PRC119SC;SCKCO.RT524SC;SCKCO.PRC113SC,
+			specificItem = false,
+			durability = 2,
+			table install
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.InstallTest.Default,
+				complete = Vehicles.InstallComplete.Radio,
+			}
+			table uninstall
+			{
+				items
+				{
+					1
+					{
+						tags = base:screwdriver,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+				test = Vehicles.UninstallTest.Default,
+			}
+			lua
+			{
+				create = Vehicles.Create.Radio_HAM,
+				update = Vehicles.Update.Radio,
+			}
+		}
+
+		template = SCRadio_Military_119,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		part additionalLuaEvents
+		{
+			category = nodisplay,
+
+			table partVariation
+			{
+				noLockDoors = true,
+				chances = {
+					default = 40,
+				}
+				removeOnCreate = {
+					1 = DoorFrontLeft,
+					2 = DoorFrontRight,
+					3 = WindowFrontLeft,
+					4 = WindowFrontRight,
+				}
+			}
+
+			lua
+			{
+				create = Vehicles.Create.SCKCO_VehiclePartVariation,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.3246 0.0800,
+			extents = 5.6400 1.8893 10.7600,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 1.6364 -5.7273,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 1.6970 6.0606,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Bullbar_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151FrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_AMGeneralM151A2_Tan_M151WindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part M151SoftTop
+		{
+			model M151SoftTop
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SoftTop_SmashedRoof,
+			}
+		}
+
+		part M151SideTarp
+		{
+			model M151SideTarp
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SideTarp_SmashedRoof,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRoof,
+			}
+		}
+
+		part M151SpareWheel
+		{
+			model M151SpareWheel
+			{
+				file = SC_AMGeneralM151A2_Tan_M151SpareWheel_SmashedRoof,
+			}
+		}
+
+		part M151Antenna
+		{
+			model M151Antenna
+			{
+				file = SC_AMGeneralM151A2_Tan_M151Antenna_SmashedRoof,
+			}
+		}
+
+		part M151TarpFrame
+		{
+			model M151TarpFrame
+			{
+				file = SC_AMGeneralM151A2_Tan_M151TarpFrame_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

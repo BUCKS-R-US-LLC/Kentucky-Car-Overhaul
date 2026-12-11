@@ -1,0 +1,4938 @@
+module Base
+{
+	model SC_HondaAccord_SC_HondaAccord_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDriver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordPassenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontPassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDouble_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|RearPassengerSeatDouble_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordHood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordRearRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordTrunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_AccordBumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordWindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedFront|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_HondaAccordSmashedFront
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_HondaAccord_SC_HondaAccord_SmashedFront,
+			scale = 0.6600,
+			offset = 0.0000 -0.3485 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Mint,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Yellow,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_White,
+		}
+
+		textureMask = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_mask,
+		textureLights = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_lights,
+		textureDamage1Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage2Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage1Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage1,
+		textureDamage2Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSmallCar,
+			engineStart = VehicleEngineSmallCar,
+			engineTurnOff = VehicleEngineSmallCar,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSmallCar,
+		}
+
+		extents = 2.2727 1.5758 5.1220,
+		mass = 575,
+		physicsChassisShape = 2.2727 1.5758 5.1220,
+		centerOfMassOffset = 0.0000 0.8182 -0.1209,
+		shadowExtents = 2.2749 5.1488,
+		shadowOffset = -0.0032 -0.1260,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 390,
+		rearEndHealth = 270,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9613 0.3485 1.5557,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9605 0.3485 1.6547,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 0.9697 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9545 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0275 1.7400 3.1818 1.5455,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0000 -3.7424 2.2121 1.7879,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8030 -1.8788 1.1212 0.6667,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.0786 1.6134 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.1142 1.7716 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.1061 -1.4545 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1061 -1.4545 0.0000 0.0000,
+		}
+
+		template = AccordAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_HondaAccord_HondaAccordDriver_SmashedFront,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_HondaAccord_HondaAccordPassenger_SmashedFront,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedFront,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedFront,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_HondaAccord_HondaAccordHood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.HondaAccordHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_HondaAccord_HondaAccordWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			parent = TrunkDoor,
+
+			model windshieldRear
+			{
+				file = SC_HondaAccord_HondaAccordRearWindshield_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedFront,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_HondaAccord_HondaAccordRearRightWindow_SmashedFront,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_HondaAccord_HondaAccordRearLeftWindow_SmashedFront,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordTrunk_SmashedFront,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.8254 -0.1122,
+			extents = 2.2540 1.5714 5.1249,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.6667 -2.6508,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0518 0.6667 2.4260,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordBumper_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordWindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_HondaAccord_SC_HondaAccord_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDriver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordPassenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontPassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDouble_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|RearPassengerSeatDouble_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordHood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordRearRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordTrunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_AccordBumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordWindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRear|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_HondaAccordSmashedRear
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_HondaAccord_SC_HondaAccord_SmashedRear,
+			scale = 0.6600,
+			offset = 0.0000 -0.3485 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Mint,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Yellow,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_White,
+		}
+
+		textureMask = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_mask,
+		textureLights = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_lights,
+		textureDamage1Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage2Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage1Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage1,
+		textureDamage2Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSmallCar,
+			engineStart = VehicleEngineSmallCar,
+			engineTurnOff = VehicleEngineSmallCar,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSmallCar,
+		}
+
+		extents = 2.2727 1.5758 5.1921,
+		mass = 575,
+		physicsChassisShape = 2.2727 1.5758 5.1921,
+		centerOfMassOffset = 0.0000 0.8182 0.4494,
+		shadowExtents = 2.2749 5.2189,
+		shadowOffset = -0.0032 0.4443,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 390,
+		rearEndHealth = 270,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9697 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9545 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 0.9772 0.3485 -1.3827,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9520 0.3485 -1.3139,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 2.0152 3.1818 1.5455,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0536 -3.2072 2.2121 1.7879,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8306 -1.6648 1.1212 0.6667,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1061 1.9242 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.1061 1.9242 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.1091 -1.3647 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.0995 -1.2928 0.0000 0.0000,
+		}
+
+		template = AccordAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_HondaAccord_HondaAccordDriver_SmashedRear,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_HondaAccord_HondaAccordPassenger_SmashedRear,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedRear,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedRear,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_HondaAccord_HondaAccordHood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.HondaAccordHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_HondaAccord_HondaAccordWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			parent = TrunkDoor,
+
+			model windshieldRear
+			{
+				file = SC_HondaAccord_HondaAccordRearWindshield_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedRear,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_HondaAccord_HondaAccordRearRightWindow_SmashedRear,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_HondaAccord_HondaAccordRearLeftWindow_SmashedRear,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordTrunk_SmashedRear,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.8254 0.4581,
+			extents = 2.2540 1.5714 5.1950,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0514 0.6667 -2.1170,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.6667 3.0303,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordBumper_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordWindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_HondaAccord_SC_HondaAccord_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDriver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordPassenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontPassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDouble_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|RearPassengerSeatDouble_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordHood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordRearRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordTrunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_AccordBumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordWindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedLeft|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_HondaAccordSmashedLeft
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_HondaAccord_SC_HondaAccord_SmashedLeft,
+			scale = 0.6600,
+			offset = 0.0000 -0.3485 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Mint,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Yellow,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_White,
+		}
+
+		textureMask = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_mask,
+		textureLights = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_lights,
+		textureDamage1Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage2Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage1Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage1,
+		textureDamage2Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSmallCar,
+			engineStart = VehicleEngineSmallCar,
+			engineTurnOff = VehicleEngineSmallCar,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSmallCar,
+		}
+
+		extents = 2.2727 1.5758 5.7273,
+		mass = 575,
+		physicsChassisShape = 2.2727 1.5758 5.7273,
+		centerOfMassOffset = 0.0000 0.8182 0.1818,
+		shadowExtents = 2.2749 5.7541,
+		shadowOffset = -0.0032 0.1767,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 390,
+		rearEndHealth = 270,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9245 0.3485 1.7728,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9933 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 0.9448 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9792 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0332 2.0152 3.1818 1.5455,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0064 -3.7424 2.2121 1.7879,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.6390 0.3179 1.3939 1.3939,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9811 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.6390 0.3179 1.3939 1.3939,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9811 0.3182 1.3939 1.3939,
+		}
+
+		area GasTank
+		{
+			xywh = 1.7860 -1.8788 1.1212 0.6667,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.0675 1.9243 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.1414 1.9242 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.0805 -1.4545 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1315 -1.4545 0.0000 0.0000,
+		}
+
+		template = AccordAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_HondaAccord_HondaAccordDriver_SmashedLeft,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_HondaAccord_HondaAccordPassenger_SmashedLeft,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedLeft,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedLeft,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_HondaAccord_HondaAccordHood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.HondaAccordHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_HondaAccord_HondaAccordWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			parent = TrunkDoor,
+
+			model windshieldRear
+			{
+				file = SC_HondaAccord_HondaAccordRearWindshield_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedLeft,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_HondaAccord_HondaAccordRearRightWindow_SmashedLeft,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_HondaAccord_HondaAccordRearLeftWindow_SmashedLeft,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordTrunk_SmashedLeft,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.8254 0.1905,
+			extents = 2.2540 1.5714 5.7302,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0067 0.6667 -2.6508,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0130 0.6667 3.0303,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordBumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordWindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_HondaAccord_SC_HondaAccord_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDriver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordPassenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontPassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDouble_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|RearPassengerSeatDouble_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordHood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordRearRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordTrunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_AccordBumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordWindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRight|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_HondaAccordSmashedRight
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_HondaAccord_SC_HondaAccord_SmashedRight,
+			scale = 0.6600,
+			offset = 0.0000 -0.3485 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Mint,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Yellow,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_White,
+		}
+
+		textureMask = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_mask,
+		textureLights = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_lights,
+		textureDamage1Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage2Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage1Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage1,
+		textureDamage2Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSmallCar,
+			engineStart = VehicleEngineSmallCar,
+			engineTurnOff = VehicleEngineSmallCar,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSmallCar,
+		}
+
+		extents = 2.2727 1.5758 5.7273,
+		mass = 575,
+		physicsChassisShape = 2.2727 1.5758 5.7273,
+		centerOfMassOffset = 0.0000 0.8182 0.1818,
+		shadowExtents = 2.2749 5.7541,
+		shadowOffset = -0.0032 0.1767,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 390,
+		rearEndHealth = 270,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9945 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9296 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0084 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9095 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0199 2.0152 3.1818 1.5455,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0139 -3.7424 2.2121 1.7879,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9785 0.3182 1.3939 1.3939,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.7105 0.3246 1.3939 1.3939,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9785 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.7105 0.3246 1.3939 1.3939,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8326 -1.8788 1.1212 0.6667,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1278 1.9242 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.0844 1.9242 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.1455 -1.4545 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.0574 -1.4545 0.0000 0.0000,
+		}
+
+		template = AccordAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_HondaAccord_HondaAccordDriver_SmashedRight,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_HondaAccord_HondaAccordPassenger_SmashedRight,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedRight,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedRight,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_HondaAccord_HondaAccordHood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.HondaAccordHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_HondaAccord_HondaAccordWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			parent = TrunkDoor,
+
+			model windshieldRear
+			{
+				file = SC_HondaAccord_HondaAccordRearWindshield_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedRight,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_HondaAccord_HondaAccordRearRightWindow_SmashedRight,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_HondaAccord_HondaAccordRearLeftWindow_SmashedRight,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordTrunk_SmashedRight,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.8254 0.1905,
+			extents = 2.2540 1.5714 5.7302,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0144 0.6667 -2.6508,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0059 0.6667 3.0303,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordBumper_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordWindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_HondaAccord_SC_HondaAccord_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		static = TRUE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDriver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|DriverSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordPassenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontPassengerSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordDouble_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|RearPassengerSeatDouble_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordHood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightWindowBone 1.0,
+		boneWeight = FrontRightWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftWindowBone 1.0,
+		boneWeight = FrontLeftWindowArmorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordRearRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|RearRightWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordRearLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|RearLeftWindow_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_HondaAccord_HondaAccordTrunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|Trunk_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = TrunkBone 1.0,
+	}
+
+	model SC_HondaAccord_AccordBumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontBumper_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+        scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontRightDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|FrontLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|RearRightArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordRearLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|RearLeftArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_HondaAccord_AccordWindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_HondaAccord_SC_SmashedRoof|WindshieldArmor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	vehicle SC_HondaAccordSmashedRoof
+	{
+		mechanicType = 1,
+		offRoadEfficiency = 1.5,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_HondaAccord_SC_HondaAccord_SmashedRoof,
+			scale = 0.6600,
+			offset = 0.0000 -0.3485 0.0000,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Red,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Blue,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Mint,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Yellow,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Brown,
+		}
+
+		skin
+		{
+			texture = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_White,
+		}
+
+		textureMask = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_mask,
+		textureLights = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_lights,
+		textureDamage1Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage2Overlay = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_blood,
+		textureDamage1Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage1,
+		textureDamage2Shell = Vehicles/HondaAccord/Vehicle_HondaAccord_SC_Damage2,
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+
+		sound
+		{
+			engine = VehicleEngineSmallCar,
+			engineStart = VehicleEngineSmallCar,
+			engineTurnOff = VehicleEngineSmallCar,
+			horn = VehicleHornStandard,
+			ignitionFail = VehicleIgnitionFailSmallCar,
+		}
+
+		extents = 2.2727 1.3292 5.7273,
+		mass = 575,
+		physicsChassisShape = 2.2727 1.3292 5.7273,
+		centerOfMassOffset = 0.0000 0.8182 0.1818,
+		shadowExtents = 2.2749 5.7541,
+		shadowOffset = -0.0032 0.1767,
+		engineForce = 3200,
+		gearRatioCount = 4,
+		maxSpeed = 100f,
+		engineLoudness = 70,
+		engineQuality = 75,
+		brakingForce = 55,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.95f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 40,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 14,
+		suspensionRestLength = 0.20f,
+		wheelFriction = 1.4f,
+		frontEndHealth = 390,
+		rearEndHealth = 270,
+		seats = 2,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 0.9691 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -0.9544 0.3485 1.7727,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 0.9697 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -0.9523 0.3485 -1.4848,
+			radius = 0.50f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat4,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4848 0.6970 -0.1818,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		passenger RearLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.0455 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearLeft,
+			}
+		}
+
+		passenger RearRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.4545 0.6061 -1.1061,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.1364 -0.4242 0.2576,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatRearRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0040 2.0152 3.1818 1.5455,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0000 -3.7424 2.2121 1.7879,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -1.9239 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearLeft
+		{
+			xywh = 1.9242 0.3182 1.3939 1.3939,
+		}
+
+		area SeatRearRight
+		{
+			xywh = -1.9239 0.3182 1.3939 1.3939,
+		}
+
+		area GasTank
+		{
+			xywh = 1.8030 -1.8788 1.1212 0.6667,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.1026 1.9242 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.1061 1.9242 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.1061 -1.4545 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.1045 -1.4545 0.0000 0.0000,
+		}
+
+		template = AccordAttachments,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCSeat/part/SeatRearLeft,
+		template = SCSeat/part/SeatRearRight,
+		template = SCGloveBox,
+		template = SCGasTankSmall,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+		part SeatFrontLeft
+		{
+			model seatfrontLeft
+			{
+				file = SC_HondaAccord_HondaAccordDriver_SmashedRoof,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model seatfrontRight
+			{
+				file = SC_HondaAccord_HondaAccordPassenger_SmashedRoof,
+			}
+		}
+
+		part SeatRearLeft
+		{
+			model seatrearLeft
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedRoof,
+			}
+		}
+
+		part SeatRearRight
+		{
+			model seatrearRight
+			{
+				file = SC_HondaAccord_HondaAccordDouble_SmashedRoof,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_HondaAccord_HondaAccordHood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.HondaAccordHoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_HondaAccord_HondaAccordWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			parent = TrunkDoor,
+
+			model windshieldRear
+			{
+				file = SC_HondaAccord_HondaAccordRearWindshield_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.HondaAccordWindshieldSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = Window/part/WindowRearLeft,
+		template = Window/part/WindowRearRight,
+
+		part WindowFrontRight
+		{
+			model windowFR
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontRightWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+		}
+
+		part WindowFrontLeft
+		{
+			model windowFL
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftWindow_SmashedRoof,
+			}
+
+			anim ClosedToOpen
+			{
+				anim = FrontLeftWindowClosing,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+		}
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_HondaAccord_HondaAccordRearRightWindow_SmashedRoof,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearRight,
+		}
+
+		part WindowRearLeft
+		{
+			model windowRL
+			{
+				file = SC_HondaAccord_HondaAccordRearLeftWindow_SmashedRoof,
+			}
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			itemType = SCKCO.HondaAccordWindowSC,
+			category = SCUCKwindows,
+			area = SeatRearLeft,
+		}
+
+		part DoorFrontRight
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontRightDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontRightDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontRightDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		part DoorFrontLeft
+		{
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordFrontLeftDoor_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				rate = 2.0,
+			}
+
+			anim Open
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = FrontLeftDoorClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordDoorSC,
+		}
+
+		template = TrunkDoor,
+
+		part TrunkDoor
+		{
+			table install
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Advanced Mechanics,
+			}
+
+			model Default
+			{
+				file = SC_HondaAccord_HondaAccordTrunk_SmashedRoof,
+				offset = 0 0 0,
+				rotate = 0 0 0,
+				scale = 1.0,
+			}
+
+			anim Close
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = TrunkClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = TrunkClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			itemType = SCKCO.HondaAccordTrunkLidSC,
+		}
+
+		template = Trunk/part/TruckBed,
+		template = SCTireNormal,
+		
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = HondaAccordwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		physics box
+		{
+			offset = 0.0000 0.7021 0.1905,
+			extents = 2.2540 1.3248 5.7302,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.6667 -2.6508,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.6667 3.0303,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordBumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontRightDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftDoor
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordFrontLeftDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearLeftWindow
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordRearLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_HondaAccord_AccordWindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}

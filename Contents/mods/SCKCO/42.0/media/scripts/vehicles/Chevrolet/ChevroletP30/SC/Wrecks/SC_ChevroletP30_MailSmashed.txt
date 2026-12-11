@@ -1,0 +1,4163 @@
+module Base
+{
+	model SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30Civ_SC_SmashedFront|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Driver_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Hood_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30Bumper_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|Bullbar_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30HoodArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|HoodArmor_obj,
+		shader = SC_vehicle_noreflect,
+        static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|RearDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+        boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedFront|WindshieldArmor_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletP30_MailSmashedFront
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedFront,
+			scale = 0.5700,
+			offset = 0.0000 0.1754 0.0877,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanMail_SC,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanUPZ_SC,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/StepVanP30/Vehicle_StepVanP30_mask,
+		textureLights = Vehicles/StepVanP30/Vehicle_StepVanP30_lights,
+		textureDamage1Shell = Vehicles/StepVanP30/Vehicle_StepVanP30_Damage1,
+		textureDamage2Shell= Vehicles/StepVanP30/Vehicle_StepVanP30_damage2,
+		textureDamage1Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+		textureDamage2Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+
+		sound
+		{
+			engine = VehicleEngineStepVan,
+			engineStart = VehicleEngineStepVan,
+			engineTurnOff = VehicleEngineStepVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailStepVan,
+		}
+
+		extents = 3.1930 3.7193 7.3149,
+		mass = 1400,
+		physicsChassisShape = 3.1930 3.7193 7.3149,
+		centerOfMassOffset = 0.0000 1.8596 -1.0793,
+		shadowExtents = 3.2617 8.9399,
+		shadowOffset = -0.0067 -1.1223,
+		maxSpeed = 70f,
+		engineForce = 4000,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 810,
+		rearEndHealth = 570,
+		seats = 4,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2130 0.0877 1.5338,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2823 0.0877 1.7422,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.1404 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.1404 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.1352 3.8062 3.2281 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.2456 0.7821 1.1228 1.1228,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.2457 0.7859 1.1228 1.1228,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0037 -5.4737 3.1579 1.1228,
+		}
+
+		area GasTank
+		{
+			xywh = 2.2456 -3.4386 1.0877 0.5965,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.5419 1.5399 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6444 1.8388 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6140 -2.7895 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6140 -2.7895 0.0000 0.0000,
+		}
+
+		template = P30Attachments,
+		template = specials/part/BackUpAlarmSC,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = Trunk/part/TruckBed,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+
+
+		part SeatFrontLeft
+		{
+			model SeatfrontLeft
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Driver_SmashedFront,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model SeatfrontRight
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedFront,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Hood_SmashedFront,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyP30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedFront,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedFront,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30RearWindowsSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Door/part/DoorRearLeft,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = TrunkDoor,
+
+		part WindowFrontRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFR
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedFront,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFL
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedFront,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+        part DoorFrontRight
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedFront,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorFrontLeft
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedFront,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TrunkDoor
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedFront,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorRearLeft
+        {
+            category = nodisplay,
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TruckBed
+        {
+            area = TruckBed,
+
+            container
+            {
+                capacity = 100,
+                conditionAffectsCapacity = FALSE,
+                test = Vehicles.ContainerAccess.BackOfTruck,
+            }
+        }
+
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.8596 -1.0793,
+			extents = 3.1754 3.7193 7.3325,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0000 0.2105 -5.1228,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.1352 0.0000 2.7427,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30Bumper_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorHood
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30HoodArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedFront,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedFront,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30Civ_SC_SmashedRear|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Driver_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Hood_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30Bumper_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|Bullbar_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30HoodArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|HoodArmor_obj,
+		shader = SC_vehicle_noreflect,
+        static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|RearDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+        boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRear|WindshieldArmor_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletP30_MailSmashedRear
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedRear,
+			scale = 0.5700,
+			offset = 0.0000 0.1754 0.0877,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanMail_SC,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanUPZ_SC,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/StepVanP30/Vehicle_StepVanP30_mask,
+		textureLights = Vehicles/StepVanP30/Vehicle_StepVanP30_lights,
+		textureDamage1Shell = Vehicles/StepVanP30/Vehicle_StepVanP30_Damage1,
+		textureDamage2Shell= Vehicles/StepVanP30/Vehicle_StepVanP30_damage2,
+		textureDamage1Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+		textureDamage2Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+
+		sound
+		{
+			engine = VehicleEngineStepVan,
+			engineStart = VehicleEngineStepVan,
+			engineTurnOff = VehicleEngineStepVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailStepVan,
+		}
+
+		extents = 3.1930 3.7193 7.4164,
+		mass = 1400,
+		physicsChassisShape = 3.1930 3.7193 7.4164,
+		centerOfMassOffset = 0.0000 1.8596 -0.2696,
+		shadowExtents = 3.2617 9.0414,
+		shadowOffset = -0.0067 -0.3126,
+		maxSpeed = 70f,
+		engineForce = 4000,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 810,
+		rearEndHealth = 570,
+		seats = 4,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2632 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2632 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.1478 0.0877 -2.7656,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.1376 0.0877 -2.7156,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 4.6667 3.2281 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.2456 0.7895 1.1228 1.1228,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.2456 0.7895 1.1228 1.1228,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.1107 -4.7151 3.1579 1.1228,
+		}
+
+		area GasTank
+		{
+			xywh = 2.2629 -3.1768 1.0877 0.5965,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6140 2.1754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6140 2.1754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6103 -2.7098 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6063 -2.6511 0.0000 0.0000,
+		}
+
+		template = P30Attachments,
+		template = specials/part/BackUpAlarmSC,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = Trunk/part/TruckBed,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+
+
+		part SeatFrontLeft
+		{
+			model SeatfrontLeft
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Driver_SmashedRear,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model SeatfrontRight
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedRear,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Hood_SmashedRear,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyP30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedRear,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedRear,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30RearWindowsSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Door/part/DoorRearLeft,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = TrunkDoor,
+
+		part WindowFrontRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFR
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedRear,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFL
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedRear,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+        part DoorFrontRight
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedRear,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorFrontLeft
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedRear,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TrunkDoor
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedRear,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorRearLeft
+        {
+            category = nodisplay,
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TruckBed
+        {
+            area = TruckBed,
+
+            container
+            {
+                capacity = 100,
+                conditionAffectsCapacity = FALSE,
+                test = Vehicles.ContainerAccess.BackOfTruck,
+            }
+        }
+
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.8596 -0.2696,
+			extents = 3.1754 3.7193 7.4340,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.1077 0.2105 -4.3638,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.0000 3.6032,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30Bumper_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorHood
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30HoodArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedRear,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedRear,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30Civ_SC_SmashedLeft|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Driver_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Hood_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30Bumper_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|Bullbar_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30HoodArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|HoodArmor_obj,
+		shader = SC_vehicle_noreflect,
+        static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|RearDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+        boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedLeft|WindshieldArmor_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletP30_MailSmashedLeft
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedLeft,
+			scale = 0.5700,
+			offset = 0.0000 0.1754 0.0877,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanMail_SC,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanUPZ_SC,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/StepVanP30/Vehicle_StepVanP30_mask,
+		textureLights = Vehicles/StepVanP30/Vehicle_StepVanP30_lights,
+		textureDamage1Shell = Vehicles/StepVanP30/Vehicle_StepVanP30_Damage1,
+		textureDamage2Shell= Vehicles/StepVanP30/Vehicle_StepVanP30_damage2,
+		textureDamage1Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+		textureDamage2Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+
+		sound
+		{
+			engine = VehicleEngineStepVan,
+			engineStart = VehicleEngineStepVan,
+			engineTurnOff = VehicleEngineStepVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailStepVan,
+		}
+
+		extents = 3.1930 3.7193 8.1754,
+		mass = 1400,
+		physicsChassisShape = 3.1930 3.7193 8.1754,
+		centerOfMassOffset = 0.0000 1.8596 -0.6491,
+		shadowExtents = 3.2617 9.8004,
+		shadowOffset = -0.0067 -0.6921,
+		maxSpeed = 70f,
+		engineForce = 4000,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 810,
+		rearEndHealth = 570,
+		seats = 4,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2102 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.3151 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.0953 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.1853 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = -0.0213 4.6667 3.2281 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.0194 0.7885 1.1228 1.1228,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.3297 0.7895 1.1228 1.1228,
+		}
+
+		area TruckBed
+		{
+			xywh = -0.0069 -5.4737 3.1579 1.1228,
+		}
+
+		area GasTank
+		{
+			xywh = 2.2141 -3.4386 1.0877 0.5965,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.5634 2.1754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6636 2.1754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.5662 -2.7895 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6612 -2.7895 0.0000 0.0000,
+		}
+
+		template = P30Attachments,
+		template = specials/part/BackUpAlarmSC,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = Trunk/part/TruckBed,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+
+
+		part SeatFrontLeft
+		{
+			model SeatfrontLeft
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Driver_SmashedLeft,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model SeatfrontRight
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedLeft,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Hood_SmashedLeft,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyP30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedLeft,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedLeft,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30RearWindowsSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Door/part/DoorRearLeft,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = TrunkDoor,
+
+		part WindowFrontRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFR
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedLeft,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFL
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedLeft,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+        part DoorFrontRight
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedLeft,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorFrontLeft
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedLeft,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TrunkDoor
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedLeft,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorRearLeft
+        {
+            category = nodisplay,
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TruckBed
+        {
+            area = TruckBed,
+
+            container
+            {
+                capacity = 100,
+                conditionAffectsCapacity = FALSE,
+                test = Vehicles.ContainerAccess.BackOfTruck,
+            }
+        }
+
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.8596 -0.6491,
+			extents = 3.1754 3.7193 8.1930,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0106 0.2105 -5.1228,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = -0.0213 0.0000 3.6032,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30Bumper_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorHood
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30HoodArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedLeft,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedLeft,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30Civ_SC_SmashedRight|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Driver_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Hood_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30Bumper_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|Bullbar_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30HoodArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|HoodArmor_obj,
+		shader = SC_vehicle_noreflect,
+        static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|RearDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+        boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRight|WindshieldArmor_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletP30_MailSmashedRight
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedRight,
+			scale = 0.5700,
+			offset = 0.0000 0.1754 0.0877,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanMail_SC,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanUPZ_SC,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/StepVanP30/Vehicle_StepVanP30_mask,
+		textureLights = Vehicles/StepVanP30/Vehicle_StepVanP30_lights,
+		textureDamage1Shell = Vehicles/StepVanP30/Vehicle_StepVanP30_Damage1,
+		textureDamage2Shell= Vehicles/StepVanP30/Vehicle_StepVanP30_damage2,
+		textureDamage1Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+		textureDamage2Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+
+		sound
+		{
+			engine = VehicleEngineStepVan,
+			engineStart = VehicleEngineStepVan,
+			engineTurnOff = VehicleEngineStepVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailStepVan,
+		}
+
+		extents = 3.1930 3.7193 8.1754,
+		mass = 1400,
+		physicsChassisShape = 3.1930 3.7193 8.1754,
+		centerOfMassOffset = 0.0000 1.8596 -0.6491,
+		shadowExtents = 3.2617 9.8004,
+		shadowOffset = -0.0067 -0.6921,
+		maxSpeed = 70f,
+		engineForce = 4000,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 810,
+		rearEndHealth = 570,
+		seats = 4,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2936 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2328 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.2086 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.0628 0.0877 -2.8771,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0096 4.6667 3.2281 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.3088 0.7895 1.1228 1.1228,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.1715 0.7896 1.1228 1.1228,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0268 -5.4737 3.1579 1.1228,
+		}
+
+		area GasTank
+		{
+			xywh = 2.2988 -3.4386 1.0877 0.5965,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6425 2.1754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.5854 2.1754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6845 -2.7895 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.5211 -2.7894 0.0000 0.0000,
+		}
+
+		template = P30Attachments,
+		template = specials/part/BackUpAlarmSC,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = Trunk/part/TruckBed,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+
+
+		part SeatFrontLeft
+		{
+			model SeatfrontLeft
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Driver_SmashedRight,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model SeatfrontRight
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedRight,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Hood_SmashedRight,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyP30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedRight,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedRight,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30RearWindowsSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Door/part/DoorRearLeft,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = TrunkDoor,
+
+		part WindowFrontRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFR
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedRight,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFL
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedRight,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+        part DoorFrontRight
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedRight,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorFrontLeft
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedRight,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TrunkDoor
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedRight,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorRearLeft
+        {
+            category = nodisplay,
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TruckBed
+        {
+            area = TruckBed,
+
+            container
+            {
+                capacity = 100,
+                conditionAffectsCapacity = FALSE,
+                test = Vehicles.ContainerAccess.BackOfTruck,
+            }
+        }
+
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.8596 -0.6491,
+			extents = 3.1754 3.7193 8.1930,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = 0.0231 0.2105 -5.1228,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0096 0.0000 3.6032,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30Bumper_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorHood
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30HoodArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedRight,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedRight,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+	model SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30Civ_SC_SmashedRoof|base_mesh,
+		shader = vehicle_norandom_multiuv_noreflect,
+		invertX = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Driver_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontLeftSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontRightSeat_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Hood_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|Hood_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = HoodBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|Windshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|RearWindshield_obj,
+		shader = vehicleutest,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontRightWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontLeftWindow_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontRightDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontLeftDoor_obj,
+		shader = vehicleutest,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|RearDoor_obj,
+		shader = SC_vehicle_noreflect,
+		scale = 1,
+		static = FALSE,
+		boneWeight = RearRightDoorBone 1.0,
+		boneWeight = RearLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30Bumper_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|Bullbar_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontRightWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|FrontLeftWindowArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = FrontLeftDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30HoodArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|HoodArmor_obj,
+		shader = SC_vehicle_noreflect,
+        static = FALSE,
+		scale = 1,
+	}
+
+	model SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|RearDoorArmor_obj,
+		shader = SC_vehicle_noreflect,
+		static = FALSE,
+		scale = 1,
+		boneWeight = RearLeftDoorBone 1.0,
+        boneWeight = RearRightDoorBone 1.0,
+	}
+
+	model SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_StepVanP30_SC_Vehicle_StepVanP30Civ_SC_SmashedRoof|WindshieldArmor_obj,
+        texture = Vehicles/StepVanP30/P30StaticArmorParts,
+		scale = 1,
+	}
+
+	vehicle SC_ChevroletP30_MailSmashedRoof
+	{
+		mechanicType = 2,
+		offRoadEfficiency = 1.1,
+		engineRepairLevel = 4,
+		playerDamageProtection = 1.3,
+
+		model
+		{
+			file = SC_ChevroletP30_Mail_SC_StepVanP30Civ_SmashedRoof,
+			scale = 0.5700,
+			offset = 0.0000 0.1754 0.0877,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanMail_SC,
+		}
+
+		skin
+		{
+			texture = Vehicles/StepVanP30/Vehicle_P30StepVanUPZ_SC,
+		}
+
+		textureRust = Vehicles/SharedTextures/vehicle_norust,
+		textureMask = Vehicles/StepVanP30/Vehicle_StepVanP30_mask,
+		textureLights = Vehicles/StepVanP30/Vehicle_StepVanP30_lights,
+		textureDamage1Shell = Vehicles/StepVanP30/Vehicle_StepVanP30_Damage1,
+		textureDamage2Shell= Vehicles/StepVanP30/Vehicle_StepVanP30_damage2,
+		textureDamage1Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+		textureDamage2Overlay = Vehicles/StepVanP30/Vehicle_StepVanP30_blood,
+
+		sound
+		{
+			engine = VehicleEngineStepVan,
+			engineStart = VehicleEngineStepVan,
+			engineTurnOff = VehicleEngineStepVan,
+			horn = VehicleHornVan,
+			ignitionFail = VehicleIgnitionFailStepVan,
+		}
+
+		extents = 3.1930 3.1686 8.1754,
+		mass = 1400,
+		physicsChassisShape = 3.1930 3.1686 8.1754,
+		centerOfMassOffset = 0.0000 1.8596 -0.6491,
+		shadowExtents = 3.2617 9.8004,
+		shadowOffset = -0.0067 -0.6921,
+		maxSpeed = 70f,
+		engineForce = 4000,
+		engineQuality = 70,
+		engineLoudness = 100,
+		brakingForce = 60,
+		stoppingMovementForce = 4.0f,
+		rollInfluence = 0.50f,
+		steeringIncrement = 0.04,
+		steeringClamp = 0.3,
+		suspensionStiffness = 45,
+		suspensionCompression = 3.83,
+		suspensionDamping = 2.88,
+		maxSuspensionTravelCm = 12,
+		suspensionRestLength = 0.5,
+		wheelFriction = 1.6f,
+		frontEndHealth = 810,
+		rearEndHealth = 570,
+		seats = 4,
+		isSmallVehicle = false,
+
+		wheel FrontLeft
+		{
+			front = true,
+			offset = 1.2608 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel FrontRight
+		{
+			front = true,
+			offset = -1.2632 0.0877 2.0877,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearLeft
+		{
+			front = false,
+			offset = 1.1404 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		wheel RearRight
+		{
+			front = false,
+			offset = -1.1404 0.0877 -2.8772,
+			radius = 0.60f,
+			width = 0.30f,
+		}
+
+		template = PassengerSeat2,
+
+		passenger FrontLeft
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = 0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = 2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontLeft,
+			}
+		}
+
+		passenger FrontRight
+		{
+			showPassenger = true,
+			hasRoof = true,
+
+			position inside
+			{
+				offset = -0.7368 1.3860 1.0175,
+				rotate = 0.0000 0.0000 0.0000,
+			}
+
+			position outside
+			{
+				offset = -2.3684 -0.5789 1.5614,
+				rotate = 0.0000 0.0000 0.0000,
+				area = SeatFrontRight,
+			}
+		}
+
+		area Engine
+		{
+			xywh = 0.0000 4.6667 3.2281 2.0000,
+		}
+
+		area SeatFrontLeft
+		{
+			xywh = 2.2456 0.7895 1.1228 1.1228,
+		}
+
+		area SeatFrontRight
+		{
+			xywh = -2.2289 0.7895 1.1228 1.1228,
+		}
+
+		area TruckBed
+		{
+			xywh = 0.0037 -5.4737 3.1579 1.1228,
+		}
+
+		area GasTank
+		{
+			xywh = 2.2456 -3.4386 1.0877 0.5965,
+		}
+
+		area TireFrontLeft
+		{
+			xywh = 1.6040 2.1754 0.0000 0.0000,
+		}
+
+		area TireFrontRight
+		{
+			xywh = -1.6140 2.1754 0.0000 0.0000,
+		}
+
+		area TireRearLeft
+		{
+			xywh = 1.6140 -2.7895 0.0000 0.0000,
+		}
+
+		area TireRearRight
+		{
+			xywh = -1.6139 -2.7895 0.0000 0.0000,
+		}
+
+		template = P30Attachments,
+		template = specials/part/BackUpAlarmSC,
+		template = SCSeat/part/SeatFrontLeft,
+		template = SCSeat/part/SeatFrontRight,
+		template = SCGloveBox,
+		template = Trunk/part/TruckBed,
+		template = SCGasTankBig,
+		template = SCBattery,
+		template = Engine,
+		template = SCMufflerNormal,
+
+
+
+		part SeatFrontLeft
+		{
+			model SeatfrontLeft
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Driver_SmashedRoof,
+			}
+		}
+
+		part SeatFrontRight
+		{
+			model SeatfrontRight
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Passenger_SmashedRoof,
+			}
+		}
+
+		part Muffler
+		{
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = EngineDoor,
+
+		part EngineDoor
+		{
+			model engineDoor
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Hood_SmashedRoof,
+			}
+
+			anim Close
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				rate = 1.5,
+			}
+
+			anim Open
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				rate = 1.0,
+			}
+
+			anim Closed
+			{
+				anim = HoodClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = HoodClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			itemType = SCKCO.ChevyP30HoodSC,
+		}
+
+		part Heater
+		{
+			category = engine,
+
+			lua
+			{
+				update = Vehicles.Update.Heater,
+			}
+		}
+
+		template = Windshield/part/Windshield,
+		template = Windshield/part/WindshieldRear,
+
+		part Windshield
+		{
+			model windshieldFront
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30Windshield_SmashedRoof,
+			}
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30WindshieldSC,
+		}
+
+		part WindshieldRear
+		{
+			model windshieldRear
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30RearWindshield_SmashedRoof,
+			}
+
+			parent = TrunkDoor,
+
+			table install
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				recipes = Intermediate Mechanics,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
+
+			category = SCUCKwindows,
+			itemType = SCKCO.ChevyP30RearWindowsSC,
+		}
+
+		template = Door/part/DoorFrontLeft,
+		template = Door/part/DoorFrontRight,
+		template = Door/part/DoorRearRight,
+		template = Door/part/DoorRearLeft,
+		template = Window/part/WindowFrontLeft,
+		template = Window/part/WindowFrontRight,
+		template = TrunkDoor,
+
+		part WindowFrontRight
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFR
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontRightWindow_SmashedRoof,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontRight,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+		part WindowFrontLeft
+		{
+			window
+			{
+				openable = false,
+			}
+
+			model windowFL
+			{
+				file = SC_ChevroletP30_Mail_StepVanP30FrontLeftWindow_SmashedRoof,
+			}
+
+			category = SCUCKwindows,
+			parent = DoorFrontLeft,
+			area = SeatFrontLeft,
+			itemType = SCKCO.ChevyP30WindowSC,
+		}
+
+        part DoorFrontRight
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontRightDoor_SmashedRoof,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontRightDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontRightDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorFrontLeft
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30FrontLeftDoor_SmashedRoof,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = FrontLeftDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TrunkDoor
+        {
+            model Default
+            {
+                file = SC_ChevroletP30_Mail_StepVanP30Trunk_SmashedRoof,
+                offset = 0.0000 0.0000 0.0000,
+                rotate = 0.0000 0.0000 0.0000,
+            }
+
+            anim Close
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                rate = 2.0,
+            }
+
+            anim Open
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                rate = 1.0,
+            }
+
+            anim Closed
+            {
+                anim = RearDoorClosing,
+                reverse = FALSE,
+                animate = FALSE,
+            }
+
+            anim Opened
+            {
+                anim = RearDoorClosing,
+                reverse = TRUE,
+                animate = FALSE,
+            }
+
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part DoorRearLeft
+        {
+            category = nodisplay,
+            itemType = SCKCO.ChevyP30DoorSC,
+        }
+
+        part TruckBed
+        {
+            area = TruckBed,
+
+            container
+            {
+                capacity = 100,
+                conditionAffectsCapacity = FALSE,
+                test = Vehicles.ContainerAccess.BackOfTruck,
+            }
+        }
+
+		template = SCTireNormal,
+		
+
+		part TireFrontLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelleft,
+			}
+		}
+
+		part TireFrontRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30frontwheelright,
+			}
+		}
+
+		part TireRearLeft
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelleft,
+			}
+		}
+
+		part TireRearRight
+		{
+			model InflatedTirePlusWheel
+			{
+				file = StepVanP30backwheelright,
+			}
+		}
+
+		template = Brake,
+
+		part Brake*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCSuspensionNormal,
+
+		part Suspension*
+		{
+			table install
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+
+			table uninstall
+			{
+				skills = Mechanics:4,
+				recipes = Intermediate Mechanics,
+			}
+		}
+
+		template = SCRadio,
+		template = Headlight,
+
+		part PassengerCompartment
+		{
+			category = nodisplay,
+
+			lua
+			{
+				update = Vehicles.Update.PassengerCompartment,
+			}
+		}
+
+		physics box
+		{
+			offset = 0.0000 1.5842 -0.6491,
+			extents = 3.1754 3.1686 8.1930,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment trailer
+		{
+			offset = -0.0000 0.2105 -5.1228,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = -1.0000,
+		}
+
+		attachment trailerfront
+		{
+			offset = 0.0000 0.0000 3.6032,
+			rotate = 0.0000 0.0000 0.0000,
+			zoffset = 1.0000,
+		}
+
+		part SCArmorBumper
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30Bumper_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontRightWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontRightWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorFrontLeftWindow
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30FrontLeftWindowArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorHood
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30HoodArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorRearRightDoor
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30RearDoorArmor_SmashedRoof,
+			}
+		}
+
+		part SCArmorWindshield
+		{
+			model Default
+			{
+				file = SC_ChevroletP30_Mail_P30WindshieldArmor_SmashedRoof,
+			}
+		}
+
+		part SCWreck
+		{
+			category = nodisplay,
+
+			lua
+			{
+				create = SCWrecks.Create,
+				checkEngine = SCWrecks.CheckEngine,
+			}
+		}
+	}
+
+}
