@@ -54,12 +54,16 @@ FOOT_MAGIC = b"\xf8\x5a\x8c\x6a\xde\xf5\xd9\x7e\xec\xe9\x0c\xe3\x75\x8f\x29\x0b"
 
 
 class Elem:
-    __slots__ = ("id", "props", "elems")
+    # props: [typecode, value, array_encoding]; sentinel: source had a null record (None = rule).
+    # Encoding and null records are reproduced exactly: PZ's loader misreads skinning matrices
+    # and animation layers when they differ from the Blender-exported original.
+    __slots__ = ("id", "props", "elems", "sentinel")
 
     def __init__(self, id_, props=None, elems=None):
         self.id = id_
-        self.props = props if props is not None else []   # list of [typecode, value]
+        self.props = props if props is not None else []
         self.elems = elems if elems is not None else []
+        self.sentinel = None
 
     def kids(self, name):
         return [e for e in self.elems if e.id == name]
@@ -87,11 +91,11 @@ def _read_elem(data, off, wide):
         off += 1
         if t in SCALAR_FMT:
             fmt = SCALAR_FMT[t]
-            e.props.append([t, struct.unpack_from(fmt, data, off)[0]])
+            e.props.append([t, struct.unpack_from(fmt, data, off)[0], None])
             off += struct.calcsize(fmt)
         elif t in (b"S", b"R"):
             n = struct.unpack_from("<I", data, off)[0]
-            e.props.append([t, bytes(data[off + 4:off + 4 + n])])
+            e.props.append([t, bytes(data[off + 4:off + 4 + n]), None])
             off += 4 + n
         elif t in ARR_DT:
             n, enc, clen = struct.unpack_from("<III", data, off)
@@ -102,12 +106,14 @@ def _read_elem(data, off, wide):
             arr = np.frombuffer(raw, dtype=ARR_DT[t]).copy()
             if len(arr) != n:
                 raise ValueError("FBX array length mismatch in %r" % e.id)
-            e.props.append([t, arr])
+            e.props.append([t, arr, enc])
         else:
             raise ValueError("unknown FBX property type %r in %r" % (t, e.id))
+    e.sentinel = False
     while off < end:
         child, off = _read_elem(data, off, wide)
         if child is None:
+            e.sentinel = True
             break
         e.elems.append(child)
     return e, end
@@ -126,8 +132,10 @@ def read_fbx(path):
         if e is None:
             break
         root.elems.append(e)
-    foot_id = data[off:off + 16]
-    return root, ver, foot_id
+    # Footer: <zero prefix> <16-byte id> ... version, 120 zeros, magic. Keep prefix + id verbatim.
+    tail = data[off:]
+    k = next((i for i, b in enumerate(tail) if b), len(tail))
+    return root, ver, tail[:k + 16]
 
 
 def _write_elem(buf, e, wide):
@@ -135,7 +143,7 @@ def _write_elem(buf, e, wide):
     buf += b"\0" * (24 if wide else 12)
     buf += bytes([len(e.id)]) + e.id
     pstart = len(buf)
-    for t, v in e.props:
+    for t, v, enc in e.props:
         buf += t
         if t in SCALAR_FMT:
             buf += struct.pack(SCALAR_FMT[t], v)
@@ -143,17 +151,15 @@ def _write_elem(buf, e, wide):
             buf += struct.pack("<I", len(v)) + v
         else:
             raw = np.ascontiguousarray(v, dtype=ARR_DT[t]).tobytes()
-            if len(raw) >= 128:
+            if enc if enc is not None else len(raw) > 128:
                 comp = zlib.compress(raw, 1)
                 buf += struct.pack("<III", len(v), 1, len(comp)) + comp
             else:
                 buf += struct.pack("<III", len(v), 0, len(raw)) + raw
     plen = len(buf) - pstart
-    if e.elems:
-        for c in e.elems:
-            _write_elem(buf, c, wide)
-        buf += b"\0" * (25 if wide else 13)
-    elif not e.props:
+    for c in e.elems:
+        _write_elem(buf, c, wide)
+    if e.sentinel if e.sentinel is not None else (e.elems or not e.props):
         buf += b"\0" * (25 if wide else 13)
     fmt = "<QQQ" if wide else "<III"
     struct.pack_into(fmt, buf, hdr, len(buf), len(e.props), plen)
@@ -165,7 +171,7 @@ def write_fbx(path, root, ver, foot_id):
     for e in root.elems:
         _write_elem(buf, e, wide)
     buf += b"\0" * (25 if wide else 13)
-    buf += foot_id + b"\0" * 4
+    buf += foot_id + b"\0" * 4  # foot_id = original zero prefix + footer id
     pad = ((len(buf) + 15) & ~15) - len(buf)
     buf += b"\0" * (pad or 16)
     buf += struct.pack("<I", ver) + b"\0" * 120 + FOOT_MAGIC
