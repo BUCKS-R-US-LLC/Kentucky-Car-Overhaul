@@ -12,7 +12,8 @@ local JAM_RULES = {
 
 local function isSCWreck(vehicle)
     local scriptName = vehicle and vehicle:getScriptName()
-    local base, side = scriptName and string.match(scriptName, "^(.+)Smashed(%a+)$")
+    if type(scriptName) ~= "string" then return false end
+    local base, side = string.match(scriptName, "^(.+)Smashed(%a+)$")
     return base ~= nil and string.find(base, "SC", 1, true) ~= nil and JAM_RULES[side] ~= nil
 end
 
@@ -23,8 +24,6 @@ local function isJammed(part, vehicle)
     local scriptName = vehicle:getScriptName()
     local _, side = string.match(scriptName, "^(.+)Smashed(%a+)$")
 	local rule = JAM_RULES[side][part:getId()]
-	-- Deterministic impact-side jams must not depend on replicated part metadata.
-	if rule and rule >= 100 then return true end
 	if SCWrecks and SCWrecks.IsJammed then
 		return SCWrecks.IsJammed(part, vehicle)
 	end
