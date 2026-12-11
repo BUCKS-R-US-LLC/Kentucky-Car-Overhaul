@@ -35,7 +35,7 @@ module Base
 		mesh = vehicles/AMGeneral/Vehicle_HM998Hardtop_SC|RearLeftContainer_obj,
 		shader = SC_vehicle_noreflect,
 		scale = 1,
-		static = TRUE,
+		static = FALSE,
 		boneWeight = RearLeftContainerBone 1.0,
 	}
 	
@@ -44,7 +44,7 @@ module Base
 		mesh = vehicles/AMGeneral/Vehicle_HM998Hardtop_SC|RearRightContainer_obj,
 		shader = SC_vehicle_noreflect,
 		scale = 1,
-		static = TRUE,
+		static = FALSE,
 		boneWeight = RearRightContainerBone 1.0,
 	}
 
@@ -302,62 +302,6 @@ module Base
 			category = SCUCKaccessories,
 			itemType = SCKCO.M1025SlantBaseSC,
 		}
-
-		part M998RearLeftContainer
-		{
-			model HM998RearLeftContainer
-			{
-				file = HM998RearLeftContainer,
-			}
-
-			area = SideContainer1,
-			category = nodisplay,
-			itemType = Base.NormalTrunk,
-			mechanicRequireKey = false,
-			repairMechanic = false,
-			container
-			{
-				capacity = 10,
-				conditionAffectsCapacity = false,
-				/* FIXME: This should be "ContainerAccess.TruckBed" */
-				test = Vehicles.ContainerAccess.TruckBed,
-			}
-			lua
-			{
-				create = Vehicles.Create.Default,
-			}
-
-			category = SCUCKaccessories,
-			itemType = SCKCO.M1025SlantBaseSC,
-		}
-
-		part M998RearRightContainer
-		{
-			model HM998RearRightContainer
-			{
-				file = HM998RearRightContainer,
-			}
-
-			area = SideContainer2,
-			category = nodisplay,
-			itemType = Base.NormalTrunk,
-			mechanicRequireKey = false,
-			repairMechanic = false,
-			container
-			{
-				capacity = 10,
-				conditionAffectsCapacity = false,
-				/* FIXME: This should be "ContainerAccess.TruckBed" */
-				test = Vehicles.ContainerAccess.TruckBed,
-			}
-			lua
-			{
-				create = Vehicles.Create.Default,
-			}
-
-			category = SCUCKaccessories,
-			itemType = SCKCO.M1025SlantBaseSC,
-		}
     }
 
     template vehicle M998Hardtop3ToneAttachments
@@ -543,62 +487,222 @@ module Base
 			category = SCUCKaccessories,
 			itemType = SCKCO.M1025SlantBaseSC,
 		}
+    }
 
-		part M998RearLeftContainer
+	/* Lid (door) and container share an area; DoorInArea gates each container on its own lid. */
+	template vehicle M998HardtopContainers
+	{
+		part M998RearLeftContainerLid
 		{
-			model HM998RearLeftContainer
+			area = SideContainer1,
+			category = nodisplay,
+			itemType = SCKCO.FillerPartSC,
+			mechanicRequireKey = false,
+			repairMechanic = false,
+
+			model Default
 			{
 				file = HM998RearLeftContainer,
 			}
 
+			door
+			{
+			}
+
+			anim Open
+			{
+				anim = RearLeftContainerClosing,
+				reverse = FALSE,
+				rate = 1.0,
+				sound = VehicleTrunkOpenStandard,
+			}
+
+			anim Close
+			{
+				anim = RearLeftContainerClosing,
+				reverse = TRUE,
+				rate = 1.5,
+				sound = VehicleTrunkCloseStandard,
+			}
+
+			anim Closed
+			{
+				anim = RearLeftContainerClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearLeftContainerClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			anim Lock
+			{
+				sound = LockVehicleDoorStandard,
+			}
+
+			anim Unlock
+			{
+				sound = UnlockVehicleDoorStandard,
+			}
+
+			anim IsLocked
+			{
+				sound = VehicleDoorIsLockedStandard,
+			}
+
+			anim ActorOpen
+			{
+				anim = WindowOpenSuccess,
+				rate = 0.15,
+				angle = 0.0 0.0 0.0,
+			}
+
+			anim ActorClose
+			{
+				anim = Attack_Shove,
+				rate = 0.3,
+				angle = 0.0 0.0 0.0,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.TrunkDoor,
+				init = Vehicles.Init.Door,
+				update = Vehicles.Update.TrunkDoor,
+				use = Vehicles.Use.TrunkDoor,
+			}
+		}
+
+		part M998RearLeftContainer
+		{
 			area = SideContainer1,
 			category = nodisplay,
-			itemType = Base.NormalTrunk,
+			itemType = SCKCO.FillerPartSC,
 			mechanicRequireKey = false,
 			repairMechanic = false,
+
 			container
 			{
 				capacity = 10,
 				conditionAffectsCapacity = false,
-				/* FIXME: This should be "ContainerAccess.TruckBed" */
-				test = Vehicles.ContainerAccess.TruckBed,
+				test = SCKCO.ContainerAccess.DoorInArea,
 			}
+
 			lua
 			{
 				create = Vehicles.Create.Default,
 			}
-
-			category = SCUCKaccessories,
-			itemType = SCKCO.M1025SlantBaseSC,
 		}
 
-		part M998RearRightContainer
+		part M998RearRightContainerLid
 		{
-			model HM998RearRightContainer
+			area = SideContainer2,
+			category = nodisplay,
+			itemType = SCKCO.FillerPartSC,
+			mechanicRequireKey = false,
+			repairMechanic = false,
+
+			model Default
 			{
 				file = HM998RearRightContainer,
 			}
 
+			door
+			{
+			}
+
+			anim Open
+			{
+				anim = RearRightContainerClosing,
+				reverse = FALSE,
+				rate = 1.0,
+				sound = VehicleTrunkOpenStandard,
+			}
+
+			anim Close
+			{
+				anim = RearRightContainerClosing,
+				reverse = TRUE,
+				rate = 1.5,
+				sound = VehicleTrunkCloseStandard,
+			}
+
+			anim Closed
+			{
+				anim = RearRightContainerClosing,
+				reverse = FALSE,
+				animate = FALSE,
+			}
+
+			anim Opened
+			{
+				anim = RearRightContainerClosing,
+				reverse = TRUE,
+				animate = FALSE,
+			}
+
+			anim Lock
+			{
+				sound = LockVehicleDoorStandard,
+			}
+
+			anim Unlock
+			{
+				sound = UnlockVehicleDoorStandard,
+			}
+
+			anim IsLocked
+			{
+				sound = VehicleDoorIsLockedStandard,
+			}
+
+			anim ActorOpen
+			{
+				anim = WindowOpenSuccess,
+				rate = 0.15,
+				angle = 0.0 0.0 0.0,
+			}
+
+			anim ActorClose
+			{
+				anim = Attack_Shove,
+				rate = 0.3,
+				angle = 0.0 0.0 0.0,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.TrunkDoor,
+				init = Vehicles.Init.Door,
+				update = Vehicles.Update.TrunkDoor,
+				use = Vehicles.Use.TrunkDoor,
+			}
+		}
+
+		part M998RearRightContainer
+		{
 			area = SideContainer2,
 			category = nodisplay,
-			itemType = Base.NormalTrunk,
+			itemType = SCKCO.FillerPartSC,
 			mechanicRequireKey = false,
 			repairMechanic = false,
+
 			container
 			{
 				capacity = 10,
 				conditionAffectsCapacity = false,
-				/* FIXME: This should be "ContainerAccess.TruckBed" */
-				test = Vehicles.ContainerAccess.TruckBed,
+				test = SCKCO.ContainerAccess.DoorInArea,
 			}
+
 			lua
 			{
 				create = Vehicles.Create.Default,
 			}
-
-			category = SCUCKaccessories,
-			itemType = SCKCO.M1025SlantBaseSC,
 		}
-    }
+	}
 
 }

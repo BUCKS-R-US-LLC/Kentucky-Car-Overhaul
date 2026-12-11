@@ -5,6 +5,8 @@ t.trunk = getTexture("media/ui/Container_TruckBed.png")
 t.seat = getTexture("media/ui/Container_Carseat.png")
 
 ContainerButtonIcons.BackOfTruck = t.trunk
+ContainerButtonIcons.M998RearLeftContainer = t.trunk
+ContainerButtonIcons.M998RearRightContainer = t.trunk
 
 ContainerButtonIcons.RearLeftOne = t.seat
 ContainerButtonIcons.RearRightOne = t.seat
