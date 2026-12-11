@@ -2,6 +2,8 @@
 -- (as written by sc_wreckgen.py) is picked up at boot; no per-vehicle Lua needed.
 -- The SCWreck part (declared last in each wreck script) never lets the engine start and
 -- re-damages the impact zone after every other part's create has run.
+-- Doors/trunk on the impact side are jammed shut: tied to the installed item, so uninstalling
+-- the panel is the way in, and a replacement panel opens normally. The hood is never jammed.
 -- Loaded by server and clients: checkEngine is evaluated on both sides.
 
 SCWrecks = SCWrecks or {}
@@ -12,7 +14,8 @@ SCWrecks.ZoneOverrides = SCWrecks.ZoneOverrides or {}
 
 local DOORS = { "DoorFrontLeft", "DoorFrontRight", "DoorRearLeft", "DoorRearRight", "TrunkDoor" }
 
--- { partId, minCondition, maxCondition }; doors/lids floor at 5 so they still open and uninstall.
+-- cond: { partId, minCondition, maxCondition }; doors/lids floor at 5 so they still uninstall.
+-- jam: always jammed; jamChance: { partId, percent }.
 SCWrecks.Profiles = {
 	Front = {
 		cond = {
@@ -33,6 +36,7 @@ SCWrecks.Profiles = {
 			{ "DoorRearLeft", 30, 65 }, { "DoorRearRight", 30, 65 },
 		},
 		remove = { "HeadlightRearLeft", "HeadlightRearRight" },
+		jam = { "TrunkDoor" },
 		emptyTank = true,
 	},
 	Left = {
@@ -43,6 +47,7 @@ SCWrecks.Profiles = {
 			{ "Windshield", 20, 60 },
 		},
 		remove = { "WindowFrontLeft", "WindowRearLeft" },
+		jam = { "DoorFrontLeft", "DoorRearLeft" },
 	},
 	Right = {
 		cond = {
@@ -52,6 +57,7 @@ SCWrecks.Profiles = {
 			{ "Windshield", 20, 60 }, { "GloveBox", 10, 40 },
 		},
 		remove = { "WindowFrontRight", "WindowRearRight" },
+		jam = { "DoorFrontRight", "DoorRearRight" },
 	},
 	Roof = {
 		cond = {
@@ -61,6 +67,7 @@ SCWrecks.Profiles = {
 			{ "EngineDoor", 20, 55 }, { "TrunkDoor", 20, 55 }, { "Engine", 15, 45 },
 		},
 		removeChance = { { "WindowFrontLeft", 60 }, { "WindowFrontRight", 60 }, { "WindowRearLeft", 60 }, { "WindowRearRight", 60 } },
+		jamChance = { { "DoorFrontLeft", 50 }, { "DoorFrontRight", 50 }, { "DoorRearLeft", 50 }, { "DoorRearRight", 50 }, { "TrunkDoor", 30 } },
 	},
 }
 
@@ -75,6 +82,19 @@ local function rollCondition(part, lo, hi)
 	if c < part:getCondition() then
 		part:setCondition(c)
 	end
+end
+
+local function jam(part)
+	local item = part and part:getInventoryItem()
+	if item and part:getDoor() then
+		part:getModData().SCJammedItem = item:getID()
+	end
+end
+
+function SCWrecks.IsJammed(part)
+	local id = part:getModData().SCJammedItem
+	local item = id and part:getInventoryItem()
+	return item ~= nil and item:getID() == id
 end
 
 function SCWrecks.GetSide(vehicle)
@@ -104,6 +124,14 @@ function SCWrecks.Create(vehicle, part)
 		local p = getPart(vehicle, e[1])
 		if p and ZombRand(100) < e[2] then
 			p:setInventoryItem(nil)
+		end
+	end
+	for _, id in ipairs(profile.jam or {}) do
+		jam(getPart(vehicle, id))
+	end
+	for _, e in ipairs(profile.jamChance or {}) do
+		if ZombRand(100) < e[2] then
+			jam(getPart(vehicle, e[1]))
 		end
 	end
 	local tank = profile.emptyTank and getPart(vehicle, "GasTank")
@@ -170,5 +198,28 @@ function SCWrecks.Discover()
 	print("SCWrecks: registered wrecks for " .. n .. " vehicle(s)")
 end
 
--- Deferred to OnGameBoot so scripts and vanilla distribution tables are loaded regardless of file order.
+-- Every door/trunk open (outside, inside, entering a seat, mechanics panel) goes through
+-- ISOpenVehicleDoor, which is validated on the client and again on the server.
+function SCWrecks.HookDoors()
+	-- Not defined on a dedicated server in builds where the action is client-only.
+	if not ISOpenVehicleDoor then
+		return
+	end
+	local isValid = ISOpenVehicleDoor.isValid
+	function ISOpenVehicleDoor:isValid()
+		local part = self.part or (self.seat and self.vehicle:getPassengerDoor(self.seat))
+		if part and SCWrecks.IsJammed(part) then
+			if not self.scJamNoted and self.character and not isServer() then
+				self.character:setHaloNote(getText("IGUI_SCWreck_Jammed"), 255, 110, 110, 300)
+				self.scJamNoted = true
+			end
+			return false
+		end
+		return isValid(self)
+	end
+end
+
+-- Deferred to OnGameBoot so scripts, timed actions and vanilla distribution tables are loaded
+-- regardless of file order.
 Events.OnGameBoot.Add(SCWrecks.Discover)
+Events.OnGameBoot.Add(SCWrecks.HookDoors)
