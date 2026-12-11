@@ -10,11 +10,11 @@ For each base vehicle:
   - adds IGUI_VehicleName entries for each wreck to every Translate/<LANG>/IG_UI.json that names
     the base vehicle (existing entries are kept unless --overwrite-names)
 Wreck behaviour (no start, crash-zone damage, spawn registration) lives in SC_VehicleWrecks.lua,
-which discovers "<Base>Smashed<Side>" scripts carrying the SCWreck part at boot.
+which discovers SC-marked "<Base>Smashed<Side>" scripts carrying the SCWreck part at boot.
 
 Requires Python 3.9+ and numpy.
 
-  python sc_wreckgen.py --media <mod>/42.0/media --vehicles SC_ChevroletCaprice85
+  python sc_wreckgen.py --media <mod>/42.0/media --vehicles "SC_*"
   python sc_wreckgen.py --media <mod>/42.0/media --vehicles "SC_*" --exclude "*Trailer*" --dry-run
   python sc_wreckgen.py --config wrecks.json
 """
@@ -457,7 +457,7 @@ def detect_frame(geoms, body, override=None):
 
 # =====================================================================================
 # Crash fields in frame units. Input uvw (N,3); output displacement in (half-width, half-length,
-# height) units. Constants were tuned on the '85 Caprice; regions scale with the body box.
+# height) units. Impact fields use proportions of each vehicle's body bounds.
 # =====================================================================================
 
 def sstep(e0, e1, x):
@@ -739,6 +739,8 @@ class Generator:
         return refs
 
     def run(self, vname, variants, intensity=1.0, frame_override=None):
+        if "SC" not in vname:
+            raise ValueError("%s: wreck generation requires SC in the vehicle name" % vname)
         rec = self.ix.vehicles[vname]
         f, mod, veh = rec
         main = veh.child("model")
@@ -1072,8 +1074,12 @@ def main(argv=None):
     patterns = {p: {} for p in a.vehicles}
     patterns.update(cfg.get("vehicles", {}))
     for pat, opts in patterns.items():
-        hits = [n for n in ix.vehicles if fnmatch.fnmatchcase(n, pat) and not SKIP_SUFFIX.search(n)
-                and not any(fnmatch.fnmatchcase(n, x) for x in a.exclude + cfg.get("exclude", []))]
+        matched = [n for n in ix.vehicles if fnmatch.fnmatchcase(n, pat) and not SKIP_SUFFIX.search(n)
+                   and not any(fnmatch.fnmatchcase(n, x) for x in a.exclude + cfg.get("exclude", []))]
+        hits = [n for n in matched if "SC" in n]
+        for n in matched:
+            if "SC" not in n:
+                print("SKIP  %s: wreck generation requires SC in the vehicle name" % n)
         if not hits:
             print("WARN  '%s' matched no vehicle" % pat)
         for n in hits:

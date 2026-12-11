@@ -1,4 +1,4 @@
--- Wrecked vehicle variants: any vehicle script named "<Base>Smashed<Front|Rear|Left|Right|Roof>"
+-- Wrecked variants: SC-marked vehicle scripts named "<Base>Smashed<Front|Rear|Left|Right|Roof>"
 -- (as written by sc_wreckgen.py) is picked up at boot; no per-vehicle Lua needed.
 -- The SCWreck part (declared last in each wreck script) never lets the engine start and
 -- re-damages the impact zone after every other part's create has run.
@@ -11,6 +11,8 @@ SCWrecks = SCWrecks or {}
 -- Spawn weight per zone for each wreck; override per base in SCWrecks.ZoneOverrides["Base.X"].
 SCWrecks.ZoneChance = { trafficjamn = 2, trafficjams = 2, trafficjame = 2, trafficjamw = 2, junkyard = 4 }
 SCWrecks.ZoneOverrides = SCWrecks.ZoneOverrides or {}
+SCWrecks.Options = SCWrecks.Options or {}
+if SCWrecks.Options.preserveGlass == nil then SCWrecks.Options.preserveGlass = true end
 
 local DOORS = { "DoorFrontLeft", "DoorFrontRight", "DoorRearLeft", "DoorRearRight", "TrunkDoor" }
 
@@ -25,7 +27,8 @@ SCWrecks.Profiles = {
 			{ "BrakeFrontLeft", 0, 40 }, { "BrakeFrontRight", 0, 40 },
 			{ "DoorFrontLeft", 25, 60 }, { "DoorFrontRight", 35, 70 },
 		},
-		remove = { "HeadlightLeft", "HeadlightRight" },
+		remove = { "HeadlightLeft", "HeadlightRight", "TireFrontLeft", "TireFrontRight" },
+		jam = { "DoorFrontLeft", "DoorFrontRight" },
 	},
 	Rear = {
 		cond = {
@@ -84,45 +87,103 @@ local function rollCondition(part, lo, hi)
 	end
 end
 
-local function jam(part)
-	local item = part and part:getInventoryItem()
-	if item and part:getDoor() then
-		part:getModData().SCJammedItem = item:getID()
+local function setJammed(part, shouldJam)
+	if not part then return end
+	local data = part:getModData()
+	data.SCJamChecked = true
+	data.SCJammedItem = nil
+	local item = part:getInventoryItem()
+	if shouldJam and item and part:getDoor() then
+		data.SCJammedItem = item:getID()
+	end
+	local vehicle = part:getVehicle()
+	if vehicle then
+		vehicle:transmitPartModData(part)
 	end
 end
 
-function SCWrecks.IsJammed(part)
-	local id = part:getModData().SCJammedItem
-	local item = id and part:getInventoryItem()
-	return item ~= nil and item:getID() == id
+local function jam(part)
+	setJammed(part, true)
+end
+
+local function parseWreckName(scriptName)
+	if type(scriptName) ~= "string" then return nil, nil end
+	local base, side = string.match(scriptName, "^(.+)Smashed(%a+)$")
+	if not base or not string.find(base, "SC", 1, true) or not SCWrecks.Profiles[side] then
+		return nil, nil
+	end
+	return base, side
+end
+
+function SCWrecks.ParseWreckName(scriptName)
+	return parseWreckName(scriptName)
 end
 
 function SCWrecks.GetSide(vehicle)
-	return string.match(vehicle:getScriptName(), "Smashed(%a+)$")
+	if not vehicle then return nil end
+	local _, side = parseWreckName(vehicle:getScriptName())
+	return side
 end
 
+function SCWrecks.IsJammed(part, vehicle)
+	if not part then return false end
+	vehicle = vehicle or part:getVehicle()
+	local side = vehicle and SCWrecks.GetSide(vehicle)
+	if not side then return false end
+
+	local data = part:getModData()
+	local item = part:getInventoryItem()
+	if data.SCJammedItem ~= nil then
+		return item ~= nil and item:getID() == data.SCJammedItem
+	end
+	if data.SCJamChecked then return false end
+
+	local profile = SCWrecks.Profiles[side]
+	local partId = part:getId()
+	local chance
+	for _, id in ipairs(profile.jam or {}) do
+		if id == partId then chance = 100; break end
+	end
+	if chance == nil then
+		for _, entry in ipairs(profile.jamChance or {}) do
+			if entry[1] == partId then chance = entry[2]; break end
+		end
+	end
+	if chance == nil then return false end
+	local shouldJam = chance >= 100 or ZombRand(100) < chance
+	setJammed(part, shouldJam)
+	data = part:getModData()
+	item = part:getInventoryItem()
+	return data.SCJammedItem ~= nil and item ~= nil and item:getID() == data.SCJammedItem
+end
 function SCWrecks.Create(vehicle, part)
 	local side = SCWrecks.GetSide(vehicle)
 	local profile = side and SCWrecks.Profiles[side]
 	if not profile then
 		error("SCWrecks: no wreck profile for " .. tostring(vehicle:getScriptName()))
 	end
+	-- Apply one configurable glass policy across every supported wreck.
+	local preserveGlass = SCWrecks.Options.preserveGlass
+	local function isGlassPart(id)
+		return string.find(id, "Window", 1, true) or string.find(id, "Windshield", 1, true)
+	end
+
 
 	for _, e in ipairs(profile.cond) do
 		local p = getPart(vehicle, e[1])
-		if p then
+		if p and not (preserveGlass and isGlassPart(e[1])) then
 			rollCondition(p, e[2], e[3])
 		end
 	end
 	for _, id in ipairs(profile.remove or {}) do
 		local p = getPart(vehicle, id)
-		if p then
+		if p and not (preserveGlass and isGlassPart(id)) then
 			p:setInventoryItem(nil)
 		end
 	end
 	for _, e in ipairs(profile.removeChance or {}) do
 		local p = getPart(vehicle, e[1])
-		if p and ZombRand(100) < e[2] then
+		if p and not (preserveGlass and isGlassPart(e[1])) and ZombRand(100) < e[2] then
 			p:setInventoryItem(nil)
 		end
 	end
@@ -130,8 +191,9 @@ function SCWrecks.Create(vehicle, part)
 		jam(getPart(vehicle, id))
 	end
 	for _, e in ipairs(profile.jamChance or {}) do
-		if ZombRand(100) < e[2] then
-			jam(getPart(vehicle, e[1]))
+		local p = getPart(vehicle, e[1])
+		if p then
+			setJammed(p, ZombRand(100) < e[2])
 		end
 	end
 	local tank = profile.emptyTank and getPart(vehicle, "GasTank")
@@ -157,7 +219,14 @@ end
 -- Directional wrecks of a base go into SmashedCarDefinitions (vanilla crash stories swap them in,
 -- needs all four); every wreck found goes into the spawn zones.
 function SCWrecks.Register(base, sides)
-	if sides.Front and sides.Rear and sides.Left and sides.Right then
+	if type(base) ~= "string" or not string.find(base, "SC", 1, true) then return end
+	local supportedSides = {}
+	for side in pairs(sides or {}) do
+		if SCWrecks.Profiles[side] then supportedSides[side] = true end
+	end
+	if not next(supportedSides) then return end
+
+	if supportedSides.Front and supportedSides.Rear and supportedSides.Left and supportedSides.Right then
 		SmashedCarDefinitions.cars[base] = {
 			front = base .. "SmashedFront",
 			rear = base .. "SmashedRear",
@@ -172,18 +241,17 @@ function SCWrecks.Register(base, sides)
 		if not dist then
 			error("SCWrecks: VehicleZoneDistribution." .. zone .. " does not exist")
 		end
-		for side in pairs(sides) do
+		for side in pairs(supportedSides) do
 			dist.vehicles[base .. "Smashed" .. side] = { index = -1, spawnChance = chance }
 		end
 	end
 end
-
 function SCWrecks.Discover()
 	local found = {}
 	local scripts = getScriptManager():getAllVehicleScripts()
 	for i = 0, scripts:size() - 1 do
 		local script = scripts:get(i)
-		local base, side = string.match(script:getFullName(), "^(.+)Smashed(%a+)$")
+		local base, side = parseWreckName(script:getFullName())
 		-- Only generated wrecks (they carry SCWreck); vanilla *Smashed* scripts are left alone.
 		if base and SCWrecks.Profiles[side] and script:getPartById("SCWreck") then
 			found[base] = found[base] or {}
@@ -208,7 +276,7 @@ function SCWrecks.HookDoors()
 	local isValid = ISOpenVehicleDoor.isValid
 	function ISOpenVehicleDoor:isValid()
 		local part = self.part or (self.seat and self.vehicle:getPassengerDoor(self.seat))
-		if part and SCWrecks.IsJammed(part) then
+		if part and SCWrecks.IsJammed(part, self.vehicle) then
 			if not self.scJamNoted and self.character and not isServer() then
 				self.character:setHaloNote(getText("IGUI_SCWreck_Jammed"), 255, 110, 110, 300)
 				self.scJamNoted = true
