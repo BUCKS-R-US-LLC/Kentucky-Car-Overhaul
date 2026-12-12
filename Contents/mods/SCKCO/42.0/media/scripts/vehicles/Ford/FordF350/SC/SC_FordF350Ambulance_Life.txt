@@ -3,38 +3,38 @@ module Base
 	model SC_F350Ambulance
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model F350AmbulanceDriver
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F350AmbulancePassenger
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F350AmbulanceWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F350AmbulanceRearWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F350AmbulanceFrontRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -43,7 +43,7 @@ module Base
 	model F350AmbulanceFrontLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -52,7 +52,7 @@ module Base
 	model F350AmbulanceFrontRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -60,7 +60,7 @@ module Base
 	model F350AmbulanceFrontLeftDoor
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -68,7 +68,7 @@ module Base
 	model F350AmbulanceSlidingRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|RearRightDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -76,7 +76,7 @@ module Base
 	model F350AmbulanceSlidingWindow
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -84,7 +84,7 @@ module Base
 	model F350AmbulanceHood
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -92,7 +92,7 @@ module Base
 	model F350AmbulanceTrunk
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone1 1.0,
@@ -101,7 +101,7 @@ module Base
 	model F350AmbulanceRearWindows
 	{
 		mesh = vehicles/Ford/Vehicle_F350Ambulance_SC|TrunkWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone1 1.0,

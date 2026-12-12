@@ -3,7 +3,7 @@ module Base
 	model G30AmbulanceSlidingRightDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|SlideDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 1,
 		boneWeight = SlideDoorBone 1.0,
@@ -11,32 +11,32 @@ module Base
 	model SC_G30Ambulance
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model G30AmbulanceDriver
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model G30AmbulancePassenger
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model G30AmbulanceWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model G30AmbulanceFrontRightWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -45,7 +45,7 @@ module Base
 	model G30AmbulanceFrontLeftWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model G30AmbulanceFrontRightDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -62,7 +62,7 @@ module Base
 	model G30AmbulanceFrontLeftDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -70,7 +70,7 @@ module Base
 	model G30AmbulanceTrunk
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|RearDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearDoorRightBone 1.0,
@@ -79,7 +79,7 @@ module Base
 	model G30AmbulanceHood
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -87,7 +87,7 @@ module Base
 	model G30AmbulanceRearWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30Ambulance_SC|RearDoorWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearDoorRightBone 1.0,

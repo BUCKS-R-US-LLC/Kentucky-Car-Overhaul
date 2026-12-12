@@ -12,7 +12,7 @@ uniform float targetDepth = 0.5;
 layout (location = 0) in vec4 vertex;
 layout (location = 1) in vec4 normal;
 layout (location = 2) in vec2 uv;
-layout (location = 3) in vec2 uv2;
+
 
 void main()
 {
@@ -20,11 +20,7 @@ void main()
 	vec4 normal = vec4(normal.xyz, 0);
 
 	texCoords = uv.st;
-#ifdef MULTI_UV
-	texCoords1 = uv2.st;
-#else
 	texCoords1 = uv.st;
-#endif
 
 	vertNormal = (transform * normal).xyz;
 	vertColour = vec3(1,1,1);

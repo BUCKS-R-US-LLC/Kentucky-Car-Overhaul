@@ -3,32 +3,32 @@ module Base
 	model SC_M1008
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model M1008Driver
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M1008Passenger
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M1008Windshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|WindShield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model M1008FrontRightWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -36,7 +36,7 @@ module Base
 	model M1008FrontLeftWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -44,7 +44,7 @@ module Base
 	model M1008FrontRightDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -52,7 +52,7 @@ module Base
 	model M1008FrontLeftDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -60,7 +60,7 @@ module Base
 	model M1008Trunk
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -68,13 +68,13 @@ module Base
 	model M1008RearWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|RearWinshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model M1008Hood
 	{
 		mesh = vehicles/Chevrolet/Vehicle_M1008_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

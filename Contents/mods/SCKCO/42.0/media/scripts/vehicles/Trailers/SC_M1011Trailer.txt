@@ -3,14 +3,14 @@ module Base
 	model SC_M1101
 	{
 		mesh = vehicles/Trailer/Vehicle_M1101Trailer|base_mesh,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		invertX = FALSE,
 		scale = 0.01,
 	}
 	model SC_M1101Trunk
 	{
 		mesh = vehicles/Trailer/Vehicle_M1101Trailer|Trunkdoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
 		boneWeight = TrunkBone1 1.0,
@@ -20,14 +20,14 @@ module Base
 	model M1011Bowkit
 	{
 		mesh = vehicles/Trailer/Vehicle_M1101Trailer|Bowkit_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 0.01,
 	}
 	model M1011Tarp
 	{
 		mesh = vehicles/Trailer/Vehicle_M1101Trailer|Tarp_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 0.01,
 	}

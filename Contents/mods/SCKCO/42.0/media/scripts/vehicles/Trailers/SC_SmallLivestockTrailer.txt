@@ -3,14 +3,14 @@ module Base
 	model SC_MediumLivestockTrailer
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|base_mesh,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		invertX = FALSE,
 		scale = 0.01,
 	}
 	model SC_MediumLivestockTrailerTrunk
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
 		boneWeight = TrunkBone2 1.0,
@@ -19,27 +19,27 @@ module Base
 	model SC_MediumLivestockWindshield
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|Windshield_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 0.01,
 	}
 	model SC_MediumLivestockFrontRightWindow
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|FrontRightWindow_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = TRUE,
 		scale = 0.01,
 	}
 	model SC_MediumLivestockFrontLeftWindow
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|FrontLeftWindow_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = TRUE,
 		scale = 0.01,
 	}
 	model SC_MediumLivestockFrontRightDoor
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 0.01,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -47,7 +47,7 @@ module Base
 	model SC_MediumLivestockRearWindshield
 	{
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|RearWindshield_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
 		scale = 0.01,

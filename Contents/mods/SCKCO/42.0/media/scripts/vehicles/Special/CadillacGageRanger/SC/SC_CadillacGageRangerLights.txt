@@ -3,32 +3,32 @@ module Base
 	model SC_CadillacGageRangerLights
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model CadillacGageRangerLightsDriver
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model CadillacGageRangerLightsPassenger
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|RearDouble_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model CadillacGageRangerLightsWindshield
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model CadillacGageRangerLightsFrontRightWindow
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -36,7 +36,7 @@ module Base
 	model CadillacGageRangerLightsFrontLeftWindow
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -44,7 +44,7 @@ module Base
 	model CadillacGageRangerLightsFrontRightDoor
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -52,7 +52,7 @@ module Base
 	model CadillacGageRangerLightsFrontLeftDoor
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -60,7 +60,7 @@ module Base
 	model CadillacGageRangerLightsTrunk
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|RearDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = false,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -69,14 +69,14 @@ module Base
 	model CadillacGageRangerLightsRearWindshield
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 	}
 	model CadillacGageRangerLightsHood
 	{
 		mesh = vehicles/Special/Vehicle_RangerPol_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

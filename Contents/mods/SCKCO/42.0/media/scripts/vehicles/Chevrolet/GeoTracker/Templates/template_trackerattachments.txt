@@ -4,21 +4,21 @@ module Base
 	model GeoTrackerBumper
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model GeoTrackerWindshieldArmor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|WindshieldArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model GeoTrackerFrontLeftDoorArmor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -26,34 +26,20 @@ module Base
 	model GeoTrackerFrontRightDoorArmor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 
 	}
 
-    model GeoTrackerRearLeftDoorArmor
-	{
-		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|RearLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
-		static = FALSE,
-		scale = 1,
 
-	}
 
-	model GeoTrackerRearRightDoorArmor
-	{
-		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|RearRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
-		static = FALSE,
-		scale = 1,
 
-	}
 
 	model GeoTrackerFLWA
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
        scale = 1,
 		boneWeight = FrontLeftWindowArmorBone 1.0,
@@ -62,7 +48,7 @@ module Base
 	model GeoTrackerFRWA
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowArmorBone 1.0,
@@ -71,7 +57,7 @@ module Base
 	model GeoTrackerRLWA
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|RearLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowArmorBone 1.0,
@@ -80,7 +66,7 @@ module Base
 	model GeoTrackerRRWA
 	{
 		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|RearRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowArmorBone 1.0,
@@ -134,19 +120,9 @@ module Base
             itemType = SCKCO.GeoTrackerDoorArmorSC,
         }
 
-        template = armorUpgrades/part/SCArmorRearRightDoor,
-        part SCArmorRearRightDoor
-        {
-            model Default { file = GeoTrackerRearRightDoorArmor, }
-            itemType = SCKCO.GeoTrackerDoorArmorSC,
-        }
 
-        template = armorUpgrades/part/SCArmorRearLeftDoor,
-        part SCArmorRearLeftDoor
-        {
-            model Default { file = GeoTrackerRearLeftDoorArmor, }
-            itemType = SCKCO.GeoTrackerDoorArmorSC,
-        }
+
+
         
         template = armorUpgrades/part/SCArmorRearRightWindow,
         part SCArmorRearRightWindow

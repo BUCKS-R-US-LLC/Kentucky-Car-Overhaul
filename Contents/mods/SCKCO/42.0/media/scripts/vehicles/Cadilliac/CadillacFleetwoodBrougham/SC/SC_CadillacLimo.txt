@@ -3,51 +3,51 @@ module Base
 	model SC_CadillacLimo
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
 	model CadillacLimoDriver
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model CadillacLimoPassenger
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model CadillacLimoDouble
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|RearDoubleSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model CadillacLimoCenterWindows
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|base_mesh.001,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
 	model CadillacLimoWindshield
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 	}
 	model CadillacLimoRearWindshield
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model CadillacLimoFrontRightWindow
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -56,7 +56,7 @@ module Base
 	model CadillacLimoFrontLeftWindow
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -65,7 +65,7 @@ module Base
 	model CadillacLimoRearRightWindow
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -74,7 +74,7 @@ module Base
 	model CadillacLimoRearLeftWindow
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -83,7 +83,7 @@ module Base
 	model CadillacLimoFrontRightDoor
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -91,7 +91,7 @@ module Base
 	model CadillacLimoFrontLeftDoor
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -99,7 +99,7 @@ module Base
 	model CadillacLimoRearRightDoor
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -107,7 +107,7 @@ module Base
 	model CadillacLimoRearLeftDoor
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -115,7 +115,7 @@ module Base
 	model CadillacLimoTrunk
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -123,7 +123,7 @@ module Base
 	model CadillacLimoHood
 	{
 		mesh = vehicles/Cadillac/Vehicle_CadiLimo88_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

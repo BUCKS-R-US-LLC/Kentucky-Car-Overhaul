@@ -3,14 +3,14 @@ module Base
 	model SC_MediumEnclosedTrailer
 	{
 		mesh = vehicles/Trailer/Vehicle_MediumEnclosedTrailer|base_mesh,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		invertX = FALSE,
 		scale = 0.01,
 	}
 	model SC_MediumEnclosedTrailerTrunk
 	{
 		mesh = vehicles/Trailer/Vehicle_MediumEnclosedTrailer|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		boneWeight = TrunkLeftBone 1.0,
 		boneWeight = TrunkRightBone 1.0,

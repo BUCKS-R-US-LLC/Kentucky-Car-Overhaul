@@ -3,44 +3,44 @@ module Base
 	model SC_M151A2
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model M151Driver
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M151Passenger
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M151Double
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|RearDoubleSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M151WindshieldFrame
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|WindshieldFrame_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M151Windshield
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model M151FrontRightWindow
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|FrontRightWindow_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoor1 1.0,
@@ -48,7 +48,7 @@ module Base
 	model M151FrontLeftWindow
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|FrontLeftWindow_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoor1 1.0,
@@ -56,19 +56,19 @@ module Base
 	model M151SoftTop
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|Roof_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M151TarpFrame
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|TarpFrame_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 	}
 	model M151SideTarp
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|SideTarp_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model M151Radio
@@ -92,7 +92,7 @@ module Base
 	model M151FrontRightDoor
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoor1 1.0,
@@ -101,7 +101,7 @@ module Base
 	model M151FrontLeftDoor
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoor1 1.0,
@@ -110,7 +110,7 @@ module Base
 	model M151Hood
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM151A2_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

@@ -3,32 +3,32 @@ module Base
 	model SC_ChevroletC70Survivalist
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model C70SurvivorDriver
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model C70SurvivorPassenger
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model C70SurvivorWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|Windshield_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model C70SurvivorFrontRightWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|FrontRightWindow_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -37,7 +37,7 @@ module Base
 	model C70SurvivorFrontLeftWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|FrontLeftWindow_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -46,7 +46,7 @@ module Base
 	model C70SurvivorFrontRightDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|FrontRightDoor_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model C70SurvivorFrontLeftDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|FrontLeftDoor_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -62,7 +62,7 @@ module Base
 	model C70SurvivorTrunk
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -70,13 +70,13 @@ module Base
 	model C70SurvivorRearWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|RearWindshield_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model C70SurvivorHood
 	{
 		mesh = vehicles/Chevrolet/Vehicle_C70Survivor_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

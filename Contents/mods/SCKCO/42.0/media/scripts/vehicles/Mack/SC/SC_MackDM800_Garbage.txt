@@ -3,32 +3,32 @@ module Base
 	model SC_MackDM800Garbage
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model MackDM800GarbageDriver
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model MackDM800GarbagePassenger
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model MackDM800GarbageWindshield
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|Windshield_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model MackDM800GarbageFrontRightWindow
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|FrontRightWindow_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -37,7 +37,7 @@ module Base
 	model MackDM800GarbageFrontLeftWindow
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|FrontLeftWindow_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -46,7 +46,7 @@ module Base
 	model MackDM800GarbageFrontRightDoor
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model MackDM800GarbageFrontLeftDoor
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -62,13 +62,13 @@ module Base
 	model MackDM800GarbageRearWindshield
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|RearWindshield_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model MackDM800GarbageHood
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -77,7 +77,7 @@ module Base
 	model MackDM800GarbageExhaust
 	{
 		mesh = vehicles/Mack/Vehicle_MackDM800Garbage_SC|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model MackDM800Garbagefrontwheelleft

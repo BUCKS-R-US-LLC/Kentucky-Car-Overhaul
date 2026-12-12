@@ -3,32 +3,32 @@ module Base
 	model SC_FordF150
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model F150Driver
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F150Passenger
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F150Windshield
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F150FrontRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -37,7 +37,7 @@ module Base
 	model F150FrontLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -46,7 +46,7 @@ module Base
 	model F150FrontRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model F150FrontLeftDoor
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -62,7 +62,7 @@ module Base
 	model F150Trunk
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -70,13 +70,13 @@ module Base
 	model F150RearWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F150Hood
 	{
 		mesh = vehicles/Ford/Vehicle_F1501992_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

@@ -3,32 +3,32 @@ module Base
 	model SC_M997
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
 	model HM997Driver
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model HM997Passenger
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model HM997Windshield
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model HM997FrontRightWindow
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -37,7 +37,7 @@ module Base
 	model HM997FrontLeftWindow
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -46,7 +46,7 @@ module Base
 	model HM997FrontRightDoor
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model HM997FrontLeftDoor
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -62,7 +62,7 @@ module Base
 	model HM997Trunk
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -72,7 +72,7 @@ module Base
 	model HM997Hood
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM997_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -81,7 +81,7 @@ module Base
 	model HM997Exhaust
 	{
 		mesh = vehicles/AMGeneral/Vehicle_HM998_SC|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}

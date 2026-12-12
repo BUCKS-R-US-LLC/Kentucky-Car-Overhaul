@@ -3,32 +3,32 @@ module Base
 	model SC_FordF700DumpTruck
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model F700DumpTruckDriver
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|DoubleSeat_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F700DumpTruckPassenger
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|DoubleSeat_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F700DumpTruckWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F700DumpTruckFrontRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -37,7 +37,7 @@ module Base
 	model F700DumpTruckFrontLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -46,7 +46,7 @@ module Base
 	model F700DumpTruckFrontRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model F700DumpTruckFrontLeftDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -62,13 +62,13 @@ module Base
 	model F700DumpTruckRearWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F700DumpTruckHood
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700DumpTruck_SC|Hood_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

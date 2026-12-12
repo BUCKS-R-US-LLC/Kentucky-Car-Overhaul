@@ -3,7 +3,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_SC_M1097_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -11,21 +11,21 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Driver_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Passenger_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Exhaust_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -33,7 +33,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Hood_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -43,14 +43,14 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Windshield_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -60,7 +60,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -70,7 +70,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -79,7 +79,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -88,7 +88,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Trunk_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -97,7 +97,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097Bullbar_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -105,7 +105,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontRightDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontRightArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -113,7 +113,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontLeftDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|FrontLeftArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -128,7 +128,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097BumperAssembly_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedFront|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -173,7 +173,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedFront|FrontRightWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -182,7 +182,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedFront|FrontLeftWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1764,7 +1764,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_SC_M1097_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -1772,21 +1772,21 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Driver_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Passenger_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Exhaust_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -1794,7 +1794,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Hood_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -1804,14 +1804,14 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Windshield_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -1821,7 +1821,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -1831,7 +1831,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1840,7 +1840,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -1849,7 +1849,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Trunk_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -1858,7 +1858,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097Bullbar_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1866,7 +1866,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontRightDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontRightArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1874,7 +1874,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontLeftDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|FrontLeftArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1889,7 +1889,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097BumperAssembly_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRear|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -1934,7 +1934,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedRear|FrontRightWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1943,7 +1943,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedRear|FrontLeftWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -3525,7 +3525,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_SC_M1097_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -3533,21 +3533,21 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Driver_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Passenger_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Exhaust_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -3555,7 +3555,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Hood_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -3565,14 +3565,14 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Windshield_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -3582,7 +3582,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -3592,7 +3592,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -3601,7 +3601,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -3610,7 +3610,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Trunk_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -3619,7 +3619,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097Bullbar_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -3627,7 +3627,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontRightDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontRightArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -3635,7 +3635,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontLeftDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontLeftArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -3650,7 +3650,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097BumperAssembly_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedLeft|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -3695,7 +3695,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontRightWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -3704,7 +3704,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedLeft|FrontLeftWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5286,7 +5286,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_SC_M1097_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -5294,21 +5294,21 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Driver_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Passenger_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Exhaust_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -5316,7 +5316,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Hood_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -5326,14 +5326,14 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Windshield_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -5343,7 +5343,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -5353,7 +5353,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -5362,7 +5362,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -5371,7 +5371,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Trunk_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -5380,7 +5380,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097Bullbar_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5388,7 +5388,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontRightDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontRightArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5396,7 +5396,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontLeftDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|FrontLeftArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5411,7 +5411,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097BumperAssembly_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRight|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -5456,7 +5456,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedRight|FrontRightWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5465,7 +5465,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedRight|FrontLeftWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -7047,7 +7047,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_SC_M1097_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -7055,21 +7055,21 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Driver_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Passenger_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Exhaust_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -7077,7 +7077,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Hood_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -7087,14 +7087,14 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Windshield_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -7104,7 +7104,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -7114,7 +7114,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontRightDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -7123,7 +7123,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097FrontLeftDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -7132,7 +7132,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_HM1097Trunk_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -7141,7 +7141,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097Bullbar_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -7149,7 +7149,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontRightDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontRightArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -7157,7 +7157,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097FrontLeftDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontLeftArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -7172,7 +7172,7 @@ module Base
 	model SC_AMGeneralM1097TroopCarrier_OD_M1097BumperAssembly_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM1097Flatbed_SC_SmashedRoof|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -7217,7 +7217,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontRightWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -7226,7 +7226,7 @@ module Base
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_Vehicle_HM1097Flatbed_SC_SmashedRoof|FrontLeftWindowArmor_obj,
 		texture = Vehicles/HMMWV/Vehicle_HM998Hardtop_OD,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}

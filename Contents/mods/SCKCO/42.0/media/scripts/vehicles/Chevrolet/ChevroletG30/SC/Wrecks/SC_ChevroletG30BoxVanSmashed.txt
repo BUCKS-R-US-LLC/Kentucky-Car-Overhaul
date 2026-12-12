@@ -3,7 +3,7 @@ module Base
 	model SC_ChevroletG30BoxVan_SC_G30BoxVan_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
@@ -11,7 +11,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxTrunk_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -21,7 +21,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxSlidingRightDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|RearSlidingDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
@@ -30,21 +30,21 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxPassenger_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxHood_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -53,14 +53,14 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxWindshield_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxRearWindshield_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -70,7 +70,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontRightWindow_obj.001,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -80,7 +80,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -90,7 +90,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -99,7 +99,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -123,7 +123,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -131,7 +131,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -139,7 +139,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -148,7 +148,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -927,7 +927,7 @@ module Base
 	model SC_ChevroletG30BoxVan_SC_G30BoxVan_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
@@ -935,7 +935,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxTrunk_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -945,7 +945,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxSlidingRightDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|RearSlidingDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
@@ -954,21 +954,21 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxPassenger_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxHood_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -977,14 +977,14 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxWindshield_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxRearWindshield_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -994,7 +994,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontRightWindow_obj.001,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -1004,7 +1004,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -1014,7 +1014,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1023,7 +1023,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -1047,7 +1047,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -1055,7 +1055,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -1063,7 +1063,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1072,7 +1072,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -1851,7 +1851,7 @@ module Base
 	model SC_ChevroletG30BoxVan_SC_G30BoxVan_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
@@ -1859,7 +1859,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxTrunk_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -1869,7 +1869,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxSlidingRightDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|RearSlidingDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
@@ -1878,21 +1878,21 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxPassenger_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxHood_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -1901,14 +1901,14 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxWindshield_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxRearWindshield_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -1918,7 +1918,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontRightWindow_obj.001,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -1928,7 +1928,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -1938,7 +1938,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1947,7 +1947,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -1971,7 +1971,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -1979,7 +1979,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -1987,7 +1987,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1996,7 +1996,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -2775,7 +2775,7 @@ module Base
 	model SC_ChevroletG30BoxVan_SC_G30BoxVan_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
@@ -2783,7 +2783,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxTrunk_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -2793,7 +2793,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxSlidingRightDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|RearSlidingDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
@@ -2802,21 +2802,21 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxPassenger_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxHood_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -2825,14 +2825,14 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxWindshield_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxRearWindshield_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -2842,7 +2842,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontRightWindow_obj.001,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -2852,7 +2852,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -2862,7 +2862,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -2871,7 +2871,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -2895,7 +2895,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -2903,7 +2903,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -2911,7 +2911,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -2920,7 +2920,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -3699,7 +3699,7 @@ module Base
 	model SC_ChevroletG30BoxVan_SC_G30BoxVan_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
@@ -3707,7 +3707,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxTrunk_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -3717,7 +3717,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxSlidingRightDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|RearSlidingDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
@@ -3726,21 +3726,21 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxPassenger_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxHood_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -3749,14 +3749,14 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanBoxWindshield_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxRearWindshield_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightDoorBone 1.0,
@@ -3766,7 +3766,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontRightWindow_obj.001,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -3776,7 +3776,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -3786,7 +3786,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontRightDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -3795,7 +3795,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30VanfrontLeftDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -3819,7 +3819,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -3827,7 +3827,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 	}
@@ -3835,7 +3835,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontRightDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -3844,7 +3844,7 @@ module Base
 	model SC_ChevroletG30BoxVan_G30BoxVanFrontLeftDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,

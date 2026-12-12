@@ -3,13 +3,13 @@
 out vec3 vertColour;
 out vec3 vertNormal;
 out vec2 texCoords;
-out vec2 texCoords1; // rust + damage second UV set; guarded so single-UV meshes fall back to UV0
+out vec2 texCoords1; // second UV set: rust + damage atlas
 out vec4 positionEye;
 
 layout (location = 0) in vec4 vertex;
 layout (location = 1) in vec4 normal;
 layout (location = 2) in vec2 uv;
-layout (location = 3) in vec2 uv2;
+
 
 uniform mat4 ModelViewProjection;
 uniform mat4 transform;
@@ -33,11 +33,7 @@ void main()
 	vec4 normal = vec4(normal.xyz, 0);
 
 	texCoords = uv.st;
-#ifdef MULTI_UV
-	texCoords1 = uv2.st;
-#else
 	texCoords1 = uv.st;
-#endif
 
 	vertNormal = (transform * normal).xyz;
 	vertColour = vec3(1,1,1);

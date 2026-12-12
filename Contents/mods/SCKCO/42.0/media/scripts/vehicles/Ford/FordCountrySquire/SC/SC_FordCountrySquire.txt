@@ -3,38 +3,38 @@ module Base
 	model SC_FordCountrySquire
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model FordCountrySquireDriver
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model FordCountrySquirePassenger
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|FrontPassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model FordCountrySquireDouble
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|RearPassengerSeatDouble_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model FordCountrySquireWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model FordCountrySquireFrontRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -43,7 +43,7 @@ module Base
 	model FordCountrySquireFrontLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -52,7 +52,7 @@ module Base
 	model FordCountrySquireRearRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -61,7 +61,7 @@ module Base
 	model FordCountrySquireRearLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -70,19 +70,19 @@ module Base
 	model FordCountrySquireMiddleRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|MiddleRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model FordCountrySquireMiddleLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|MiddleLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model FordCountrySquireFrontRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -90,7 +90,7 @@ module Base
 	model FordCountrySquireFrontLeftDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -98,7 +98,7 @@ module Base
 	model FordCountrySquireRearRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -106,7 +106,7 @@ module Base
 	model FordCountrySquireRearLeftDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -114,7 +114,7 @@ module Base
 	model FordCountrySquireTrunk
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|Trunk_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -123,7 +123,7 @@ module Base
 	model FordCountrySquireHood
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

@@ -3,32 +3,32 @@ module Base
 	model SC_ChevroletC70GrainTruck
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model C70GrainTruckDriver
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 	}
 	model C70GrainTruckPassenger
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model C70GrainTruckWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|Windshield_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model C70GrainTruckFrontRightWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|FrontRightWindow_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -37,7 +37,7 @@ module Base
 	model C70GrainTruckFrontLeftWindow
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|FrontLeftWindow_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -46,7 +46,7 @@ module Base
 	model C70GrainTruckFrontRightDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|FrontRightDoor_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -54,7 +54,7 @@ module Base
 	model C70GrainTruckFrontLeftDoor
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|FrontLeftDoor_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -62,13 +62,13 @@ module Base
 	model C70GrainTruckRearWindshield
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|RearWindshield_obj,
-		shader = SC_vehicle_onlywindow,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model C70GrainTruckHood
 	{
 		mesh = vehicles/Chevrolet/Vehicle_ChevroletC70Agri_SC|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,

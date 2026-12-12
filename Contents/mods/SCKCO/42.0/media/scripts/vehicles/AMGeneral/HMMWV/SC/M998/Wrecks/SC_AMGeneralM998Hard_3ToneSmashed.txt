@@ -3,7 +3,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_SC_M998Hardtop_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -11,35 +11,35 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopDriver_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopPassenger_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftPassenger_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightPassenger_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998Exhaust_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM998Hardtop_SC_SmashedFront|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -47,7 +47,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopHood_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -57,14 +57,14 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopWindshield_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -74,7 +74,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -84,7 +84,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -94,7 +94,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -104,7 +104,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -113,7 +113,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -122,7 +122,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -131,7 +131,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -140,7 +140,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopTrunk_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -150,7 +150,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBumperAssembly_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -165,7 +165,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBullbar_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -173,7 +173,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -181,7 +181,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -189,7 +189,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -197,7 +197,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -205,7 +205,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -213,7 +213,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -221,7 +221,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -229,7 +229,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftDoorArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -244,7 +244,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopSlant_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|Slant_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 	}
@@ -252,7 +252,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearLeftContainer_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearLeftContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearLeftContainerBone 1.0,
@@ -261,7 +261,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearRightContainer_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedFront|RearRightContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightContainerBone 1.0,
@@ -1322,7 +1322,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_SC_M998Hardtop_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -1330,35 +1330,35 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopDriver_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopPassenger_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftPassenger_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightPassenger_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998Exhaust_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM998Hardtop_SC_SmashedRear|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -1366,7 +1366,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopHood_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -1376,14 +1376,14 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopWindshield_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -1393,7 +1393,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -1403,7 +1403,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -1413,7 +1413,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -1423,7 +1423,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1432,7 +1432,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -1441,7 +1441,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -1450,7 +1450,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -1459,7 +1459,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopTrunk_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -1469,7 +1469,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBumperAssembly_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -1484,7 +1484,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBullbar_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1492,7 +1492,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1500,7 +1500,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -1508,7 +1508,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1516,7 +1516,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1524,7 +1524,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1532,7 +1532,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1540,7 +1540,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1548,7 +1548,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftDoorArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1563,7 +1563,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopSlant_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|Slant_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 	}
@@ -1571,7 +1571,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearLeftContainer_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearLeftContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearLeftContainerBone 1.0,
@@ -1580,7 +1580,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearRightContainer_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRear|RearRightContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightContainerBone 1.0,
@@ -2641,7 +2641,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_SC_M998Hardtop_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -2649,35 +2649,35 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopDriver_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopPassenger_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftPassenger_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightPassenger_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998Exhaust_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM998Hardtop_SC_SmashedLeft|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -2685,7 +2685,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopHood_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -2695,14 +2695,14 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopWindshield_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -2712,7 +2712,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -2722,7 +2722,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -2732,7 +2732,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -2742,7 +2742,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -2751,7 +2751,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -2760,7 +2760,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -2769,7 +2769,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -2778,7 +2778,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopTrunk_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -2788,7 +2788,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBumperAssembly_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -2803,7 +2803,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBullbar_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2811,7 +2811,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2819,7 +2819,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -2827,7 +2827,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2835,7 +2835,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2843,7 +2843,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2851,7 +2851,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2859,7 +2859,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2867,7 +2867,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftDoorArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2882,7 +2882,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopSlant_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|Slant_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 	}
@@ -2890,7 +2890,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearLeftContainer_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearLeftContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearLeftContainerBone 1.0,
@@ -2899,7 +2899,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearRightContainer_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedLeft|RearRightContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightContainerBone 1.0,
@@ -3960,7 +3960,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_SC_M998Hardtop_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -3968,35 +3968,35 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopDriver_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopPassenger_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftPassenger_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightPassenger_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998Exhaust_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM998Hardtop_SC_SmashedRight|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -4004,7 +4004,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopHood_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -4014,14 +4014,14 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopWindshield_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -4031,7 +4031,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -4041,7 +4041,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -4051,7 +4051,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -4061,7 +4061,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -4070,7 +4070,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -4079,7 +4079,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -4088,7 +4088,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -4097,7 +4097,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopTrunk_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -4107,7 +4107,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBumperAssembly_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -4122,7 +4122,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBullbar_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4130,7 +4130,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4138,7 +4138,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -4146,7 +4146,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4154,7 +4154,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4162,7 +4162,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4170,7 +4170,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4178,7 +4178,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4186,7 +4186,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftDoorArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4201,7 +4201,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopSlant_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|Slant_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 	}
@@ -4209,7 +4209,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearLeftContainer_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearLeftContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearLeftContainerBone 1.0,
@@ -4218,7 +4218,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearRightContainer_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRight|RearRightContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightContainerBone 1.0,
@@ -5279,7 +5279,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_SC_M998Hardtop_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -5287,35 +5287,35 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopDriver_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopPassenger_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftPassenger_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearLeftSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightPassenger_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearRightSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998Exhaust_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM998Hardtop_SC_SmashedRoof|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -5323,7 +5323,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopHood_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -5333,14 +5333,14 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopWindshield_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -5350,7 +5350,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -5360,7 +5360,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightWindowBone 1.0,
@@ -5370,7 +5370,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftWindowBone 1.0,
@@ -5380,7 +5380,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontRightDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -5389,7 +5389,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopFrontLeftDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -5398,7 +5398,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearRightDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearRightDoorBone 1.0,
@@ -5407,7 +5407,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopRearLeftDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = RearLeftDoorBone 1.0,
@@ -5416,7 +5416,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopTrunk_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -5426,7 +5426,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBumperAssembly_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|BumperAssembly_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
 		scale = 1.0,
 	}
@@ -5441,7 +5441,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopBullbar_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontBumper_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5449,7 +5449,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5457,7 +5457,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -5465,7 +5465,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontRightDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5473,7 +5473,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopFrontLeftDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|FrontLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5481,7 +5481,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5489,7 +5489,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5497,7 +5497,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearRightDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearRightDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5505,7 +5505,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_M998HardtopRearLeftDoorArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearLeftDoorArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -5520,7 +5520,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998HardtopSlant_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|Slant_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 	}
@@ -5528,7 +5528,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearLeftContainer_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearLeftContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearLeftContainerBone 1.0,
@@ -5537,7 +5537,7 @@ module Base
 	model SC_AMGeneralM998Hard_3Tone_HM998RearRightContainer_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998Hardtop_SC_SmashedRoof|RearRightContainer_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearRightContainerBone 1.0,

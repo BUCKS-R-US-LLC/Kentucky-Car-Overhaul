@@ -3,7 +3,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_SC_M997_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -11,21 +11,21 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Driver_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Passenger_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Exhaust_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM997_SC_SmashedFront|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -33,7 +33,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Hood_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -43,14 +43,14 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Windshield_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -60,7 +60,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftWindow_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -70,7 +70,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -79,7 +79,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftDoor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -88,7 +88,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Trunk_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -99,7 +99,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997BumperAssembly_SmashedFront
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|BumperAssembly_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
         scale = 1.0,
     }
@@ -107,7 +107,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997Bullbar_SmashedFront
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontBumper_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -115,7 +115,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -123,7 +123,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftWindowArmor_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -131,7 +131,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightDoorArmor_SmashedFront
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontRightDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -139,7 +139,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftDoorArmor_SmashedFront
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedFront|FrontLeftDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -1024,7 +1024,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_SC_M997_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -1032,21 +1032,21 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Driver_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Passenger_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Exhaust_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM997_SC_SmashedRear|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -1054,7 +1054,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Hood_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -1064,14 +1064,14 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Windshield_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -1081,7 +1081,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftWindow_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -1091,7 +1091,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -1100,7 +1100,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftDoor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -1109,7 +1109,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Trunk_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -1120,7 +1120,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997BumperAssembly_SmashedRear
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|BumperAssembly_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
         scale = 1.0,
     }
@@ -1128,7 +1128,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997Bullbar_SmashedRear
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontBumper_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -1136,7 +1136,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -1144,7 +1144,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftWindowArmor_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -1152,7 +1152,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightDoorArmor_SmashedRear
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontRightDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -1160,7 +1160,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftDoorArmor_SmashedRear
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRear|FrontLeftDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -2045,7 +2045,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_SC_M997_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -2053,21 +2053,21 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Driver_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Passenger_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Exhaust_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM997_SC_SmashedLeft|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -2075,7 +2075,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Hood_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -2085,14 +2085,14 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Windshield_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -2102,7 +2102,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftWindow_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -2112,7 +2112,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -2121,7 +2121,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftDoor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -2130,7 +2130,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Trunk_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -2141,7 +2141,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997BumperAssembly_SmashedLeft
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|BumperAssembly_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
         scale = 1.0,
     }
@@ -2149,7 +2149,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997Bullbar_SmashedLeft
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontBumper_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -2157,7 +2157,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -2165,7 +2165,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftWindowArmor_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -2173,7 +2173,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightDoorArmor_SmashedLeft
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontRightDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -2181,7 +2181,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftDoorArmor_SmashedLeft
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedLeft|FrontLeftDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -3066,7 +3066,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_SC_M997_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -3074,21 +3074,21 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Driver_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Passenger_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Exhaust_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM997_SC_SmashedRight|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -3096,7 +3096,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Hood_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -3106,14 +3106,14 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Windshield_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -3123,7 +3123,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftWindow_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -3133,7 +3133,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -3142,7 +3142,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftDoor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -3151,7 +3151,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Trunk_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -3162,7 +3162,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997BumperAssembly_SmashedRight
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|BumperAssembly_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
         scale = 1.0,
     }
@@ -3170,7 +3170,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997Bullbar_SmashedRight
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontBumper_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -3178,7 +3178,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -3186,7 +3186,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftWindowArmor_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -3194,7 +3194,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightDoorArmor_SmashedRight
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontRightDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -3202,7 +3202,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftDoorArmor_SmashedRight
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRight|FrontLeftDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -4087,7 +4087,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_SC_M997_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		static = TRUE,
 		scale = 1,
 	}
@@ -4095,21 +4095,21 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Driver_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|DriverSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Passenger_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|PassengerSeat_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997Exhaust_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM998_SC_Vehicle_HM997_SC_SmashedRoof|Exhaust_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 		static = TRUE,
 	}
@@ -4117,7 +4117,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Hood_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|Hood_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
@@ -4127,14 +4127,14 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Windshield_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightWindowBone 1.0,
@@ -4144,7 +4144,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftWindow_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftWindowBone 1.0,
@@ -4154,7 +4154,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontRightDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -4163,7 +4163,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997FrontLeftDoor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -4172,7 +4172,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_HM997Trunk_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|TrunkDoor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -4183,7 +4183,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997BumperAssembly_SmashedRoof
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|BumperAssembly_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte_multiuv,
         static = TRUE,
         scale = 1.0,
     }
@@ -4191,7 +4191,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997Bullbar_SmashedRoof
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontBumper_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -4199,7 +4199,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontRightWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
 		scale = 1.0,
 	}
@@ -4207,7 +4207,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftWindowArmor_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontLeftWindowArmor_obj,
-		shader = SC_vehicle_noreflect,
+		shader = sckco_vehicle_matte,
 		static = FALSE,
         scale = 1.0,
 	}
@@ -4215,7 +4215,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontRightDoorArmor_SmashedRoof
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontRightDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }
@@ -4223,7 +4223,7 @@ module Base
 	model SC_AMGeneralM997Ambulance_OD_M997FrontLeftDoorArmor_SmashedRoof
     {
         mesh = vehicles/Wrecks/Vehicle_HM997_SC_SmashedRoof|FrontLeftDoorArmor_obj,
-        shader = SC_vehicle_noreflect,
+        shader = sckco_vehicle_matte,
         static = FALSE,
         scale = 1.0,
     }

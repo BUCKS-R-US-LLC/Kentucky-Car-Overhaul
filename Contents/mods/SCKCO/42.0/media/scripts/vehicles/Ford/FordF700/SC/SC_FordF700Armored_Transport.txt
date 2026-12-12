@@ -3,32 +3,32 @@ module Base
 	model SC_FordF700ArmoredBank
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|base_mesh,
-		shader = vehicle_norandom_multiuv_noreflect,
+		shader = sckco_vehicle_body_multiuv,
 		invertX = FALSE,
 		scale = 1,
 	}
 	model F700ArmoredDriver
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|FrontLeftSeat_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F700ArmoredPassenger
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|FrontRightSeat_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_matte_multiuv,
 		scale = 1,
 	}
 	model F700ArmoredWindshield
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|Windshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F700ArmoredFrontRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|FrontRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -36,7 +36,7 @@ module Base
 	model F700ArmoredFrontLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|FrontLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -44,7 +44,7 @@ module Base
 	model F700ArmoredFrontRightDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|FrontRightDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontRightDoorBone 1.0,
@@ -52,7 +52,7 @@ module Base
 	model F700ArmoredFrontLeftDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|FrontLeftDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		static = FALSE,
 		scale = 1,
 		boneWeight = FrontLeftDoorBone 1.0,
@@ -60,19 +60,19 @@ module Base
 	model F700ArmoredRearRightWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|RearRightWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F700ArmoredRearLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|RearLeftWindow_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass_multiuv,
 		scale = 1,
 	}
 	model F700ArmoredRearDoor
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|RearDoor_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearDoorBone 1.0,
@@ -80,7 +80,7 @@ module Base
 	model F700ArmoredRearWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|RearWindshield_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = RearDoorBone 1.0,
@@ -88,7 +88,7 @@ module Base
 	model F700ArmoredHood
 	{
 		mesh = vehicles/Ford/Vehicle_FordF700Armored_SC|Hood_obj,
-		shader = vehicleutest,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = HoodBone 1.0,
