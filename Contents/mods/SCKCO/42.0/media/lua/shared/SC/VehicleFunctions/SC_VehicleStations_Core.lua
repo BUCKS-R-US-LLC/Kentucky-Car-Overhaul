@@ -95,6 +95,7 @@ end
 
 -- within proximity_action tiles of the vehicle origin
 function VehicleFunctions.near(player, vehicle)
+    if not player or not vehicle or math.floor(player:getZ()) ~= math.floor(vehicle:getZ()) then return false end
     local dx, dy = vehicle:getX() - player:getX(), vehicle:getY() - player:getY()
     local r = Config.proximity_action
     return dx * dx + dy * dy < r * r
@@ -139,23 +140,19 @@ function VehicleFunctions.startContainerSound(action)
     action.pumpSound = snd
 end
 
--- Per-tick transfer used by the unconverted actions. Moves the primary fluid only; converted
--- actions use FluidContainer.Transfer, which keeps mixtures.
+-- Use the engine transfer path so mixtures survive tank-to-tank transfers.
 function VehicleFunctions.stepTransfer(srcFC, dstFC, action, rate)
     if not (srcFC and dstFC) then return 0 end
     if srcFC.isEmpty and srcFC:isEmpty() then return 0 end
     if dstFC.isFull and dstFC:isFull() then return 0 end
-    local perTick = rate or Config.rate_container
+    local perTick = (rate or Config.rate_container) * ((action and action.transferTicks) or 1)
     local amount = math.min(perTick, srcFC:getAmount(), dstFC:getFreeCapacity())
     if amount <= 0 then return 0 end
     -- measure the actual add: addFluid can no-op on an empty destination on some builds
     local before = dstFC:getAmount()
-    dstFC:addFluid(srcFC:getPrimaryFluid(), amount)
-    local moved = dstFC:getAmount() - before
-    if moved > 0 then
-        srcFC:removeFluid(moved)
-    end
-    return moved
+    if not FluidContainer.CanTransfer(srcFC, dstFC) then return 0 end
+    FluidContainer.Transfer(srcFC, dstFC, amount)
+    return dstFC:getAmount() - before
 end
 
 -- installed station tank: fluidContainer, part

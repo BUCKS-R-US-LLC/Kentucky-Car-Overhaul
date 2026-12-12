@@ -1,3 +1,5 @@
+-- Multiplayer armor is observed and applied by the server scanner.
+if isClient() or isServer() then return end
 local miscVehicleLua = require("SC/SC_miscVehicleLua.lua")
 
 --- Events.OnPlayerUpdate.Add(miscVehicleLua.M35A2CargoWeightFix)

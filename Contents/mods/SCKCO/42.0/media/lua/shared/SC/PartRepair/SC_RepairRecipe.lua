@@ -11,24 +11,14 @@ SCKCO.RepairRecipe = SCKCORepairOnCreate
 local RR = SCKCORepairOnCreate
 local AR = SCKCO.PartRepair
 
--- The part is a mode:keep input and may not be listed as consumed, so fall back to the most
--- damaged carried item of the class, which is what made the recipe craftable.
+-- Resolve the selected kept input, never a different item from the inventory.
 function RR.resolveTarget(craftRecipeData, character, cls)
-    for _, list in ipairs({ craftRecipeData:getAllConsumedItems(), craftRecipeData:getAllCreatedItems() }) do
-        for i = 0, list:size() - 1 do
-            local item = list:get(i)
-            if AR.getItemClass(item) == cls then return item end
-        end
+    local inputs = craftRecipeData:getAllInputItems()
+    if not inputs then return nil end
+    for i = 0, inputs:size() - 1 do
+        local item = inputs:get(i)
+        if AR.getItemClass(item) == cls then return item end
     end
-    local all = character:getInventory():getAllEvalRecurse(function(item)
-        return AR.getItemClass(item) == cls
-    end, ArrayList.new())
-    local worst
-    for i = 0, all:size() - 1 do
-        local item = all:get(i)
-        if worst == nil or item:getCondition() < worst:getCondition() then worst = item end
-    end
-    return worst
 end
 
 function RR.repair(craftRecipeData, character, cls)
@@ -38,9 +28,16 @@ function RR.repair(craftRecipeData, character, cls)
     end
     local item = RR.resolveTarget(craftRecipeData, character, cls)
     local part = item and AR.itemAsPart(item)
+    if part and not AR.getPartClass(part) then return end
     if part == nil then
         print("[SCKCO RepairRecipe] no " .. cls .. " item resolved; nothing repaired")
         return
+    end
+    if AR.isTotalLoss(part) then
+        return AR.notify(character, "IGUI_SCKCO_TotalLoss", 255, 160, 60)
+    end
+    if AR.isScrap(item) then
+        return AR.notify(character, AR.textKey(part, "Scrap"), 255, 160, 60)
     end
     if part:getCondition() >= AR.getConditionCeiling(item) then
         return AR.notify(character, "IGUI_SCKCO_AlreadyFull", 255, 160, 60)

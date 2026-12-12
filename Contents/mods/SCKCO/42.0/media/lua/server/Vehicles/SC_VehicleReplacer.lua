@@ -214,6 +214,7 @@ SCKCO.Replace.DoReplace = function(v)
 	if not entry or not ScriptManager.instance:getVehicle(entry.vehicleName) then return end
 	v:setScriptName(entry.vehicleName)
 	v:scriptReloaded(true)
+	SCKCO.FleetKeys.assignVehicle(v)
 	SCKCO.Replace.SetSkin(v, entry)
 end
 

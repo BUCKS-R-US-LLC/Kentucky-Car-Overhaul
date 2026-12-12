@@ -185,6 +185,7 @@ end
 
 
 function miscVehicleLua.applyDamageToArmor(player, weapon, playerVehicle)
+    if isClient() then return end
 
     local data = miscVehicleLua.processVehicleHits[player]
     if not data then return end
@@ -218,14 +219,14 @@ function miscVehicleLua.applyDamageToArmor(player, weapon, playerVehicle)
 
             -- always restore the protected part; an intact plate keeps it pristine
             if parent~=armor then
-                sendClientCommand("vehicle", "setPartCondition", { vehicle = data.vehicle:getId(), part = parent:getId(), condition=pCond })
+
                 parent:setCondition(pCond)
             end
 
             -- only write the plate when it actually wears (armorAbsorb returns 0 below
             -- threshold); skips the constant network spam from minor hits
             if damageToArmor > 0 or parent==armor then
-                sendClientCommand("vehicle", "setPartCondition", { vehicle = data.vehicle:getId(), part = armor:getId(), condition=aCond })
+
                 armor:setCondition(aCond)
             end
 

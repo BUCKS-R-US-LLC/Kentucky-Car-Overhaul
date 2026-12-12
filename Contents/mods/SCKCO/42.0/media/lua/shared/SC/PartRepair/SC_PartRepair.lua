@@ -81,6 +81,7 @@ function AR.round(v) return math.floor(v + 0.5) end
 -- torch; the rest are whole uses
 AR.cost = { torchFraction = 0.08, rodBase = 1, rodPerDamage = 0.05, tirePatch = 1, seatThread = 2, seatTape = 2 }
 local function cost(key) return AR.cost[key] * sv("RepairMaterialScale") end
+local function wholeCost(key) return math.max(0, math.ceil(cost(key) - 1e-6)) end
 
 AR.MIN_PASS_TIME = 40
 AR.SCRAP_TIME = 300
@@ -129,7 +130,7 @@ local find = AR.findTool
 -- consumption runs in complete() (server in MP) through the synced mutators vanilla uses
 local function consumeUses(item, uses)
     if item == nil or uses <= 0 or not item:IsDrainable() then return end
-    for _ = 1, uses do
+    for _ = 1, math.ceil(uses - 1e-6) do
         if item:getContainer() == nil or item:getCurrentUses() <= 0 then return end
         item:UseAndSync()
     end
@@ -144,7 +145,7 @@ local function consumeFraction(item, fraction)
 end
 
 local function consumeAny(item, uses)
-    if item == nil then return end
+    if item == nil or uses <= 0 then return end
     if item:IsDrainable() then return consumeUses(item, uses) end
     local c = item:getContainer()
     if c then
@@ -183,11 +184,15 @@ end
 
 -- tape is the fallback when the full stitch kit is absent; it carries a fail penalty
 local function hasStitchKit(character)
-    return find(character, "needle") and find(character, "thread") and find(character, "strips") and true or false
+    local thread = find(character, "thread")
+    return find(character, "needle") and thread and thread:getCurrentUses() >= wholeCost("seatThread")
+        and find(character, "strips") and true or false
 end
 
 local function hasTape(character)
-    return sv("SeatAllowTape") and find(character, "tape") ~= nil
+    local tape = find(character, "tape")
+    return sv("SeatAllowTape") and tape ~= nil
+        and (not tape:IsDrainable() or tape:getCurrentUses() >= wholeCost("seatTape"))
 end
 
 -- name rules apply to loose items; armor also matches its exact scrap list
@@ -245,9 +250,9 @@ AR.profiles = {
             if AR.isFlat(part) then return getText("IGUI_SCKCO_TireFlat") end
             local kit = find(character, "patch")
             if not kit then return getText("IGUI_SCKCO_TireNeedPatch") end
-            if kit:getCurrentUses() < cost("tirePatch") then return getText("IGUI_SCKCO_TireKitEmpty") end
+            if kit:getCurrentUses() < wholeCost("tirePatch") then return getText("IGUI_SCKCO_TireKitEmpty") end
         end,
-        consume = function(character) consumeUses(find(character, "patch"), cost("tirePatch")) end,
+        consume = function(character) consumeUses(find(character, "patch"), wholeCost("tirePatch")) end,
     },
     seat = {
         prefix = "IGUI_SCKCO_Seat", enable = "SeatRepairEnabled", skill = "Tailoring",
@@ -262,10 +267,10 @@ AR.profiles = {
         end,
         consume = function(character)
             if hasStitchKit(character) then
-                consumeUses(find(character, "thread"), cost("seatThread"))
+                consumeUses(find(character, "thread"), wholeCost("seatThread"))
                 consumeAny(find(character, "strips"), 1)
             else
-                consumeAny(find(character, "tape"), cost("seatTape"))
+                consumeAny(find(character, "tape"), wholeCost("seatTape"))
             end
         end,
         penalty = function(character)

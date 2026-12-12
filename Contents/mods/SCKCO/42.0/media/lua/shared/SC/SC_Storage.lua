@@ -14,6 +14,7 @@ local itemsDisplayed = {}
 ---@param trunk VehiclePart
 function SCKCO_VisualStorage.update(vehicle, trunkDoor, trunk, inverseCheck)
 
+    if not vehicle then return end
     trunk = trunk or vehicle:getPartById("TruckBed")
     local container = trunk and trunk:getItemContainer()
 
@@ -25,7 +26,7 @@ function SCKCO_VisualStorage.update(vehicle, trunkDoor, trunk, inverseCheck)
     if not container then return end
 
     trunkDoor = trunkDoor or vehicle:getPartById("TrunkDoor")
-    local doorObject = trunkDoor:getDoor()
+    local doorObject = trunkDoor and trunkDoor:getDoor()
 
     if inverseCheck then
         if (doorObject and doorObject:isOpen()) then return end

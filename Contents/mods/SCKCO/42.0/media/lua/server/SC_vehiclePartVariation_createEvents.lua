@@ -132,7 +132,7 @@ end
 
 
 function Vehicles.Init.TrunkDoorSCKCO_Storage(vehicle, part)
-    SCKCO_VisualStorage.update(vehicle, part, nil, true)
+    SCKCO_VisualStorage.update(vehicle, part, nil)
     Vehicles.Init.Door(vehicle, part)
 end
 
