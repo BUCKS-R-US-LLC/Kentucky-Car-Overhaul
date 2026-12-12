@@ -71,12 +71,14 @@ module Base
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|MiddleRightWindow_obj,
 		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
 		scale = 1,
 	}
 	model FordCountrySquireMiddleLeftWindow
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|MiddleLeftWindow_obj,
 		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
 		scale = 1,
 	}
 	model FordCountrySquireFrontRightDoor
@@ -114,7 +116,7 @@ module Base
 	model FordCountrySquireTrunk
 	{
 		mesh = vehicles/Ford/Vehicle_FordCountrySquire_SC|Trunk_obj,
-		shader = sckco_vehicle_matte,
+		shader = sckco_vehicle_glass,
 		scale = 1,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
@@ -606,6 +608,7 @@ module Base
 
 		part WindowMiddleRight
 		{
+			setAllModelsVisible = true,
 			model windowMR
 			{
 				file = FordCountrySquireMiddleRightWindow,
@@ -625,6 +628,7 @@ module Base
 
 		part WindowMiddleLeft
 		{
+			setAllModelsVisible = true,
 			model windowML
 			{
 				file = FordCountrySquireMiddleLeftWindow,
@@ -644,6 +648,7 @@ module Base
 
 		part WindowFrontRight
 		{
+			setAllModelsVisible = true,
 			model windowFR
 			{
 				file = FordCountrySquireFrontRightWindow,
@@ -663,6 +668,7 @@ module Base
 
 		part WindowFrontLeft
 		{
+			setAllModelsVisible = true,
 			model windowFL
 			{
 				file = FordCountrySquireFrontLeftWindow,
@@ -682,6 +688,7 @@ module Base
 
 		part WindowRearRight
 		{
+			setAllModelsVisible = true,
 			model windowRR
 			{
 				file = FordCountrySquireRearRightWindow,
@@ -701,6 +708,7 @@ module Base
 
 		part WindowRearLeft
 		{
+			setAllModelsVisible = true,
 			model windowRL
 			{
 				file = FordCountrySquireRearLeftWindow,

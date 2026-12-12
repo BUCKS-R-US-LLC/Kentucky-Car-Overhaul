@@ -157,6 +157,10 @@ void main()
 	float t1en = step(0.5, dommat4(texen1, TextureLightsEnables1) + dommat4(texen2, TextureLightsEnables2) );
 	float t2en = step(0.5, dommat4(texen1, TextureDamage1Enables1) + dommat4(texen2, TextureDamage1Enables2) );
 	float t3en = step(0.5, dommat4(texen1, TextureDamage2Enables1) + dommat4(texen2, TextureDamage2Enables2) );
+    // Suppress damage shells on side doors only. Glass and other zones retain damage.
+    float sideDoor = clamp(texen1[0][2] + texen1[0][3] + texen1[1][0] + texen1[1][1], 0.0, 1.0);
+    t2en *= 1.0 - sideDoor;
+    t3en *= 1.0 - sideDoor;
 	float t4en = step(0.5, dommat4(texen1, TextureUninstall1) + dommat4(texen2, TextureUninstall2) );
 	float windowAlpha = clamp(texen1[1][2] + texen1[1][3] + texen1[2][0] + texen1[2][1] + texen1[2][2] + texen1[2][3], 0.0, 1.0);
 	
@@ -168,7 +172,10 @@ void main()
     fragHSV.xyz = mod(fragHSV.xyz, 1.0);
 	col = mix(col, hsv2rgb(fragHSV), 1.0-tex.a);
 	
-	float ref_en = windowAlpha;
+	// #20A0E0 marks fixed glazing independent of removable window state.
+    float fixedGlass = 1.0 - step(0.01, length(texColorMask.rgb - vec3(32.0, 160.0, 224.0) / 255.0));
+    if (t4en > 0.5 && windowAlpha > 0.5) discard;
+    float ref_en = max(windowAlpha, fixedGlass);
     vec2 refTexCoord = SphereMap( normalize(normal), positionEye.xyz );
 	vec3 texRefA = texture2D(TextureReflectionA, refTexCoord).xyz;
 	vec3 texRefB = texture2D(TextureReflectionB, refTexCoord).xyz;
@@ -178,7 +185,7 @@ void main()
 	
 	col = mix(col, texColorLights.xyz, texColorLights.a*t1en);
 	
-	col = mix(col, texColorRust.xyz*lighting*TintColourNew, texColorRust.a*TextureRustA);
+	col = mix(col, texColorRust.xyz*lighting*TintColourNew, texColorRust.a*TextureRustA*(1.0-fixedGlass));
 	
 	fragHSV = rgb2hsv(texColorDamage1Shell.xyz).xyz;
     fragHSV.x = TexturePainColor.x;

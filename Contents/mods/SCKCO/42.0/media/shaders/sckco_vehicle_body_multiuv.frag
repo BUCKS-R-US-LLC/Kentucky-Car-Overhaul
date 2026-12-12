@@ -166,6 +166,10 @@ void main()
 	float t1en = step(0.5, dommat4(texen1, TextureLightsEnables1) + dommat4(texen2, TextureLightsEnables2) );
 	float t2en = step(0.5, dommat4(texen1, TextureDamage1Enables1) + dommat4(texen2, TextureDamage1Enables2) );
 	float t3en = step(0.5, dommat4(texen1, TextureDamage2Enables1) + dommat4(texen2, TextureDamage2Enables2) );
+    // Suppress damage shells on side doors only. Glass and other zones retain damage.
+    float sideDoor = clamp(texen1[0][2] + texen1[0][3] + texen1[1][0] + texen1[1][1], 0.0, 1.0);
+    t2en *= 1.0 - sideDoor;
+    t3en *= 1.0 - sideDoor;
 	float t4en = step(0.5, dommat4(texen1, TextureUninstall1) + dommat4(texen2, TextureUninstall2) );
 
 	float windowAlpha = clamp(texen1[1][2] + texen1[1][3] + texen1[2][0] + texen1[2][1] + texen1[2][2] + texen1[2][3], 0.0, 1.0);
