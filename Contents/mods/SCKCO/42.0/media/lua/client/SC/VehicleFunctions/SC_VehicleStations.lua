@@ -221,9 +221,7 @@ end
 
 local function drainContext(context, player, vehicle)
     if not VehicleFunctions.clickedVehicle(vehicle) then return end   -- vehicle-click only
-    local part, item = VehicleFunctions.markerAny(vehicle, VehicleFunctions.TANK_PARTS)
-    if not part then return end
-    local fc = item:getFluidContainer()
+    local fc = tankFor(vehicle)
     if not fc or fc:isEmpty() then return end
     context:addOption("Drain tank", player, onDrainTank, vehicle)
 end
@@ -298,9 +296,7 @@ local function onTankXfer(player, vehicle, target)
 end
 
 local function contentsTransferContext(context, player, vehicle)
-    local part, item = VehicleFunctions.markerAny(vehicle, VehicleFunctions.TANK_PARTS)
-    if not part then return end
-    local fc = item:getFluidContainer()
+    local fc = tankFor(vehicle)
     if not fc or fc:isEmpty() then return end
     local target = nearestTankVehicle(vehicle)
     if not target then return end
@@ -311,7 +307,7 @@ VehicleFunctions.register(contentsTransferContext)
 
 -- Nearest cistern-carrying vehicle within Config.proximity_target of `target`. Source must
 -- hold Water; refuses Petrol/other-fluid sources so the wrong fluid can't reach a water tank.
-local function nearestCisternFor(target)
+local function nearestCisternFor(target, player)
     local cell = getCell()
     if not cell then return nil end
     local tx, ty, tz = math.floor(target:getX()), math.floor(target:getY()), math.floor(target:getZ())
@@ -324,7 +320,7 @@ local function nearestCisternFor(target)
             if v and v ~= target then
                 local sp, si = VehicleFunctions.markerAny(v, VehicleFunctions.CISTERN_PARTS)
                 local sfc = si and si:getFluidContainer()
-                if sfc and not sfc:isEmpty()
+                if sfc and VehicleFunctions.near(player, v) and not sfc:isEmpty()
                    and (sfc:isPrimaryFluidType("Water") or sfc:isPrimaryFluidType("TaintedWater")) then
                     local ddx, ddy = v:getX() - target:getX(), v:getY() - target:getY()
                     local d = ddx * ddx + ddy * ddy
@@ -344,7 +340,7 @@ function ISVehicleMenu.FillPartMenu(playerIndex, context, slice, vehicle)
     ISVehicleMenu_FillPartMenu_forCistern(playerIndex, context, slice, vehicle)
 
     local sv = SandboxVars.SCKCO or {}
-    if sv.CisternRefillEnabled == false then return end
+    if sv.FluidsEnabled == false or sv.CisternRefillEnabled == false then return end
 
     local playerObj = getSpecificPlayer(playerIndex)
     if not playerObj or not vehicle then return end
@@ -358,7 +354,7 @@ function ISVehicleMenu.FillPartMenu(playerIndex, context, slice, vehicle)
     -- If the target tank currently holds petrol (installed as a fuel tank), don't offer water.
     if not tfc:isEmpty() and tfc:isPrimaryFluidType("Petrol") then return end
 
-    local cistern = nearestCisternFor(vehicle)
+    local cistern = nearestCisternFor(vehicle, playerObj)
     if not cistern then return end
 
     local label = "Refill from Cistern"

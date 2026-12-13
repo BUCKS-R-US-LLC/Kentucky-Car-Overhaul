@@ -5,7 +5,6 @@ SCKCO.UnbreakableWindowVehicles = {
 	["Base.SC_FordF700Armored_Brinks"] = true,
 	["Base.SC_FordF700Armored_Dunbar"] = true,
 	["Base.SC_FordF700Armored_Transport"] = true,
-	["Base.SC_FordF700Armored_Bubba"] = true,
 	["Base.SC_CadillacGageRanger"] = true,
 	["Base.SC_CadillacGageRangerLights"] = true,
 	["Base.SC_AMGeneralM151A2_3Tone"] = true,
@@ -17,7 +16,6 @@ SCKCO.UnbreakableWindowVehicles = {
 	["Base.SC_AMGeneralM998Soft_Tan"] = true,
 	["Base.SC_AMGeneralM1097TroopCarrier_3Tone"] = true,
 	["Base.SC_AMGeneralM1097TroopCarrier_OD"] = true,
-	["Base.SC_AMGeneralM1097TroopCarrier_Tan"] = true,
 }
 
 -- Windshields break the Window<Pos> id pattern, so they map explicitly.
