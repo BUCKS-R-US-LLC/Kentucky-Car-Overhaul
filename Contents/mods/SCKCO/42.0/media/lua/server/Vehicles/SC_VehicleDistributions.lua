@@ -1894,6 +1894,7 @@ distributionTable["CarLights"]                           = { Normal = VehicleDis
 distributionTable["PickUpTruckLights"]                   = { Normal = VehicleDistributions.SC_ParkRanger }
 distributionTable["SC_ChevroletK10_ParkRanger"]          = { Normal = VehicleDistributions.SC_ParkRanger }
 distributionTable["SC_ChevroletK5Blazer_ParkRanger"]     = { Normal = VehicleDistributions.SC_ParkRanger }
+distributionTable["SC_JeepCherokee_ParkRanger"]     = { Normal = VehicleDistributions.SC_ParkRanger }
 
 -- City Police
 distributionTable["SC_FordCrownVictoria85_LouisvillePD"] = { Normal = VehicleDistributions.SC_CityPolice }

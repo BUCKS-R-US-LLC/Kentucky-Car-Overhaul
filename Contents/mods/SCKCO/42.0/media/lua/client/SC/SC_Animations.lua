@@ -204,6 +204,7 @@ local vehicleToSeatAnimations = {
 	["Base.SC_FordExplorer"] = "Default",
 	["Base.SC_JeepCherokee"] = "Default",
 	["Base.SC_JeepCherokee_AudubonPD"] = "Default",
+	["Base.SC_JeepCherokee_ParkRanger"] = "Default",
 	["Base.SC_JeepGrandWagoneer"] = "Default",
 
 	["Base.SC_AMGeneralM1097TroopCarrier_3Tone"] = "16SideSeater",

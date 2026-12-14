@@ -92,7 +92,7 @@ SCKCO.Data = {
 		vehicle("Base.SC_GMCJimmyS15", 30),
 	},
 
-	["Base.PickUpVanLightsRanger"]      = { vehicle("Base.SC_ChevroletK5Blazer_ParkRanger", 100) },
+	["Base.PickUpVanLightsRanger"]      = { vehicle("Base.SC_ChevroletK5Blazer_ParkRanger", 50), vehicle("Base.SC_JeepCherokee_ParkRanger", 50) },
 	["Base.PickUpVanLightsPolice"]      = { vehicle("Base.SC_ChevroletSuburban_StatePolice", 100) },
 	["Base.PickUpVanLightsStatePolice"] = { vehicle("Base.SC_ChevroletSuburban_StatePolice", 100) },
 	["Base.PickUpVan_Camo"]             = { vehicle("Base.SC_DodgeM880", 100) },

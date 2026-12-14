@@ -36,6 +36,7 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.parkingstall.vehicles["Base.SC_ChevroletK5Blazer_Fossoil"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.parkingstall.vehicles["Base.SC_ChevroletK5Blazer_McCoy"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.parkingstall.vehicles["Base.SC_ChevroletK5Blazer_ParkRanger"] = {index = -1, spawnChance = 0.5};
+    VehicleZoneDistribution.parkingstall.vehicles["Base.SC_JeepCherokee_ParkRanger"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.parkingstall.vehicles["Base.SC_ChevroletCaprice85"] = {index = -1, spawnChance = 15};
     VehicleZoneDistribution.parkingstall.vehicles["Base.SC_ChevroletSuburban"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.parkingstall.vehicles["Base.SC_ChevroletCavalier"] = {index = -1, spawnChance = 15};
@@ -237,6 +238,7 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ChevroletK5Blazer_Fossoil"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ChevroletK5Blazer_McCoy"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ChevroletK5Blazer_ParkRanger"] = {index = -1, spawnChance = 0.5};
+    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_JeepCherokee_ParkRanger"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ChevroletCaprice85"] = {index = -1, spawnChance = 15};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ChevroletSuburban"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ChevroletCavalier"] = {index = -1, spawnChance = 5};
@@ -329,6 +331,7 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.trafficjams.vehicles["Base.SC_ChevroletK5Blazer_Fossoil"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjams.vehicles["Base.SC_ChevroletK5Blazer_McCoy"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjams.vehicles["Base.SC_ChevroletK5Blazer_ParkRanger"] = {index = -1, spawnChance = 0.5};
+    VehicleZoneDistribution.trafficjams.vehicles["Base.SC_JeepCherokee_ParkRanger"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjams.vehicles["Base.SC_ChevroletCaprice85"] = {index = -1, spawnChance = 15};
     VehicleZoneDistribution.trafficjams.vehicles["Base.SC_ChevroletSuburban"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjams.vehicles["Base.SC_ChevroletCavalier"] = {index = -1, spawnChance = 5};
@@ -399,6 +402,7 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_ChevroletK5Blazer_Fossoil"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_ChevroletK5Blazer_McCoy"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_ChevroletK5Blazer_ParkRanger"] = {index = -1, spawnChance = 0.5};
+    VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_JeepCherokee_ParkRanger"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_ChevroletCaprice85"] = {index = -1, spawnChance = 15};
     VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_ChevroletSuburban"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjamw.vehicles["Base.SC_ChevroletCavalier"] = {index = -1, spawnChance = 5};
@@ -464,6 +468,7 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.trafficjame.vehicles["Base.SC_ChevroletK5Blazer_Fossoil"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjame.vehicles["Base.SC_ChevroletK5Blazer_McCoy"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjame.vehicles["Base.SC_ChevroletK5Blazer_ParkRanger"] = {index = -1, spawnChance = 0.5};
+    VehicleZoneDistribution.trafficjame.vehicles["Base.SC_JeepCherokee_ParkRanger"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjame.vehicles["Base.SC_ChevroletCaprice85"] = {index = -1, spawnChance = 15};
     VehicleZoneDistribution.trafficjame.vehicles["Base.SC_ChevroletSuburban"] = {index = -1, spawnChance = 0.5};
     VehicleZoneDistribution.trafficjame.vehicles["Base.SC_ChevroletCavalier"] = {index = -1, spawnChance = 5};
