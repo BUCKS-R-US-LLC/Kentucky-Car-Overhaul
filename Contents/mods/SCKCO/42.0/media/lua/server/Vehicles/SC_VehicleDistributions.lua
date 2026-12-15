@@ -1898,6 +1898,8 @@ distributionTable["SC_JeepCherokee_ParkRanger"]     = { Normal = VehicleDistribu
 
 -- City Police
 distributionTable["SC_FordCrownVictoria85_LouisvillePD"] = { Normal = VehicleDistributions.SC_CityPolice }
+distributionTable["SC_FordCrownVictoria85_JeffersonEMS"] = { Normal = VehicleDistributions.SC_Ambulance }
+distributionTable["SC_FordCrownVictoria85_JeffersonPoliceEMS"] = { Normal = VehicleDistributions.SC_CityPolice }
 distributionTable["SC_FordCrownVictoria92_LouisvillePD"] = { Normal = VehicleDistributions.SC_CityPolice }
 distributionTable["SC_FordCrownVictoria92_JeffersonPD"]  = { Normal = VehicleDistributions.SC_CityPolice }
 distributionTable["SC_FordCrownVictoria92_BrandenburgPD"] = { Normal = VehicleDistributions.SC_CityPolice }
