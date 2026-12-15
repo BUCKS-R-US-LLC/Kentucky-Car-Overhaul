@@ -210,7 +210,7 @@ SCKCO.Replace.SetSkin = function(v, entry)
 end
 
 -- Vanilla map town bounds. West Point and Muldraugh lack fire parking stalls.
-local brushAreas = {
+local townAreas = {
 	{ "Riverside", 6000, 5035, 6899, 5669 },
 	{ "Rosewood", 7900, 11140, 8604, 12139 },
 	{ "Brandenburg", 1400, 5700, 2980, 6900 },
@@ -255,41 +255,44 @@ local patrolPools = {
 	},
 }
 
-local function localPatrol(v, name)
-	if not patrolCars[name] then return end
+local function vehicleTown(v)
 	local x, y = v:getX(), v:getY()
 	-- Nine Louisville map sheets plus the southern approach.
-	if x >= 11700 and x < 14700 and y >= 750 and y < 4800 then
-		return weightedVehicle(patrolPools.Louisville)
-	end
-	for _, area in ipairs(brushAreas) do
+	if x >= 11700 and x < 14700 and y >= 750 and y < 4800 then return "Louisville" end
+	for _, area in ipairs(townAreas) do
 		if x >= area[2] and y >= area[3] and x <= area[4] and y <= area[5] then
-			return weightedVehicle(patrolPools[area[1]])
+			return area[1]
 		end
 	end
 end
 
+local function localPatrol(v, name)
+	if patrolCars[name] then return weightedVehicle(patrolPools[vehicleTown(v)]) end
+end
+
+-- Zero-based order in SC_AMGeneralM35A2_Fire.txt.
+local fireSkins = { Riverside = 0, Rosewood = 1, Brandenburg = 2, WestPoint = 3, Muldraugh = 4, Louisville = 5 }
 local brushColors = { "Red", "White", "LimeYellow" }
 
 local function localBrushTruck(v, name)
 	local fire = name == "Base.PickUpTruckLightsFire"
 	if not fire and name ~= "Base.SC_MazdaB2000" and name ~= "Base.PickUpTruck" then return end
-	local x, y = v:getX(), v:getY()
-	for _, area in ipairs(brushAreas) do
-		if x >= area[2] and y >= area[3] and x <= area[4] and y <= area[5] then
-			local town = area[1]
-			if not fire then
-				if town ~= "WestPoint" and town ~= "Muldraugh" then return end
-				if ZombRand(100) >= 2 then return end
-			end
-			local id = "Base.SC_DodgeM880_Fire_Muldraugh"
-			if town ~= "Muldraugh" then
-				local color = brushColors[1 + ZombRand(#brushColors)]
-				id = "Base.SC_DodgePowerWagon_Fire_" .. color .. "_" .. town
-			end
-			return { vehicleName = id, skinIndexes = 0 }
-		end
+	local town = vehicleTown(v)
+	if not town then return end
+	if not fire then
+		if town ~= "WestPoint" and town ~= "Muldraugh" then return end
+		if ZombRand(100) >= 2 then return end
 	end
+	if ZombRand(10) == 0 then
+		return { vehicleName = "Base.SC_AMGeneralM35A2_Fire", skinIndexes = fireSkins[town] }
+	end
+	if town == "Louisville" then return end
+	local id = "Base.SC_DodgeM880_Fire_Muldraugh"
+	if town ~= "Muldraugh" then
+		local color = brushColors[1 + ZombRand(#brushColors)]
+		id = "Base.SC_DodgePowerWagon_Fire_" .. color .. "_" .. town
+	end
+	return { vehicleName = id, skinIndexes = 0 }
 end
 
 SCKCO.Replace.DoReplace = function(v)

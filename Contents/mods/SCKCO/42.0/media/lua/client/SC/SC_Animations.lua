@@ -218,6 +218,7 @@ local vehicleToSeatAnimations = {
 	["Base.SC_ChevroletM1010Ambulance_DesertMERDC"] = "Default",
 	["Base.SC_AMGeneralM35A2"] = "16SideSeater",
 	["Base.SC_AMGeneralM35A2_MERDC"] = "16SideSeater",
+	["Base.SC_AMGeneralM35A2_Fire"] = "2Seater",
 
 	["Base.SmallCar"] = "SmallCar",
 	["Base.SmallCar02"] = "SmallCar",

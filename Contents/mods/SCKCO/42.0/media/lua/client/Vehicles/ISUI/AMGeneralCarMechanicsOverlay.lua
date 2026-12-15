@@ -17,6 +17,7 @@ ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM998Hard_3Tone"] = {imgPrefix = 
 ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM998Hard_OD"] = {imgPrefix = "m998_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM35A2"] = {imgPrefix = "m35a1_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM35A2_MERDC"] = {imgPrefix = "m35a1_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM35A2_Fire"] = {imgPrefix = "m35a1_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM151A2_3Tone"] = {imgPrefix = "m151_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM151A2_Tan"] = {imgPrefix = "m151_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_AMGeneralM151A2_MERDC"] = {imgPrefix = "m151_", x=0,y=0};

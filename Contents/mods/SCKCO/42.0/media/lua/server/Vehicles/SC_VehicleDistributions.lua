@@ -1951,6 +1951,7 @@ distributionTable["SC_AMGeneralM998Hard_3Tone"]    = { Normal = VehicleDistribut
 distributionTable["SC_AMGeneralM998Hard_OD"]       = { Normal = VehicleDistributions.SC_Military }
 distributionTable["SC_AMGeneralM35A2"]              = { Normal = VehicleDistributions.SC_Military }
 distributionTable["SC_AMGeneralM35A2_MERDC"]       = { Normal = VehicleDistributions.SC_Military }
+distributionTable["SC_AMGeneralM35A2_Fire"]       = { Normal = VehicleDistributions.SC_FireDepartment }
 
 -- Fire
 distributionTable["PickUpVanLightsFire"]   = { Normal = VehicleDistributions.SC_FireDepartment }
