@@ -206,11 +206,42 @@ SCKCO.Replace.SetSkin = function(v, entry)
 	v:transmitSkinIndex()
 end
 
+-- Vanilla map town bounds. West Point and Muldraugh lack fire parking stalls.
+local brushAreas = {
+	{ "Riverside", 6000, 5035, 6899, 5669 },
+	{ "Rosewood", 7900, 11140, 8604, 12139 },
+	{ "Brandenburg", 1400, 5700, 2980, 6900 },
+	{ "WestPoint", 10820, 6500, 12389, 7469 },
+	{ "Muldraugh", 10540, 9240, 11217, 10696 },
+}
+local brushColors = { "Red", "White", "LimeYellow" }
+
+local function localBrushTruck(v, name)
+	local fire = name == "Base.PickUpTruckLightsFire"
+	if not fire and name ~= "Base.SC_MazdaB2000" and name ~= "Base.PickUpTruck" then return end
+	local x, y = v:getX(), v:getY()
+	for _, area in ipairs(brushAreas) do
+		if x >= area[2] and y >= area[3] and x <= area[4] and y <= area[5] then
+			local town = area[1]
+			if not fire then
+				if town ~= "WestPoint" and town ~= "Muldraugh" then return end
+				if ZombRand(100) >= 2 then return end
+			end
+			local id = "Base.SC_DodgeM880_Fire_Muldraugh"
+			if town ~= "Muldraugh" then
+				local color = brushColors[1 + ZombRand(#brushColors)]
+				id = "Base.SC_DodgePowerWagon_Fire_" .. color .. "_" .. town
+			end
+			return { vehicleName = id, skinIndexes = 0 }
+		end
+	end
+end
+
 SCKCO.Replace.DoReplace = function(v)
 	if isMultiplayer() and not isServer() then return end
-	if not v or not SCKCO.Replace.IsVanilla(v) then return end
+	if not v then return end
 	local scriptName = v:getScriptName()
-	local entry = SCKCO.Replace.GetRandomVehicle(scriptName)
+	local entry = localBrushTruck(v, scriptName) or SCKCO.Replace.GetRandomVehicle(scriptName)
 	if not entry or not ScriptManager.instance:getVehicle(entry.vehicleName) then return end
 	v:setScriptName(entry.vehicleName)
 	v:scriptReloaded(true)

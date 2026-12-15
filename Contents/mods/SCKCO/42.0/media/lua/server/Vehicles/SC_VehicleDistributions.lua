@@ -1958,8 +1958,21 @@ distributionTable["SC_HahnPumper_Yellow"]  = { Normal = VehicleDistributions.SC_
 distributionTable["SC_CrownFireCoach_Red"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_CrownFireCoach_White"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_DodgePowerWagon_Fire_Red"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_Red_Riverside"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_Red_Rosewood"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_Red_Brandenburg"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_Red_WestPoint"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgeM880_Fire_Muldraugh"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_DodgePowerWagon_Fire_White"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_White_Riverside"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_White_Rosewood"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_White_Brandenburg"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_White_WestPoint"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_DodgePowerWagon_Fire_LimeYellow"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_LimeYellow_Riverside"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_LimeYellow_Rosewood"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_LimeYellow_Brandenburg"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_LimeYellow_WestPoint"] = { Normal = VehicleDistributions.SC_FireDepartment }
 
 -- Work / service
 distributionTable["SC_ChevroletK5Blazer_McCoy"]    = { Normal = VehicleDistributions.SC_Standard }

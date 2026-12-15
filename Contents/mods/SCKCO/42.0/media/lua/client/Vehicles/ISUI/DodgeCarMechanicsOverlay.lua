@@ -3,8 +3,21 @@ ISCarMechanicsOverlay.CarList["Base.SC_DodgeM880Ambulance"] = {imgPrefix = "powe
 ISCarMechanicsOverlay.CarList["Base.SC_DodgeM880TroopCarrier"] = {imgPrefix = "powerwagon_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon"] = {imgPrefix = "powerwagon_", x=0,y=0}; 
 ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_Red"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_Red_Riverside"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_Red_Rosewood"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_Red_Brandenburg"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_Red_WestPoint"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgeM880_Fire_Muldraugh"] = {imgPrefix = "powerwagon_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_White"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_White_Riverside"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_White_Rosewood"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_White_Brandenburg"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_White_WestPoint"] = {imgPrefix = "powerwagon_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_LimeYellow"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_LimeYellow_Riverside"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_LimeYellow_Rosewood"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_LimeYellow_Brandenburg"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_LimeYellow_WestPoint"] = {imgPrefix = "powerwagon_", x=0,y=0};
 
 ISCarMechanicsOverlay.PartList["Battery"].vehicles = ISCarMechanicsOverlay.PartList["Battery"].vehicles or {};
 ISCarMechanicsOverlay.PartList["Battery"].vehicles["all_"] = {img="battery", x=0,y=0,x2=0,y2=0};
