@@ -166,7 +166,6 @@ local vehicleToSeatAnimations = {
 	["Base.SC_FordCrownVictoria85"] = "Default",
 	["Base.SC_FordCrownVictoria85_StatePolice"] = "Default",
 	["Base.SC_FordCrownVictoria85_LouisvillePD"] = "Default",
-	["Base.SC_FordCrownVictoria85_JeffersonEMS"] = "Default",
 	["Base.SC_FordCrownVictoria85_JeffersonPoliceEMS"] = "Default",
 	["Base.SC_FordCrownVictoria85_Taxi"] = "Default",
 	["Base.SC_FordCrownVictoria85_ParkRanger"] = "Default",
