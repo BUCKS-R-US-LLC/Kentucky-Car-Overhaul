@@ -1957,6 +1957,9 @@ distributionTable["SC_HahnPumper_Red"]     = { Normal = VehicleDistributions.SC_
 distributionTable["SC_HahnPumper_Yellow"]  = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_CrownFireCoach_Red"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_CrownFireCoach_White"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_Red"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_White"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_DodgePowerWagon_Fire_LimeYellow"] = { Normal = VehicleDistributions.SC_FireDepartment }
 
 -- Work / service
 distributionTable["SC_ChevroletK5Blazer_McCoy"]    = { Normal = VehicleDistributions.SC_Standard }

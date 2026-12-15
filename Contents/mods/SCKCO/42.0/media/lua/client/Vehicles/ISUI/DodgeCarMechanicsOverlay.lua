@@ -2,6 +2,9 @@ ISCarMechanicsOverlay.CarList["Base.SC_DodgeM880"] = {imgPrefix = "powerwagon_",
 ISCarMechanicsOverlay.CarList["Base.SC_DodgeM880Ambulance"] = {imgPrefix = "powerwagon_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_DodgeM880TroopCarrier"] = {imgPrefix = "powerwagon_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon"] = {imgPrefix = "powerwagon_", x=0,y=0}; 
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_Red"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_White"] = {imgPrefix = "powerwagon_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_DodgePowerWagon_Fire_LimeYellow"] = {imgPrefix = "powerwagon_", x=0,y=0};
 
 ISCarMechanicsOverlay.PartList["Battery"].vehicles = ISCarMechanicsOverlay.PartList["Battery"].vehicles or {};
 ISCarMechanicsOverlay.PartList["Battery"].vehicles["all_"] = {img="battery", x=0,y=0,x2=0,y2=0};

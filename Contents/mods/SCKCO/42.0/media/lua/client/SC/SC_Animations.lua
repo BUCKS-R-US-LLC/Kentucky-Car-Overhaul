@@ -242,6 +242,9 @@ local vehicleToSeatAnimations = {
 	["Base.SC_CrownFireCoach_White"] = "2Seater",
 	["Base.SC_DodgeM880"] = "2Seater",
 	["Base.SC_DodgePowerWagon"] = "2Seater",
+	["Base.SC_DodgePowerWagon_Fire_Red"] = "2Seater",
+	["Base.SC_DodgePowerWagon_Fire_White"] = "2Seater",
+	["Base.SC_DodgePowerWagon_Fire_LimeYellow"] = "2Seater",
 
 	["Base.SC_ChevroletP30"] = "4Seater",
 	["Base.SC_ChevroletP30_Heralds"] = "4Seater",
