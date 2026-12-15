@@ -178,8 +178,7 @@ SCKCO.Replace.IsVanilla = function(v)
 	return scriptName and SCKCO.Data[scriptName] ~= nil
 end
 
-SCKCO.Replace.GetRandomVehicle = function(scriptName)
-	local pool = SCKCO.Data[scriptName]
+local function weightedVehicle(pool)
 	if not pool then return nil end
 	-- Chances are relative weights; the roll spans the pool total so every pool resolves.
 	local total = 0
@@ -191,6 +190,10 @@ SCKCO.Replace.GetRandomVehicle = function(scriptName)
 		if roll <= cumulative then return entry end
 	end
 	return pool[#pool]
+end
+
+SCKCO.Replace.GetRandomVehicle = function(scriptName)
+	return weightedVehicle(SCKCO.Data[scriptName])
 end
 
 SCKCO.Replace.SetSkin = function(v, entry)
@@ -214,6 +217,58 @@ local brushAreas = {
 	{ "WestPoint", 10820, 6500, 12389, 7469 },
 	{ "Muldraugh", 10540, 9240, 11217, 10696 },
 }
+-- Include direct zone spawns as well as vanilla patrol cars.
+local patrolCars = {
+	["Base.CarLightsPolice"] = true,
+	["Base.CarLightsMuldraughPolice"] = true,
+	["Base.ModernCarLightsWestPoint"] = true,
+	["Base.CarLightsLouisvilleCounty"] = true,
+	["Base.ModernCarLightsCityLouisvillePD"] = true,
+	["Base.CarLightsBulletinSheriff"] = true,
+	["Base.ModernCarLightsMeadeSheriff"] = true,
+	["Base.SC_FordCrownVictoria85_LouisvillePD"] = true,
+	["Base.SC_FordCrownVictoria92_LouisvillePD"] = true,
+	["Base.SC_FordCrownVictoria92_JeffersonPD"] = true,
+	["Base.SC_FordMustang90_JeffersonPD"] = true,
+	["Base.SC_JeepCherokee_AudubonPD"] = true,
+	["Base.SC_FordCrownVictoria92_BrandenburgPD"] = true,
+	["Base.SC_FordCrownVictoria92_JeffersonSheriff"] = true,
+	["Base.SC_FordCrownVictoria92_MuhlenSheriff"] = true,
+	["Base.SC_FordCrownVictoria92_WarrenSheriff"] = true,
+	["Base.SC_FordCrownVictoria92_MeadeSheriff"] = true,
+	["Base.SC_FordCrownVictoria92_BullittSheriff"] = true,
+}
+
+local patrolPools = {
+	Riverside = SCKCO.Data["Base.CarLightsPolice"],
+	Rosewood = SCKCO.Data["Base.CarLightsPolice"],
+	Brandenburg = SCKCO.Data["Base.ModernCarLightsMeadeSheriff"],
+	WestPoint = SCKCO.Data["Base.ModernCarLightsWestPoint"],
+	Muldraugh = SCKCO.Data["Base.CarLightsMuldraughPolice"],
+	Louisville = {
+		vehicle("Base.SC_FordCrownVictoria85_LouisvillePD", 30),
+		vehicle("Base.SC_FordCrownVictoria92_LouisvillePD", 30),
+		vehicle("Base.SC_FordCrownVictoria92_JeffersonPD", 20),
+		vehicle("Base.SC_FordCrownVictoria92_JeffersonSheriff", 10),
+		vehicle("Base.SC_FordMustang90_JeffersonPD", 5),
+		vehicle("Base.SC_JeepCherokee_AudubonPD", 5),
+	},
+}
+
+local function localPatrol(v, name)
+	if not patrolCars[name] then return end
+	local x, y = v:getX(), v:getY()
+	-- Nine Louisville map sheets plus the southern approach.
+	if x >= 11700 and x < 14700 and y >= 750 and y < 4800 then
+		return weightedVehicle(patrolPools.Louisville)
+	end
+	for _, area in ipairs(brushAreas) do
+		if x >= area[2] and y >= area[3] and x <= area[4] and y <= area[5] then
+			return weightedVehicle(patrolPools[area[1]])
+		end
+	end
+end
+
 local brushColors = { "Red", "White", "LimeYellow" }
 
 local function localBrushTruck(v, name)
@@ -241,8 +296,9 @@ SCKCO.Replace.DoReplace = function(v)
 	if isMultiplayer() and not isServer() then return end
 	if not v then return end
 	local scriptName = v:getScriptName()
-	local entry = localBrushTruck(v, scriptName) or SCKCO.Replace.GetRandomVehicle(scriptName)
-	if not entry or not ScriptManager.instance:getVehicle(entry.vehicleName) then return end
+	local entry = localPatrol(v, scriptName) or localBrushTruck(v, scriptName)
+		or SCKCO.Replace.GetRandomVehicle(scriptName)
+	if not entry or entry.vehicleName == scriptName or not ScriptManager.instance:getVehicle(entry.vehicleName) then return end
 	v:setScriptName(entry.vehicleName)
 	v:scriptReloaded(true)
 	SCKCO.FleetKeys.assignVehicle(v)
