@@ -1,5 +1,13 @@
 ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Red"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Red_Riverside"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Red_WestPoint"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Red_Louisville"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Red_Brandenburg"] = {imgPrefix = "hahnpump_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Yellow"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Yellow_Riverside"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Yellow_WestPoint"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Yellow_Louisville"] = {imgPrefix = "hahnpump_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_HahnPumper_Yellow_Brandenburg"] = {imgPrefix = "hahnpump_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_Oliver2050"] = {imgPrefix = "oliver2050_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_GrummanLLV"] = {imgPrefix = "grum_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_NissanPathfinder"] = {imgPrefix = "pathfinder_", x=0,y=0};

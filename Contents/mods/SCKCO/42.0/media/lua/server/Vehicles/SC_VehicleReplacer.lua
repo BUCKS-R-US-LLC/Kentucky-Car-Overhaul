@@ -270,6 +270,31 @@ local function localPatrol(v, name)
 	if patrolCars[name] then return weightedVehicle(patrolPools[vehicleTown(v)]) end
 end
 
+-- Only automatic spawn sources enter this table. Named liveries can be spawned anywhere.
+local enginesByTown = {
+	Muldraugh = { "Base.SC_CrownFireCoach_Red_Muldraugh", "Base.SC_CrownFireCoach_White_Muldraugh" },
+	Rosewood = { "Base.SC_CrownFireCoach_Red_Rosewood", "Base.SC_CrownFireCoach_White_Rosewood" },
+	Riverside = { "Base.SC_HahnPumper_Red_Riverside", "Base.SC_HahnPumper_Yellow_Riverside" },
+	WestPoint = { "Base.SC_HahnPumper_Red_WestPoint", "Base.SC_HahnPumper_Yellow_WestPoint" },
+	Louisville = { "Base.SC_HahnPumper_Red_Louisville", "Base.SC_HahnPumper_Yellow_Louisville" },
+	Brandenburg = { "Base.SC_HahnPumper_Red_Brandenburg", "Base.SC_HahnPumper_Yellow_Brandenburg" },
+}
+
+local function regionalEngine(town, color)
+	local pool = enginesByTown[town]
+	if pool then return vehicle(pool[color or (ZombRand(2) + 1)], 100) end
+end
+
+local function localEngine(v, name)
+	if name == "Base.PickUpVanLightsFire" then return regionalEngine(vehicleTown(v)) end
+	-- Traffic jams use the two generic Hahn entries. Leave unassigned areas unmarked.
+	local color
+	if name == "Base.SC_HahnPumper_Red" then color = 1
+	elseif name == "Base.SC_HahnPumper_Yellow" then color = 2
+	else return end
+	return regionalEngine(vehicleTown(v), color) or { vehicleName = name, skinIndexes = 0 }
+end
+
 -- Zero-based order in SC_AMGeneralM35A2_Fire.txt.
 local fireSkins = { Riverside = 0, Rosewood = 1, Brandenburg = 2, WestPoint = 3, Muldraugh = 4, Louisville = 5 }
 local brushColors = { "Red", "White", "LimeYellow" }
@@ -286,6 +311,10 @@ local function localBrushTruck(v, name)
 	if ZombRand(10) == 0 then
 		return { vehicleName = "Base.SC_AMGeneralM35A2_Fire", skinIndexes = fireSkins[town] }
 	end
+	-- Split the existing rare pickup roll after the M35 check.
+	if not fire and ZombRand(3) == 0 then
+		return regionalEngine(town)
+	end
 	if town == "Louisville" then return end
 	local id = "Base.SC_DodgeM880_Fire_Muldraugh"
 	if town ~= "Muldraugh" then
@@ -299,9 +328,15 @@ SCKCO.Replace.DoReplace = function(v)
 	if isMultiplayer() and not isServer() then return end
 	if not v then return end
 	local scriptName = v:getScriptName()
-	local entry = localPatrol(v, scriptName) or localBrushTruck(v, scriptName)
+	local entry = localPatrol(v, scriptName) or localEngine(v, scriptName)
+		or localBrushTruck(v, scriptName)
 		or SCKCO.Replace.GetRandomVehicle(scriptName)
-	if not entry or entry.vehicleName == scriptName or not ScriptManager.instance:getVehicle(entry.vehicleName) then return end
+	if not entry or not ScriptManager.instance:getVehicle(entry.vehicleName) then return end
+	if entry.vehicleName == scriptName then
+		-- Keep generic traffic spawns unmarked outside the mapped towns.
+		if entry.skinIndexes ~= nil then SCKCO.Replace.SetSkin(v, entry) end
+		return
+	end
 	v:setScriptName(entry.vehicleName)
 	v:scriptReloaded(true)
 	SCKCO.FleetKeys.assignVehicle(v)

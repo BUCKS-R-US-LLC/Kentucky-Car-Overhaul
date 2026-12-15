@@ -145,7 +145,8 @@ module Base
 		texture = Vehicles/FireCoach/Vehicle_FireCoach_WhiteFrontWheel,
 		
 	}
-	vehicle SC_CrownFireCoach_White
+
+	template vehicle SC_CrownFireCoach_White_Body
 	{
 		mechanicType = 2,
 		offRoadEfficiency = 1.1,
@@ -159,11 +160,6 @@ module Base
 			file = SC_FireCoach,
 			scale = 0.6300,
 			offset = 0.0635 -0.3333 0.0000,
-		}
-
-		skin
-		{
-			texture = Vehicles/FireCoach/Vehicle_FireCoachWhite,
 		}
 
 		textureRust = Vehicles/SharedTextures/vehicle_norust,
@@ -408,7 +404,7 @@ module Base
 				checkEngine = Vehicles.CheckEngine.Engine,
 			}
 		}
-		
+
 		part additionalLuaEvents
 		{
 		    category = nodisplay,
@@ -961,7 +957,6 @@ module Base
 		}
 
 		template = SCTireOld,
-		
 
 		part TireFrontLeft
 		{
@@ -1039,7 +1034,35 @@ module Base
 			rotate = 0.0000 0.0000 0.0000,
 		}
 	}
+
+	vehicle SC_CrownFireCoach_White
+	{
+		template! = SC_CrownFireCoach_White_Body,
+		skin
+		{
+			texture = Vehicles/FireCoach/Vehicle_FireCoachWhite,
+		}
+		skin
+		{
+			texture = Vehicles/FireCoach/Vehicle_FireCoachWhite_Rosewood,
+		}
+	}
+
+	vehicle SC_CrownFireCoach_White_Muldraugh
+	{
+		template! = SC_CrownFireCoach_White_Body,
+		skin
+		{
+			texture = Vehicles/FireCoach/Vehicle_FireCoachWhite,
+		}
+	}
+
+	vehicle SC_CrownFireCoach_White_Rosewood
+	{
+		template! = SC_CrownFireCoach_White_Body,
+		skin
+		{
+			texture = Vehicles/FireCoach/Vehicle_FireCoachWhite_Rosewood,
+		}
+	}
 }
-
-
-

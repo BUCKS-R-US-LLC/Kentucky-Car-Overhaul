@@ -34,13 +34,6 @@ module Base
 		texture = Vehicles/M35A2/Vehicle_M35FrontWheel_Fire,
 		scale = 1,
 	}
-    model SC_M35A2_Cistern
-    {
-        mesh = vehicles/AMGeneral/Vehicle_M35A2_Cistern|Cistern_obj,
-        texture = Vehicles/M35A2/Vehicle_M35A2_Cistern,
-        scale = 1,
-    }
-
     vehicle SC_AMGeneralM35A2_Fire
     {
         mechanicType = 2,
@@ -624,16 +617,6 @@ module Base
         }
 
         template = SCLargeCistern,
-        part LargeCisternSC
-        {
-            model Cistern
-            {
-                file = SC_M35A2_Cistern,
-                offset = 0.0000 0.0000 0.0000,
-                rotate = 0.0000 0.0000 0.0000,
-            }
-        }
-
         template = Trunk/part/TruckBedOpen,
         template = TrunkDoor,
 

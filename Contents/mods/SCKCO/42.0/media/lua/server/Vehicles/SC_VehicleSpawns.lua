@@ -276,10 +276,8 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_ToyotaCamry"] = {index = -1, spawnChance = 10};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_Porsche911"] = {index = -1, spawnChance = 5};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_Mercedes280"] = {index = -1, spawnChance = 10};
-    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_HahnPumper_Red"] = {index = -1, spawnChance = 0.5};
-    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_HahnPumper_Yellow"] = {index = -1, spawnChance = 0.5};
-    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_CrownFireCoach_Red"] = {index = -1, spawnChance = 0.5};
-    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_CrownFireCoach_White"] = {index = -1, spawnChance = 0.5};
+    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_HahnPumper_Red"] = {index = -1, spawnChance = 1};
+    VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_HahnPumper_Yellow"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_SmallUtilityTrailer"] = {index = -1, spawnChance = 10};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_MediumEnclosedTrailer"] = {index = -1, spawnChance = 10};
     VehicleZoneDistribution.trafficjamn.vehicles["Base.SC_MediumLivestockTrailer"] = {index = -1, spawnChance = 10};

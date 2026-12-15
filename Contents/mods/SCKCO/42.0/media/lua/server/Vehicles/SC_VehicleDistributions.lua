@@ -1747,7 +1747,7 @@ local Lux_E       = VehicleDistributions.SC_Luxury_SocialElite
 
 -- Helper: create entry and set both Normal and Specific in one shot.
 -- For vehicles that already exist in distributionTable (vanilla shared names),
--- this REPLACES their entry — so only use for SCKCO-exclusive script names.
+-- this REPLACES their entry â€” so only use for SCKCO-exclusive script names.
 local function addEntry(name, normal, specific)
     distributionTable[name] = { Normal = normal }
     if specific then
@@ -1825,7 +1825,7 @@ addEntry("SC_ChevroletK10_Dixie", VehicleDistributions.SC_Bubba, { Hunter, Drink
 addEntry("SC_JeepCJ7_Bubba", VehicleDistributions.SC_Bubba, { Hunter, Drinker, Smoker })
 
 -- ============================================================
---  VANILLA SHARED NAMES — patch Specific onto existing entries
+--  VANILLA SHARED NAMES â€” patch Specific onto existing entries
 --  (these already exist in distributionTable from vanilla)
 -- ============================================================
 -- For shared names like "CarNormal", "OffRoad", "SportsCar", etc.
@@ -1956,9 +1956,21 @@ distributionTable["SC_AMGeneralM35A2_Fire"]       = { Normal = VehicleDistributi
 -- Fire
 distributionTable["PickUpVanLightsFire"]   = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_HahnPumper_Red"]     = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Red_Riverside"]     = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Red_WestPoint"]     = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Red_Louisville"]     = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Red_Brandenburg"]     = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_HahnPumper_Yellow"]  = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Yellow_Riverside"]  = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Yellow_WestPoint"]  = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Yellow_Louisville"]  = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_HahnPumper_Yellow_Brandenburg"]  = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_CrownFireCoach_Red"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_CrownFireCoach_Red_Muldraugh"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_CrownFireCoach_Red_Rosewood"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_CrownFireCoach_White"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_CrownFireCoach_White_Muldraugh"] = { Normal = VehicleDistributions.SC_FireDepartment }
+distributionTable["SC_CrownFireCoach_White_Rosewood"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_DodgePowerWagon_Fire_Red"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_DodgePowerWagon_Fire_Red_Riverside"] = { Normal = VehicleDistributions.SC_FireDepartment }
 distributionTable["SC_DodgePowerWagon_Fire_Red_Rosewood"] = { Normal = VehicleDistributions.SC_FireDepartment }

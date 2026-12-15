@@ -1,5 +1,9 @@
 ISCarMechanicsOverlay.CarList["Base.SC_CrownFireCoach_Red"] = {imgPrefix = "firecoach_", x=0,y=0};  -- name-mismatch fix
+ISCarMechanicsOverlay.CarList["Base.SC_CrownFireCoach_Red_Muldraugh"] = {imgPrefix = "firecoach_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_CrownFireCoach_Red_Rosewood"] = {imgPrefix = "firecoach_", x=0,y=0};
 ISCarMechanicsOverlay.CarList["Base.SC_CrownFireCoach_White"] = {imgPrefix = "firecoach_", x=0,y=0};  -- name-mismatch fix
+ISCarMechanicsOverlay.CarList["Base.SC_CrownFireCoach_White_Muldraugh"] = {imgPrefix = "firecoach_", x=0,y=0};
+ISCarMechanicsOverlay.CarList["Base.SC_CrownFireCoach_White_Rosewood"] = {imgPrefix = "firecoach_", x=0,y=0};
 
 
 ISCarMechanicsOverlay.PartList["Battery"].vehicles = ISCarMechanicsOverlay.PartList["Battery"].vehicles or {};
