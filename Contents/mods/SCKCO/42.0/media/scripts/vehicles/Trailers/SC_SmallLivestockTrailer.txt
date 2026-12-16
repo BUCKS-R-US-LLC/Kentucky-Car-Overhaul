@@ -14,7 +14,7 @@ module Base
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
 		boneWeight = TrunkBone2 1.0,
-		scale = 0.01,
+		scale = 1.0,
 	}
 	model SC_MediumLivestockWindshield
 	{
@@ -41,7 +41,7 @@ module Base
 		mesh = vehicles/Trailer/Vehicle_LivestockTrailer|FrontRightDoor_obj,
 		shader = sckco_vehicle_glass,
 		static = FALSE,
-		scale = 0.01,
+		scale = 1.0,
 		boneWeight = FrontRightDoorBone 1.0,
 	}
 	model SC_MediumLivestockRearWindshield
@@ -50,7 +50,7 @@ module Base
 		shader = sckco_vehicle_matte,
 		static = FALSE,
 		boneWeight = TrunkBone 1.0,
-		scale = 0.01,
+		scale = 1.0,
 	}
 	model SC_MediumLivestockSpareTire
 	{
@@ -104,7 +104,7 @@ module Base
         physicsChassisShape = 1.5529 2.0941 3.2000,
         centerOfMassOffset = 0.0000 1.0588 0.5647,
         shadowExtents = 3.2940 4.2075,
-        shadowOffset = 0.0000 0.7833,
+        shadowOffset = 0.0000 1.0581,
         engineForce = 3600,
         engineQuality = 60,
         engineLoudness = 55,
@@ -163,27 +163,27 @@ module Base
 
         area TruckBed
         {
-            xywh = 0.0000 -2.3647 1.9059 0.8706,
+            xywh = 0.0000 -1.4824 1.9059 0.8706,
         }
 
         area TireFrontLeft
         {
-            xywh = 0.5412 -0.8353 0.5176 0.5882,
+            xywh = 1.0471 0.2824 0.5176 0.5882,
         }
 
         area TireFrontRight
         {
-            xywh = -0.5412 -0.8353 0.5176 0.5882,
+            xywh = -1.0471 0.2824 0.5176 0.5882,
         }
 
         area TireRearLeft
         {
-            xywh = 0.5412 -1.4118 0.5176 0.5882,
+            xywh = 1.0471 -0.2941 0.5176 0.5882,
         }
 
         area TireRearRight
         {
-            xywh = -0.5412 -1.4118 0.5176 0.5882,
+            xywh = -1.0471 -0.2941 0.5176 0.5882,
         }
 
         template = TrunkDoor,
@@ -205,6 +205,7 @@ module Base
                 file = SC_MediumLivestockFrontRightDoor,
                 offset = 0.0000 0.0000 0.0000,
                 rotate = 0.0000 0.0000 0.0000,
+                scale = 0.01,
             }
 
             anim Close
@@ -308,6 +309,7 @@ module Base
                 file = SC_MediumLivestockRearWindshield,
                 offset = 0.0000 0.0000 0.0000,
                 rotate = 0.0000 0.0000 0.0000,
+                scale = 0.01,
             }
 
             window
@@ -351,7 +353,7 @@ module Base
                 file = SC_MediumLivestockTrailerTrunk,
                 offset = 0.0000 0.0000 0.0000,
                 rotate = 0.0000 0.0000 0.0000,
-                scale = 1.0,
+                scale = 0.01,
             }
 
             anim Close
@@ -482,7 +484,7 @@ module Base
 
         attachment trailer
         {
-            offset = 0.0000 -0.0353 3.6353,
+            offset = 0.0000 -0.0353 3.4433,
             rotate = 0.0000 0.0000 0.0000,
             canAttach = trailer,
             updateconstraint = false,
