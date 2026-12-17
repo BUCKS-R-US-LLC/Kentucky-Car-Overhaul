@@ -72,6 +72,15 @@ module Base
 		boneWeight = RearRightWindowArmorBone 1.0,
 	}
 
+	model GeoTrackerSpareTire
+	{
+		mesh = vehicles/Chevrolet/Vehicle_GeoTracker89_SC|SpareTire_obj,
+		shader = sckco_vehicle_matte,
+		static = FALSE,
+		scale = 1,
+		boneWeight = TrunkBone 1.0,
+	}
+
     template vehicle GeoTrackerAttachments
 	{
 
@@ -138,6 +147,61 @@ module Base
             model Default { file = GeoTrackerRLWA, }
             itemType = SCKCO.GeoTrackerWindowArmorSC,
             requireInstalled = GeoTrackerDoorArmorSC,
+        }
+
+        /* Split out of TrunkDoor_obj and skinned to TrunkBone. It needs its own TrunkClosing anim
+           set (mirroring TrunkDoor, like the SCArmor door parts) or its model gets no skinning palette. */
+        part SpareTire
+        {
+            model Default { file = GeoTrackerSpareTire, }
+            parent = TrunkDoor,
+            area = TruckBed,
+            category = SCUCKaccessories,
+            itemType = SCKCO.NormalTireSC,
+
+            anim Close { anim = TrunkClosing, reverse = TRUE, rate = 1.5, }
+            anim Open { anim = TrunkClosing, reverse = FALSE, rate = 1.0, }
+            anim Closed { anim = TrunkClosing, reverse = FALSE, animate = FALSE, }
+            anim Opened { anim = TrunkClosing, reverse = TRUE, animate = FALSE, }
+
+            table install
+            {
+                items
+                {
+                    1
+                    {
+                        tags = base:lugwrench,
+                        count = 1,
+                        keep = true,
+                        equip = primary,
+                    }
+                }
+                time = 250,
+                skills = Mechanics:1,
+                requireInstalled = TrunkDoor,
+                complete = SCKCO.InstallComplete.SpareTire,
+            }
+
+            table uninstall
+            {
+                items
+                {
+                    1
+                    {
+                        tags = base:lugwrench,
+                        count = 1,
+                        keep = true,
+                        equip = primary,
+                    }
+                }
+                time = 250,
+                skills = Mechanics:1,
+            }
+
+            lua
+            {
+                create = Vehicles.Create.Default,
+            }
         }
 
     }

@@ -56,6 +56,15 @@ module Base
 		scale = 1,
 	}
 
+	model CJ7SpareTire
+	{
+		mesh = vehicles/Jeep/Vehicle_JeepCJ7_SC|SpareTire_obj,
+		shader = sckco_vehicle_matte,
+		static = FALSE,
+		scale = 1,
+		boneWeight = WheelBone 1.0,
+	}
+
 	template vehicle CJ7Attachments
 	{
         
@@ -140,6 +149,67 @@ module Base
 
             lua { create = Vehicles.Create.SCKCO_VehiclePartVariation, }
 
+		}
+	}
+
+	/* Covered spare reused from the Geo Tracker; its UVs live in free space of the CJ7 skins
+	   (band at px 288,187; faces/straps at px 8..125,88), so it uses the body shader.
+	   Kept out of CJ7Attachments: wreck variants use their own FBX/trunk mesh, and this model
+	   lives in the intact Vehicle_JeepCJ7_SC skeleton. Skinned to WheelBone, parented to
+	   TrunkDoor; the mirrored TrunkClosing anim set is what drives the carrier swing on this model. */
+	template vehicle CJ7SpareTire
+	{
+		part SpareTire
+		{
+			model Default { file = CJ7SpareTire, }
+			parent = TrunkDoor,
+			area = TruckBed,
+			category = SCUCKaccessories,
+			itemType = SCKCO.OldTireSC,
+
+			anim Close { anim = TrunkClosing, reverse = TRUE, rate = 1.5, }
+			anim Open { anim = TrunkClosing, reverse = FALSE, rate = 1.0, }
+			anim Closed { anim = TrunkClosing, reverse = FALSE, animate = FALSE, }
+			anim Opened { anim = TrunkClosing, reverse = TRUE, animate = FALSE, }
+
+			table install
+			{
+				items
+				{
+					1
+					{
+						tags = base:lugwrench,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				time = 250,
+				skills = Mechanics:1,
+				requireInstalled = TrunkDoor,
+				complete = SCKCO.InstallComplete.SpareTire,
+			}
+
+			table uninstall
+			{
+				items
+				{
+					1
+					{
+						tags = base:lugwrench,
+						count = 1,
+						keep = true,
+						equip = primary,
+					}
+				}
+				time = 250,
+				skills = Mechanics:1,
+			}
+
+			lua
+			{
+				create = Vehicles.Create.Default,
+			}
 		}
 	}
 }
