@@ -6,12 +6,16 @@ module Base
         {
             mechanicArea = Interior,
             area = SeatFrontRight,
-            itemType = SCKCO.GloveBoxSC,
+            itemType = Base.GloveBox,
             mechanicRequireKey = true,
             durability = 3,
             container
             {
                 test = Vehicles.ContainerAccess.GloveBox,
+                soundMap = ContainerClose VehicleGloveboxClose,
+                soundMap = ContainerOpen VehicleGloveboxOpen,
+                soundMap = ContainerPut VehicleGloveboxTransferItem,
+                soundMap = ContainerTake VehicleGloveboxTransferItem,
             }
             lua
             {

@@ -59,12 +59,14 @@ module Base
         part Seat*
         {
             category = seat,
-            itemType = SCKCO.NormalCarSeatSC,
+            itemType = Base.NormalCarSeat,
             mechanicRequireKey = true,
             durability = 3,
             container
             {
                 test = Vehicles.ContainerAccess.Seat,
+                soundMap = ContainerPut VehicleCarseatTransferItem,
+                soundMap = ContainerTake VehicleCarseatTransferItem,
             }
             table install
             {
