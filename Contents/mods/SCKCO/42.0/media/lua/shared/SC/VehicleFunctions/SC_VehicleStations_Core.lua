@@ -215,16 +215,17 @@ end
 
 -- Fluid compatibility is checked once at start: re-checking every tick would turn a source that
 -- empties exactly at 100% into a stop instead of a completion. The client's copy of the fluid
--- state can lag the server, so only the server (or SP) applies the fluid checks.
+-- state can lag the server, so only SP checks here; on the server FluidContainer.Transfer refuses
+-- incompatible fluids itself.
 function SCKCO_FluidXfer:isValidStart()
     if isClient() then return true end
-    if (SandboxVars.SCKCO or {}).FluidsEnabled == false then return false end
     local src, dst = self:endpoints()
     return src ~= nil and self.units > 0 and FluidContainer.CanTransfer(src, dst)
 end
 
 function SCKCO_FluidXfer:isValid()
     if not self.vehicle or not self.target then return false end
+    if (SandboxVars.SCKCO or {}).FluidsEnabled == false then return false end
     if not self.character:getInventory():contains(self.target) then return false end
     if not VehicleFunctions.near(self.character, self.vehicle) then return false end
     if isClient() then return true end
@@ -240,6 +241,8 @@ end
 -- netAction progress on the server; both are monotonic, so repeated calls only top up.
 function SCKCO_FluidXfer:transferTo(delta, forceSync)
     if self.units <= 0 then return end
+    -- the server never runs isValid on its own
+    if isServer() and not self:isValid() then return end
     local src, dst, part = self:endpoints()
     if not src then return end
     local amount = math.max(0, src:getAmount() - (self.srcStart - self.units * delta))

@@ -80,6 +80,19 @@ if VehicleZoneDistribution then
     VehicleZoneDistribution.spiffo.vehicles["Base.SC_ChevroletG30_Spiffo"] = {index = -1, spawnChance = 1};  
     VehicleZoneDistribution.spiffo.chanceToPartDamage = 5;
 
+    -- Weights follow the vanilla "bad" zone, which SC_VehicleRemover.lua empties.
+    VehicleZoneDistribution.bad.vehicles["Base.SC_FordCrownVictoria85"] = {index = -1, spawnChance = 12};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_ChevroletCaprice85"] = {index = -1, spawnChance = 13};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_HondaAccord"] = {index = -1, spawnChance = 18};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_VWRabbit"] = {index = -1, spawnChance = 18};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_ChevroletCavalier"] = {index = -1, spawnChance = 18};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_FordCountrySquire"] = {index = -1, spawnChance = 10};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_ChevroletP30"] = {index = -1, spawnChance = 5};
+    VehicleZoneDistribution.bad.vehicles["Base.SC_ChevroletG30"] = {index = -1, spawnChance = 4};
+
+    VehicleZoneDistribution.scarlet.vehicles["Base.SC_ChevroletP30_Scarlet"] = {index = -1, spawnChance = 100};
+    VehicleZoneDistribution.lectromax.vehicles["Base.SC_ChevroletG30_LectroMax"] = {index = -1, spawnChance = 100};
+
     VehicleZoneDistribution.medium.vehicles["Base.SC_ChevroletP30_Greenes"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.medium.vehicles["Base.SC_ChevroletP30_BunnyBread"] = {index = -1, spawnChance = 1};
     VehicleZoneDistribution.medium.vehicles["Base.SC_FordF700BoxTruck_MacTools"] = {index = -1, spawnChance = 1};
