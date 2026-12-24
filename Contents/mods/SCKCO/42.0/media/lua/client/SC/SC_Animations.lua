@@ -519,3 +519,36 @@ local function exitVehicle(player)
 	CharVisuals.process(player)
 end
 Events.OnExitVehicle.Add(exitVehicle)
+
+-- Window roll-up visibility.
+-- BaseVehicle:checkDamage() flags an open window's mask zone as uninstalled and the SCKCO glass shaders
+-- discard it. Vanilla clears the open flag in complete(), so the pane is invisible for the whole roll-up.
+-- Clearing it at start() is client-local: the server still owns the synced state.
+local window_isValid = ISOpenCloseVehicleWindow.isValid
+function ISOpenCloseVehicleWindow:isValid()
+	if not self.scRollingUp then return window_isValid(self) end
+
+	-- vanilla check minus the isOpen() ~= open comparison, which start() has already satisfied
+	local installed = not self.part:getItemType() or self.part:getInventoryItem() ~= nil
+	return installed and not self.window:isDestroyed()
+end
+
+local window_start = ISOpenCloseVehicleWindow.start
+function ISOpenCloseVehicleWindow:start()
+	window_start(self)
+	if not self.open then
+		self.scRollingUp = true
+		self.window:setOpenDelta(1.0)
+		self.window:setOpen(false)
+	end
+end
+
+-- vanilla stop() picks the resting delta from isOpen(), so the flag goes back first
+local window_stop = ISOpenCloseVehicleWindow.stop
+function ISOpenCloseVehicleWindow:stop()
+	if self.scRollingUp then
+		self.scRollingUp = nil
+		self.window:setOpen(true)
+	end
+	window_stop(self)
+end
