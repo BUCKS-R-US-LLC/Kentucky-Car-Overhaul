@@ -27,6 +27,14 @@ module Base
 		boneWeight = SlideDoorBone 1.0,
 	}
 
+	model SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedFront|SlideDoorWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
+
 	model SC_ChevroletG30_Ambulance_G30AmbulanceDriver_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedFront|FrontLeftSeat_obj,
@@ -257,7 +265,7 @@ module Base
 		{
 			front = true,
 			offset = 1.2370 0.0847 1.3821,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -265,7 +273,7 @@ module Base
 		{
 			front = true,
 			offset = -1.2821 0.0847 1.6108,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -273,7 +281,7 @@ module Base
 		{
 			front = false,
 			offset = 1.2712 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -281,7 +289,7 @@ module Base
 		{
 			front = false,
 			offset = -1.2712 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -623,7 +631,26 @@ module Base
 
 		part WindowMiddleRight
 		{
+			model windowMR
+			{
+				file = SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
 			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
 		}
 
 		part TruckBed
@@ -951,6 +978,14 @@ module Base
 		boneWeight = SlideDoorBone 1.0,
 	}
 
+	model SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedRear|SlideDoorWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
+
 	model SC_ChevroletG30_Ambulance_G30AmbulanceDriver_SmashedRear
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedRear|FrontLeftSeat_obj,
@@ -1181,7 +1216,7 @@ module Base
 		{
 			front = true,
 			offset = 1.2712 0.0847 1.9322,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -1189,7 +1224,7 @@ module Base
 		{
 			front = true,
 			offset = -1.2712 0.0847 1.9153,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -1197,7 +1232,7 @@ module Base
 		{
 			front = false,
 			offset = 1.2756 0.0847 -2.9698,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -1205,7 +1240,7 @@ module Base
 		{
 			front = false,
 			offset = -1.2655 0.0847 -2.8990,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -1547,7 +1582,26 @@ module Base
 
 		part WindowMiddleRight
 		{
+			model windowMR
+			{
+				file = SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
 			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
 		}
 
 		part TruckBed
@@ -1875,6 +1929,14 @@ module Base
 		boneWeight = SlideDoorBone 1.0,
 	}
 
+	model SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedLeft|SlideDoorWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
+
 	model SC_ChevroletG30_Ambulance_G30AmbulanceDriver_SmashedLeft
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedLeft|FrontLeftSeat_obj,
@@ -2105,7 +2167,7 @@ module Base
 		{
 			front = true,
 			offset = 1.2243 0.0847 1.9322,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -2113,7 +2175,7 @@ module Base
 		{
 			front = true,
 			offset = -1.3170 0.0847 1.9153,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -2121,7 +2183,7 @@ module Base
 		{
 			front = false,
 			offset = 1.2331 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -2129,7 +2191,7 @@ module Base
 		{
 			front = false,
 			offset = -1.3090 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -2471,7 +2533,26 @@ module Base
 
 		part WindowMiddleRight
 		{
+			model windowMR
+			{
+				file = SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
 			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
 		}
 
 		part TruckBed
@@ -2799,6 +2880,14 @@ module Base
 		boneWeight = SlideDoorBone 1.0,
 	}
 
+	model SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedRight|SlideDoorWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
+
 	model SC_ChevroletG30_Ambulance_G30AmbulanceDriver_SmashedRight
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedRight|FrontLeftSeat_obj,
@@ -3029,7 +3118,7 @@ module Base
 		{
 			front = true,
 			offset = 1.2981 0.0847 1.9322,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3037,7 +3126,7 @@ module Base
 		{
 			front = true,
 			offset = -1.2440 0.0847 1.9153,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3045,7 +3134,7 @@ module Base
 		{
 			front = false,
 			offset = 1.3289 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3053,7 +3142,7 @@ module Base
 		{
 			front = false,
 			offset = -1.2011 0.0847 -3.0849,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3395,7 +3484,26 @@ module Base
 
 		part WindowMiddleRight
 		{
+			model windowMR
+			{
+				file = SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
 			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
 		}
 
 		part TruckBed
@@ -3723,6 +3831,14 @@ module Base
 		boneWeight = SlideDoorBone 1.0,
 	}
 
+	model SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedRoof|SlideDoorWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
+
 	model SC_ChevroletG30_Ambulance_G30AmbulanceDriver_SmashedRoof
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30Ambulance_SC_SmashedRoof|FrontLeftSeat_obj,
@@ -3953,7 +4069,7 @@ module Base
 		{
 			front = true,
 			offset = 1.2671 0.0847 1.9322,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3961,7 +4077,7 @@ module Base
 		{
 			front = true,
 			offset = -1.2712 0.0847 1.9153,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3969,7 +4085,7 @@ module Base
 		{
 			front = false,
 			offset = 1.2712 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -3977,7 +4093,7 @@ module Base
 		{
 			front = false,
 			offset = -1.2711 0.0847 -3.0847,
-			radius = 0.50f,
+			radius = 0.63f,
 			width = 0.30f,
 		}
 
@@ -4319,7 +4435,26 @@ module Base
 
 		part WindowMiddleRight
 		{
+			model windowMR
+			{
+				file = SC_ChevroletG30_Ambulance_G30AmbulanceSlidingWindow_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
 			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
 		}
 
 		part TruckBed

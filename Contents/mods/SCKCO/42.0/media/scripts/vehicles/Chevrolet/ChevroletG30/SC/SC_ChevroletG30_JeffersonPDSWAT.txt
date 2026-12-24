@@ -8,6 +8,13 @@ module Base
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
 	}
+	model G30VanBoxSWATSlidingWindow
+	{
+		mesh = vehicles/Chevrolet/Vehicle_G30VanSWAT_SC|RearSlidingWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
 	model SC_G30BoxVanSWAT
 	{
 		mesh = vehicles/Chevrolet/Vehicle_G30VanSWAT_SC|base_mesh,
@@ -581,7 +588,26 @@ module Base
 
 		part WindowRearRight
 		{
+			model windowRR
+			{
+				file = G30VanBoxSWATSlidingWindow,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
 			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
 		}
 
 		part WindowFrontRight
