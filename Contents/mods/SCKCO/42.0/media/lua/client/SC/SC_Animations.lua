@@ -95,33 +95,305 @@ local CharVisuals = require "SC/SC_CharacterVisuals"
 SCKCO = SCKCO or {}
 SCKCO.FastEnter = SCKCO.FastEnter or {}
 local FastCfg = SCKCO.FastEnter
-FastCfg.instantEnter = true
-FastCfg.instantExit = true
+FastCfg.instantEnter = false
+FastCfg.instantExit = false
 FastCfg.enterTransition = "Default"
+
+-- Relayed to other clients by SetVariable. ClearVariable is local only, so remote state is ended by setting "".
+addVariableToSyncList("bEnteringVehicle")
+addVariableToSyncList("bExitingVehicle")
+addVariableToSyncList("SCKCO_DoorClip")
+
+-- One clip unit is 0.015 vehicle units; the player body is 98 clip units tall.
+local CLIP_UNIT = 0.015
+
+-- height: seat above ground the clip was authored for. release: clip fraction where the last foot leaves the ground.
+-- cross: clip fraction where the body is through the doorway.
+local doorClips = {
+	DoorLow = { height = 22, seconds = 1.15, release = 0.50, cross = 0.54 },
+	DoorCar = { height = 41, seconds = 1.15, release = 0.46, cross = 0.50 },
+	DoorMid = { height = 59, seconds = 1.25, release = 0.40, cross = 0.44 },
+	DoorTall = { height = 78, seconds = 1.40, release = 0.40, cross = 0.44 },
+	DoorHigh = { height = 88, seconds = 1.55, release = 0.20, cross = 0.24 },
+	RearLow = { height = 20, seconds = 1.45, release = 0.34, cross = 0.46 },
+	RearHigh = { height = 50, seconds = 1.60, release = 0.34, cross = 0.46 },
+	Square = { height = 26, seconds = 1.60, release = 0.36, cross = 0.46 },
+	Hatch = { height = 32, seconds = 1.90, release = 0.28, cross = 0.56 },
+	HatchRear = { height = 30, seconds = 2.20, release = 0.28, cross = 0.56 },
+	Slide = { height = 62, seconds = 2.00, release = 0.13, cross = 0.36 },
+	BedSide = { height = 95, seconds = 1.90, release = 0.14, cross = 0.18 },
+	BedRear = { height = 90, seconds = 2.00, release = 0.13, cross = 0.17 },
+}
+local EXIT_SPEED = 1.25
+local SETTLE = 0.3
+
+-- Rear doors that are coach hinged or slide, so they are entered square on.
+local squareRearDoors = { SC_CadillacFuneralCoach = true, SC_PlymouthVoyager = true }
+-- Cabs with a running board to climb from.
+local steppedCabs = {
+	SC_AMGeneralM35A2 = true, SC_AMGeneralM49A2C = true, SC_ChevroletC70GrainTruck = true, SC_ChevroletC70Survivalist = true,
+	SC_FordF700Armored = true, SC_FordF700BoxTruck = true, SC_FordF700DumpTruck = true, SC_FordF700PanelTruck = true,
+}
+
+-- Where the clip's ground end sits relative to the seat, fitted to the open door and body of each vehicle mesh.
+-- One entry per seat row, in clip units: outboard, forward. Four values when the right seat differs from the left.
+local doorways = {
+	SC_AMGeneralM1025 = { { -6, 16 }, { -12, 12 } },
+	SC_AMGeneralM1025MP = { { -6, 16 }, { -12, 12 } },
+	SC_AMGeneralM1097TroopCarrier = { { -7, 12 } },
+	SC_AMGeneralM151A2 = { { -6, 0 }, { 4, 8 } },
+	SC_AMGeneralM151A2_Cleaners = { { -6, -4 }, { 4, 4 } },
+	SC_AMGeneralM35A2 = { { -1, 8 } },
+	SC_AMGeneralM35A2_Fire = { { 0, 0 } },
+	SC_AMGeneralM49A2C = { { -1, 8 } },
+	SC_AMGeneralM997Ambulance = { { -7, 12 } },
+	SC_AMGeneralM998Hard = { { -7, 12 }, { -13, 8 } },
+	SC_AMGeneralM998Soft = { { -7, 12 }, { -13, 8 } },
+	SC_BMW520i = { { -4, 4 }, { -3, -8 } },
+	SC_CUCVZhenjaEdition = { { 0, -16 }, { 1, -12 } },
+	SC_CadillacFleetwoodBrougham = { { -4, 8 }, { -2, -4 } },
+	SC_CadillacFuneralCoach = { { -5, 8 }, { 1, -8 } },
+	SC_CadillacGageRanger = { { -4, -8 }, { -4, -6 }, { -4, 48 } },
+	SC_CadillacGageRangerLights = { { -4, -6, -4, -4 }, { -4, -6 }, { -4, 40 } },
+	SC_CadillacLimo = { { 2, 0 }, { -2, 8 } },
+	SC_ChevroletC70GrainTruck = { { 18, -4 } },
+	SC_ChevroletC70Survivalist = { { 18, -4 } },
+	SC_ChevroletCamaro87 = { { 1, -12 }, { 8, -12, -10, -36 } },
+	SC_ChevroletCaprice85 = { { 11, 8 }, { 8, 12 } },
+	SC_ChevroletCavalier = { { -6, 0 }, { -6, -12 } },
+	SC_ChevroletG30 = { { 5, 0 } },
+	SC_ChevroletG30BoxVan = { { 3, 0 } },
+	SC_ChevroletG30PassengerVan = { { 3, 0 }, { 7, -72 } },
+	SC_ChevroletG30_ChurchBus = { { 20, 0 } },
+	SC_ChevroletG30_ChurchVan = { { 3, 0 }, { 7, -72 } },
+	SC_ChevroletG30_JeffersonPD = { { 3, 0 } },
+	SC_ChevroletG30_SpecialForces = { { 20, 0 } },
+	SC_ChevroletK10 = { { -1, 0 } },
+	SC_ChevroletK5Blazer = { { -1, -4 } },
+	SC_ChevroletM1008 = { { -1, 0 } },
+	SC_ChevroletM1008TroopCarrier = { { -1, 0 } },
+	SC_ChevroletM1009 = { { -1, -4 } },
+	SC_ChevroletM1009MP = { { -1, -4 } },
+	SC_ChevroletM1010Ambulance = { { -1, 0 } },
+	SC_ChevroletM1028A3 = { { -1, 0 } },
+	SC_ChevroletP30 = { { -3, -4 } },
+	SC_ChevroletSuburban = { { 5, 0 }, { -4, 12 } },
+	SC_DodgeM880 = { { 5, 0 } },
+	SC_DodgeM880Ambulance = { { 5, 0 } },
+	SC_DodgeM880TroopCarrier = { { 5, 0 } },
+	SC_DodgePowerWagon = { { 5, 0 } },
+	SC_FordBronco = { { 6, -4 }, { 7, 0 } },
+	SC_FordCountrySquire = { { 6, 0 }, { 1, 0 } },
+	SC_FordCrownVictoria85 = { { 6, 0 }, { 1, 0 } },
+	SC_FordCrownVictoria92 = { { 0, 8 }, { 0, 4 } },
+	SC_FordExplorer = { { 5, 12 }, { 0, 16 } },
+	SC_FordF15092 = { { 5, 0 } },
+	SC_FordF350Ambulance = { { 5, -12 } },
+	SC_FordF700Armored = { { 6, 0 } },
+	SC_FordF700BoxTruck = { { 16, 0 } },
+	SC_FordF700DumpTruck = { { 16, 0 } },
+	SC_FordF700PanelTruck = { { 16, 0 } },
+	SC_FordMustang90 = { { -2, 4 }, { 7, -4 } },
+	SC_FordTaurus = { { 1, 12 }, { -2, 0 } },
+	SC_GMCJimmyS15 = { { 3, 0 } },
+	SC_GeoTracker = { { -3, 8 }, { -15, -18, -2, 4 } },
+	SC_GrummanLLV = { { 1, 16 } },
+	SC_HondaAccord = { { -1, 8 }, { 1, -8 } },
+	SC_JeepCJ7 = { { -11, 8 } },
+	SC_JeepCherokee = { { -4, 4 }, { -6, 4 } },
+	SC_JeepGrandWagoneer = { { 1, 16 }, { -1, 4 } },
+	SC_MackDM800 = { { 0, 0 } },
+	SC_MazdaB2000 = { { 1, 8 } },
+	SC_Mercedes280 = { { 0, 12 }, { -4, 4 } },
+	SC_NissanPathfinder = { { 1, 0 }, { 2, 0 } },
+	SC_PlymouthVoyager = { { -5, 4 }, { 1, -60, 17, -8 }, { 2, -12, -11, 8 } },
+	SC_Porsche911 = { { 0, 0 }, { 10, -8 } },
+	SC_ToyotaCamry = { { -1, 4 }, { -13, 12 } },
+	SC_VWRabbit = { { -3, 16 }, { -5, 0 } },
+}
+
+local function lookupByScript(map, scriptName)
+	local base = scriptName:gsub("^Base%.", ""):gsub("Smashed%a*$", "")
+	while base ~= "" do
+		if map[base] ~= nil then return map[base] end
+		base = base:match("^(.*)_[^_]*$") or ""
+	end
+end
+
+-- The world position includes live suspension travel. 2.44949 is one floor in vehicle units;
+-- 0.02 is the gap between the render origins of vehicles (0.70) and characters on foot (0.72).
+local function getSeatHeight(vehicle, insidePos)
+	local world = vehicle:getPassengerPositionWorldPos(insidePos, Vector3f.new())
+	local floor = math.floor(vehicle:getZ() + 0.05)
+	return ((world:z() - floor) * 2.44949 + 0.02) / CLIP_UNIT
+end
+
+-- Clips carry the body from the ground to the "inside" position. +x is the left side, +z is forward.
+local function getDoorClip(vehicle, seat)
+	local insidePos = vehicle:getPassengerPosition(seat, "inside")
+	local outsidePos = vehicle:getPassengerPosition(seat, "outside")
+	if not insidePos or not outsidePos then return nil end
+
+	local scriptName = vehicle:getScriptName()
+	local profile = getSeatProfile(scriptName)
+	local inside, outside = insidePos:getOffset(), outsidePos:getOffset()
+	local dx = (outside:x() - inside:x()) / CLIP_UNIT
+	local dz = (outside:z() - inside:z()) / CLIP_UNIT
+
+	if seat >= 2 and profile.rear == "Bench" then
+		local left = inside:x() > 0
+		local outboard = left and dx or -dx
+		local clip = (outboard < 15 or dz < -75) and "BedRear" or "BedSide"
+		return clip .. (left and "Left" or "Right")
+	end
+
+	local side = dx > 0 and "Left" or "Right"
+	if profile == seatProfiles.Ranger then return (seat < 2 and "Hatch" or "HatchRear") .. side end
+
+	local height = getSeatHeight(vehicle, insidePos)
+	if seat >= 2 then
+		if math.abs(dx) > 80 then return "Slide" .. side end
+		-- without a rear door part the back seat is reached through the front door
+		if not vehicle:getPartById("DoorRear" .. side) then return (height < 35 and "RearLow" or "RearHigh") .. side end
+		if lookupByScript(squareRearDoors, scriptName) then return (dz > 45 and "RearHigh" or "Square") .. side end
+	end
+	if height < 32 then return "DoorLow" .. side end
+	if height < 50 then return "DoorCar" .. side end
+	if height < 70 then return "DoorMid" .. side end
+	return (lookupByScript(steppedCabs, scriptName) and "DoorHigh" or "DoorTall") .. side
+end
+
+local function getDoorwayShift(vehicle, seat)
+	local rows = lookupByScript(doorways, vehicle:getScriptName())
+	local row = rows and rows[math.floor(seat / 2) + 1]
+	if not row then return 0, 0 end
+	if seat % 2 == 1 and row[3] then return row[3], row[4] end
+	return row[1], row[2]
+end
+
+-- Shifts the seated offset so planted feet meet the real ground at the real doorway, easing to the seat once they leave it.
+-- Derived from the relayed variables, so it runs the same for local and remote players.
+local groundFits = {}
+
+local function easeOut(t)
+	t = math.max(0, math.min(1, t))
+	return 1 - t * t * (3 - 2 * t)
+end
+
+local function fitClipToGround(player)
+	local vehicle = player:getVehicle()
+	local exiting = player:GetVariable("bExitingVehicle") == "true"
+	local moving = exiting or player:GetVariable("bEnteringVehicle") == "true"
+	local fit = groundFits[player]
+
+	if not vehicle or not moving then
+		if not fit then return end
+		groundFits[player] = nil
+		if vehicle == fit.vehicle and vehicle:getCharacter(fit.seat) == player then
+			vehicle:setPassenger(fit.seat, player, fit.inside)
+		end
+		return
+	end
+
+	if not fit or fit.exiting ~= exiting or fit.vehicle ~= vehicle then
+		local clipName = player:GetVariable("SCKCO_DoorClip")
+		local clip = doorClips[clipName:gsub("Left$", ""):gsub("Right$", "")]
+		local seat = vehicle:getSeat(player)
+		local insidePos = clip and seat >= 0 and vehicle:getPassengerPosition(seat, "inside")
+		if not insidePos then return end
+		local outboard, forward = getDoorwayShift(vehicle, seat)
+		if clipName:find("Right$") then outboard = -outboard end
+		fit = {
+			vehicle = vehicle, seat = seat, exiting = exiting, clip = clip, start = getTimestampMs(),
+			inside = Vector3f.new(insidePos:getOffset()),
+			lift = math.max(-40, math.min(14, clip.height - getSeatHeight(vehicle, insidePos))) * CLIP_UNIT,
+			shiftX = outboard * CLIP_UNIT, shiftZ = forward * CLIP_UNIT,
+		}
+		groundFits[player] = fit
+	end
+	if vehicle:getCharacter(fit.seat) ~= player then return end
+
+	local progress = (getTimestampMs() - fit.start) / 1000 / fit.clip.seconds
+	if exiting then progress = 1 - progress * EXIT_SPEED end
+	local lift = fit.lift * easeOut((progress - fit.clip.release) / SETTLE)
+	local shift = easeOut((progress - fit.clip.cross) / (0.94 - fit.clip.cross))
+	vehicle:setPassenger(fit.seat, player, Vector3f.new(fit.inside):add(fit.shiftX * shift, lift, fit.shiftZ * shift))
+end
+
+-- The finished flag is set by the clip's End event. A clip that never reports back would leave the player locked.
+local CLIP_TIMEOUT_MS = 6000
+
+local function isClipFinished(action, flag)
+	if action.character:GetVariable(flag) == "true" then return true end
+	if getTimestampMs() - action.scClipStart < CLIP_TIMEOUT_MS then return false end
+	print("ERROR: SCKCO: no " .. flag .. " from clip " .. tostring(action.character:GetVariable("SCKCO_DoorClip"))
+		.. " on " .. action.vehicle:getScriptName())
+	action.character:SetVariable(flag, "true")
+	return true
+end
 
 local enter_start = ISEnterVehicle.start
 function ISEnterVehicle:start()
-    enter_start(self)
-    self.character:SetVariable("SCUCK_Anim", "True")
-	self.character:SetVariable("SCUCK_AnimTransition", FastCfg.enterTransition)
+	local character = self.character
+	local clip = not FastCfg.instantEnter and getDoorClip(self.vehicle, self.seat) or ""
+	character:ClearVariable("EnterAnimationFinished")
+	character:SetVariable("SCKCO_DoorClip", clip)
+	-- ahead of the enter packet, which seats this player on other clients
+	character:SetVariable("bEnteringVehicle", "true")
+	enter_start(self)
+	character:SetVariable("SCUCK_Anim", "True")
+	character:SetVariable("SCUCK_AnimTransition", FastCfg.enterTransition)
+
+	if clip ~= "" and self.vehicle:getCharacter(self.seat) == character then
+		self.vehicle:setCharacterPosition(character, self.seat, "inside")
+		self.scClipStart = getTimestampMs()
+		fitClipToGround(character)
+	end
 end
 
--- Vanilla update() spins on EnterAnimationFinished before forceComplete. The seat is already
--- taken by vehicle:enter() in start(), so completing early is safe once getCharacter confirms
--- it. Falls through to vanilla when start() hit its 2-tile early return and never entered.
+-- Vanilla requires the player within 2 tiles of "outside", but clips play at "inside".
+local enter_isValid = ISEnterVehicle.isValid
+function ISEnterVehicle:isValid()
+	if self.scClipStart then return self.vehicle:getCharacter(self.seat) == self.character end
+	return enter_isValid(self)
+end
+
+-- The seat is already taken by vehicle:enter() in start(), so completing early is safe once
+-- getCharacter confirms it.
 local enter_update = ISEnterVehicle.update
 function ISEnterVehicle:update()
 	if FastCfg.instantEnter and self.vehicle:getCharacter(self.seat) == self.character then
+		self.character:SetVariable("bEnteringVehicle", "")
 		self.character:ClearVariable("EnterAnimationFinished")
 		self.character:ClearVariable("bEnteringVehicle")
 		self:forceComplete()
 		return
 	end
+	if self.scClipStart and isClipFinished(self, "EnterAnimationFinished") then
+		self.character:SetVariable("bEnteringVehicle", "")
+	end
 	enter_update(self)
 end
 
--- Exit is symmetric but vehicle:exit() lives in perform(), not start(), so the character is
--- still seated for the whole action. isValid already asserts a vehicle and a stopped one.
+local enter_stop = ISEnterVehicle.stop
+function ISEnterVehicle:stop()
+	self.character:SetVariable("bEnteringVehicle", "")
+	enter_stop(self)
+end
+
+local exit_start = ISExitVehicle.start
+function ISExitVehicle:start()
+	local character = self.character
+	local vehicle = character:getVehicle()
+	local clip = not FastCfg.instantExit and getDoorClip(vehicle, vehicle:getSeat(character)) or ""
+	character:ClearVariable("ExitAnimationFinished")
+	character:SetVariable("SCKCO_DoorClip", clip)
+	exit_start(self)
+	if clip ~= "" then self.scClipStart = getTimestampMs() end
+end
+
+-- vehicle:exit() lives in perform(), so the character is still seated for the whole action.
+-- isValid already asserts a vehicle and a stopped one.
 local exit_update = ISExitVehicle.update
 function ISExitVehicle:update()
 	if FastCfg.instantExit and self.character:getVehicle() then
@@ -130,7 +402,22 @@ function ISExitVehicle:update()
 		self:forceComplete()
 		return
 	end
+	if self.scClipStart then isClipFinished(self, "ExitAnimationFinished") end
 	exit_update(self)
+end
+
+local exit_stop = ISExitVehicle.stop
+function ISExitVehicle:stop()
+	self.character:SetVariable("bExitingVehicle", "")
+	exit_stop(self)
+end
+
+-- Clips are drawn in vehicle space, so the player's own heading can be stale by the time they step out.
+local exit_perform = ISExitVehicle.perform
+function ISExitVehicle:perform()
+	local forward = self.character:getVehicle():getForwardVector(Vector3f.new())
+	exit_perform(self)
+	self.character:setForwardDirection(forward:x(), forward:z())
 end
 
 
@@ -155,20 +442,23 @@ Events.OnSwitchVehicleSeat.Add(applySeatAnim)
 local SYNC_TICKS = 10
 local syncTick = 0
 local function syncAllSeatAnims()
-	syncTick = syncTick + 1
-	if syncTick < SYNC_TICKS then return end
-	syncTick = 0
+	syncTick = (syncTick + 1) % SYNC_TICKS
 
 	if isClient() then
 		local players = getOnlinePlayers()
 		for i = 0, players:size() - 1 do
-			syncSeatAnim(players:get(i))
+			local player = players:get(i)
+			fitClipToGround(player)
+			if syncTick == 0 then syncSeatAnim(player) end
 		end
 		return
 	end
 	for i = 0, getNumActivePlayers() - 1 do
 		local player = getSpecificPlayer(i)
-		if player then syncSeatAnim(player) end
+		if player then
+			fitClipToGround(player)
+			if syncTick == 0 then syncSeatAnim(player) end
+		end
 	end
 end
 Events.OnTick.Add(syncAllSeatAnims)
