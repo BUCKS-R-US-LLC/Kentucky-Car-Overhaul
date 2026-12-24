@@ -24,11 +24,11 @@ local function onTick()
             pending[vehicle] = ticks - 1
         end
     end
-    if next(pending) == nil then Events.OnTick.Remove(onTick) end
+    if table.isempty(pending) then Events.OnTick.Remove(onTick) end
 end
 
 local function queueRefresh(vehicle)
-    if next(pending) == nil then Events.OnTick.Add(onTick) end
+    if table.isempty(pending) then Events.OnTick.Add(onTick) end
     pending[vehicle] = REFRESH_DELAY
 end
 
