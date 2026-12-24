@@ -220,12 +220,16 @@ local function lookupByScript(map, scriptName)
 	end
 end
 
--- The world position includes live suspension travel. 2.44949 is one floor in vehicle units;
--- 0.02 is the gap between the render origins of vehicles (0.70) and characters on foot (0.72).
+-- Seat height above the road in clip units, including live suspension travel. getPassengerPositionWorldPos snaps z to
+-- the floor, so this goes through getWorldPos, whose z is origin height in floors plus local height in vehicle units.
+-- 2.44949 is one floor in vehicle units; 0.02 is the gap between the render origins of vehicles (0.70) and characters on foot (0.72).
 local function getSeatHeight(vehicle, insidePos)
-	local world = vehicle:getPassengerPositionWorldPos(insidePos, Vector3f.new())
+	local seat = insidePos:getOffset()
+	local position = Vector3f.new(vehicle:getScript():getModel():getOffset()):add(seat:x(), seat:y(), seat:z())
+	local originZ = vehicle:getWorldPos(Vector3f.new(), Vector3f.new()):z()
+	local seatY = vehicle:getWorldPos(position, position):z() - originZ
 	local floor = math.floor(vehicle:getZ() + 0.05)
-	return ((world:z() - floor) * 2.44949 + 0.02) / CLIP_UNIT
+	return ((originZ - floor) * 2.44949 + seatY + 0.02) / CLIP_UNIT
 end
 
 -- Clips carry the body from the ground to the "inside" position. +x is the left side, +z is forward.
