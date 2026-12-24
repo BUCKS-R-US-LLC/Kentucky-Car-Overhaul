@@ -266,20 +266,9 @@ end
 
 local HYDRANT_SPRITE = "street_decoration_01_12"
 
--- FLAG: no direct isWaterOn() exists; prefer it if the build exposes it, else fall back to the
--- sandbox water-shutoff day vs world age (approximate). Verify this against your build.
--- Vanilla-like square power check with graceful fallback.
---   A) real per-square getter when exposed (haveElectricity/hasElectricity),
---   B) mains-on proxy (grid still on) as world-clock fallback,
---   C) an active SCKCO generator whose anchor square is within vanilla generator range of sq
---      (20 tiles horiz, +/-3 z). Any hit powers the square.
+-- Same grid test the engine uses; it includes the "months since the apocalypse" offset.
 local function genElectricityOn()
-    local w = getWorld()
-    if w and w.isElectricityOn then return w:isElectricityOn() end
-    local shut = SandboxVars and SandboxVars.ElecShutModifier
-    if shut == nil then return true end
-    if shut < 0 then return false end
-    return (getGameTime():getWorldAgeHours() / 24.0) < shut
+    return getSandboxOptions():doesPowerGridExist()
 end
 
 local function squarePoweredByOurGenerator(sq)
@@ -311,13 +300,9 @@ local function squarePowered(sq)
     return objectPowered(nil, sq)
 end
 
+-- Same comparison IsoObject makes for plumbed water.
 local function mainsWaterOn()
-    local w = getWorld()
-    if w and w.isWaterOn then return w:isWaterOn() end
-    local shut = SandboxVars and SandboxVars.WaterShutModifier
-    if shut == nil then return true end
-    if shut < 0 then return false end
-    return (getGameTime():getWorldAgeHours() / 24.0) < shut
+    return getGameTime():getWorldAgeDaysSinceBegin() < getSandboxOptions():getWaterShutModifier()
 end
 
 local function hydrantNear(vehicle)

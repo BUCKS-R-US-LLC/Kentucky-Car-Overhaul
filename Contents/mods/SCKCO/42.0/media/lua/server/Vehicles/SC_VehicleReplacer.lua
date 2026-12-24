@@ -285,8 +285,13 @@ local function regionalEngine(town, color)
 	if pool then return vehicle(pool[color or (ZombRand(2) + 1)], 100) end
 end
 
+-- Skin 0 is the only unmarked livery.
+local function unmarkedEngine()
+	return { vehicleName = ZombRand(2) == 0 and "Base.SC_HahnPumper_Red" or "Base.SC_HahnPumper_Yellow", skinIndexes = 0 }
+end
+
 local function localEngine(v, name)
-	if name == "Base.PickUpVanLightsFire" then return regionalEngine(vehicleTown(v)) end
+	if name == "Base.PickUpVanLightsFire" then return regionalEngine(vehicleTown(v)) or unmarkedEngine() end
 	-- Traffic jams use the two generic Hahn entries. Leave unassigned areas unmarked.
 	local color
 	if name == "Base.SC_HahnPumper_Red" then color = 1
@@ -303,7 +308,7 @@ local function localBrushTruck(v, name)
 	local fire = name == "Base.PickUpTruckLightsFire"
 	if not fire and name ~= "Base.SC_MazdaB2000" and name ~= "Base.PickUpTruck" then return end
 	local town = vehicleTown(v)
-	if not town then return end
+	if not town then return fire and unmarkedEngine() or nil end
 	if not fire then
 		if town ~= "WestPoint" and town ~= "Muldraugh" then return end
 		if ZombRand(100) >= 2 then return end
@@ -315,7 +320,8 @@ local function localBrushTruck(v, name)
 	if not fire and ZombRand(3) == 0 then
 		return regionalEngine(town)
 	end
-	if town == "Louisville" then return end
+	-- Louisville has no brush truck livery.
+	if town == "Louisville" then return regionalEngine(town) end
 	local id = "Base.SC_DodgeM880_Fire_Muldraugh"
 	if town ~= "Muldraugh" then
 		local color = brushColors[1 + ZombRand(#brushColors)]

@@ -200,6 +200,7 @@ module Base
 
         part DoorFrontRight
         {
+            area = DoorFrontRight,
             model Default
             {
                 file = SC_MediumLivestockFrontRightDoor,
@@ -250,7 +251,7 @@ module Base
 
             itemType = SCKCO.TrailerWindowSC,
             category = SCUCKwindows,
-            area = SeatFrontRight,
+            area = DoorFrontRight,
         }
 
         part WindowFrontLeft
@@ -264,11 +265,12 @@ module Base
 
             itemType = SCKCO.TrailerWindowSC,
             category = SCUCKwindows,
-            area = SeatFrontLeft,
+            area = TireFrontLeft,
         }
 
         part Windshield
         {
+            area = TireFrontLeft,
             model windshieldFront
             {
                 file = SC_MediumLivestockWindshield,

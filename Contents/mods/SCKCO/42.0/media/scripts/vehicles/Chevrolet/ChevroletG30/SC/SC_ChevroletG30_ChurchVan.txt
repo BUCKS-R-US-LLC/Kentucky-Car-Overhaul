@@ -644,7 +644,7 @@ module Base
 
 			category = SCUCKwindows,
 			itemType = SCKCO.ChevyG30WindowSC,
-			area = SeatMiddleLeft,
+			area = SeatFrontLeft,
 		}
 
 		part WindowMiddleRight
@@ -663,6 +663,11 @@ module Base
 			category = SCUCKwindows,
 			itemType = SCKCO.ChevyG30WindowSC,
 			area = SeatRearRight,
+
+			table install
+			{
+				requireInstalled = DoorRearRight,
+			}
 		}
 
 		part WindowRearRight
@@ -821,6 +826,11 @@ module Base
 			}
 
 			itemType = SCKCO.ChevyG30DoorSC,
+
+			table uninstall
+			{
+				requireUninstalled = WindowMiddleRight,
+			}
 		}
 
 		part SCArmorRearRightWindow

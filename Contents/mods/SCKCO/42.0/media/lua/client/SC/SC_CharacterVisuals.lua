@@ -19,7 +19,8 @@ charVis.addToItemTypes("Base.Bag_Schoolbag", "Base.Bag_ALICEpack_Army")
 --adds 'Bag_ALICEpack_Army' as an exception, to be replaced with nothing.
 charVis.addToItemTypes("Base.Bag_ALICEpack_Army")
 
-charVis.addBodyLocations("Back")
+--takes an ItemBodyLocation, not a string
+charVis.addBodyLocations(ItemBodyLocation.BACK)
 --]]
 
 ---Instead use the following three functions:
@@ -44,7 +45,7 @@ end
 
 characterVisualHandler.hairTypes = {["MohawkSpike"]="MohawkFlat",["MohawkFan"]="MohawkFlat"}
 characterVisualHandler.itemTypes = {}
-characterVisualHandler.bodyLocations = {["Back"]=true}
+characterVisualHandler.bodyLocations = {[ItemBodyLocation.BACK]=true}
 
 --- This is a backend function - ignore this for patches
 function characterVisualHandler.addToExceptions(exceptionsList, original, alternative)

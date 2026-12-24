@@ -27,6 +27,14 @@ module Base
 		boneWeight = RearSlideDoorBone 1.0,
 	}
 
+	model SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedFront
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|RearSlidingWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
+	}
+
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedFront
 	{
 		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedFront|FrontLeftSeat_obj,
@@ -637,6 +645,30 @@ module Base
 		template = Window/part/WindowFrontRight,
 		template = Window/part/WindowRearRight,
 
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedFront,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
 		part WindowFrontRight
 		{
 			model windowFR
@@ -949,6 +981,14 @@ module Base
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedRear
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRear|RearSlidingWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedRear
@@ -1561,6 +1601,30 @@ module Base
 		template = Window/part/WindowFrontRight,
 		template = Window/part/WindowRearRight,
 
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedRear,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
 		part WindowFrontRight
 		{
 			model windowFR
@@ -1873,6 +1937,14 @@ module Base
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedLeft
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedLeft|RearSlidingWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedLeft
@@ -2485,6 +2557,30 @@ module Base
 		template = Window/part/WindowFrontRight,
 		template = Window/part/WindowRearRight,
 
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedLeft,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
 		part WindowFrontRight
 		{
 			model windowFR
@@ -2797,6 +2893,14 @@ module Base
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedRight
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRight|RearSlidingWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedRight
@@ -3409,6 +3513,30 @@ module Base
 		template = Window/part/WindowFrontRight,
 		template = Window/part/WindowRearRight,
 
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedRight,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
+
 		part WindowFrontRight
 		{
 			model windowFR
@@ -3721,6 +3849,14 @@ module Base
 		static = TRUE,
 		scale = 1,
 		boneWeight = RearSlideDoorBone 1.0,
+	}
+
+	model SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedRoof
+	{
+		mesh = vehicles/Wrecks/Vehicle_G30VanBox_SC_SmashedRoof|RearSlidingWindow_obj,
+		shader = sckco_vehicle_glass_multiuv,
+		static = TRUE,
+		scale = 1,
 	}
 
 	model SC_ChevroletG30BoxVan_G30VanBoxDriver_SmashedRoof
@@ -4332,6 +4468,30 @@ module Base
 		template = Window/part/WindowFrontLeft,
 		template = Window/part/WindowFrontRight,
 		template = Window/part/WindowRearRight,
+
+		part WindowRearRight
+		{
+			model windowRR
+			{
+				file = SC_ChevroletG30BoxVan_G30VanBoxSlidingWindow_SmashedRoof,
+			}
+
+			window
+			{
+				openable = false,
+			}
+
+			parent =,
+
+			table install
+			{
+				requireInstalled =,
+			}
+
+			category = SCUCKwindows,
+			area = SeatFrontRight,
+			itemType = SCKCO.ChevyG30WindowSC,
+		}
 
 		part WindowFrontRight
 		{

@@ -334,8 +334,9 @@ function ISSCKCORepairPart:perform()
     ISBaseTimedAction.perform(self)
 end
 
--- materials burn whether the repair succeeds or fails
+-- materials burn whether the repair succeeds or fails. The server only runs complete(), so it revalidates here.
 function ISSCKCORepairPart:complete()
+    if not self:isValid() then return false end
     local item = self.part:getInventoryItem()
     if item == nil then return false end
     AR.profiles[self.cls].consume(self.character, self.part, item)
@@ -361,12 +362,26 @@ local benchCategories = { VehicleMaintenance = true, VehicleArmor = true }
 -- material inputs that share the part display category
 local benchMaterials = { ["SCKCO.TirePatchKit"] = true }
 
+local function isBenchPart(item)
+    return benchCategories[item:getDisplayCategory()] and not benchMaterials[item:getFullType()]
+end
+
+-- OnTest runs per candidate input, before anything is consumed: unrepairable parts never qualify
+local function benchTest(item, character, cls)
+    if not isBenchPart(item) then return true end
+    return enabled() and AR.getBlockReason(character, cls, item, item, false) == nil
+end
+
+SCKCORepairOnTest = SCKCORepairOnTest or {}
+function SCKCORepairOnTest.armor(item, character) return benchTest(item, character, "armor") end
+function SCKCORepairOnTest.tire(item, character) return benchTest(item, character, "tire") end
+
 local function benchRepair(craftRecipeData, character, cls)
     local inputs = craftRecipeData:getAllInputItems()
     local item
     for i = 0, inputs:size() - 1 do
         local candidate = inputs:get(i)
-        if benchCategories[candidate:getDisplayCategory()] and not benchMaterials[candidate:getFullType()] then item = candidate break end
+        if isBenchPart(candidate) then item = candidate break end
     end
     if item == nil then error("[SCKCO PartRepair] bench recipe has no vehicle part input for " .. cls) end
     if not enabled() then return AR.notify(character, "IGUI_SCKCO_RepairDisabled", 255, 160, 60) end

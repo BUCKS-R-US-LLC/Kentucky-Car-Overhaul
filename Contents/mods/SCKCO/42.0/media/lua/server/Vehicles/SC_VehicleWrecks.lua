@@ -1,5 +1,5 @@
 -- Wrecked variants: SC-marked vehicle scripts named "<Base>Smashed<Front|Rear|Left|Right|Roof>"
--- (as written by sc_wreckgen.py) is picked up at boot; no per-vehicle Lua needed.
+-- (as written by sc_wreckgen.py) is picked up when this file loads; no per-vehicle Lua needed.
 -- The SCWreck part (declared last in each wreck script) never lets the engine start and
 -- re-damages the impact zone after every other part's create has run.
 -- Doors/trunk on the impact side are jammed shut: tied to the installed item, so uninstalling
@@ -266,28 +266,16 @@ function SCWrecks.Discover()
 	print("SCWrecks: registered wrecks for " .. n .. " vehicle(s)")
 end
 
--- Every door/trunk open (outside, inside, entering a seat, mechanics panel) goes through
--- ISOpenVehicleDoor, which is validated on the client and again on the server.
-function SCWrecks.HookDoors()
-	-- Not defined on a dedicated server in builds where the action is client-only.
-	if not ISOpenVehicleDoor then
-		return
-	end
-	local isValid = ISOpenVehicleDoor.isValid
-	function ISOpenVehicleDoor:isValid()
-		local part = self.part or (self.seat and self.vehicle:getPassengerDoor(self.seat))
-		if part and SCWrecks.IsJammed(part, self.vehicle) then
-			if not self.scJamNoted and self.character and not isServer() then
-				self.character:setHaloNote(getText("IGUI_SCWreck_Jammed"), 255, 110, 110, 300)
-				self.scJamNoted = true
-			end
-			return false
-		end
-		return isValid(self)
+-- The client blocks jammed doors in ISOpenVehicleDoor.isValid (SC_VehicleWrecksClient.lua), but the
+-- server only ever runs complete(), so the jam is enforced there as well.
+if isServer() then
+	local complete = ISOpenVehicleDoor.complete
+	function ISOpenVehicleDoor:complete()
+		if self.part and SCWrecks.IsJammed(self.part, self.vehicle) then return false end
+		return complete(self)
 	end
 end
 
--- Deferred to OnGameBoot so scripts, timed actions and vanilla distribution tables are loaded
--- regardless of file order.
-Events.OnGameBoot.Add(SCWrecks.Discover)
-Events.OnGameBoot.Add(SCWrecks.HookDoors)
+-- Runs at load: scripts and shared Lua are already in place, and in single player OnGameBoot has
+-- fired before lua/server is loaded.
+SCWrecks.Discover()

@@ -160,11 +160,14 @@ end
 -- SCKCO_FluidXfer (container <-> tank) is defined in SC_VehicleStations_Core.lua (shared).
 
 
+-- the action only accepts items in the main inventory, so pull them out of bags and trunks first
 local function onDraw(player, vehicle, item)
+    ISInventoryPaneContextMenu.transferIfNeeded(player, item)
     ISTimedActionQueue.add(SCKCO_FluidXfer:new(player, vehicle, item, true))
 end
 
 local function onFill(player, vehicle, item)
+    ISInventoryPaneContextMenu.transferIfNeeded(player, item)
     ISTimedActionQueue.add(SCKCO_FluidXfer:new(player, vehicle, item, false))
 end
 
