@@ -1994,6 +1994,7 @@ addEntry("SC_MediumEnclosedTrailer", Std, { DIY, PackRat, Camper })
 addEntry("SC_MediumLivestockTrailer", Std, { Farmer })
 
 distributionTable["SC_ChevroletK10_McCoy"]            = { Normal = VehicleDistributions.SC_McCoy }
+distributionTable["SC_DodgePowerWagon_McCoy"]         = { Normal = VehicleDistributions.SC_McCoy }
 distributionTable["SC_ChevroletG30_KnoxDisti"]        = { Normal = VehicleDistributions.SC_WorkTruck }
 distributionTable["SC_ChevroletG30_PennHam"]          = { Normal = VehicleDistributions.SC_WorkTruck }
 distributionTable["SC_FordF700DumpTruck"]             = { Normal = VehicleDistributions.SC_WorkTruck }
