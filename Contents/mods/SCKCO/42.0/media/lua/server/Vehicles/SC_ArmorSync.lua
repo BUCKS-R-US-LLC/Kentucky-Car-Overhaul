@@ -27,7 +27,7 @@ local function watch(vehicle, prior)
             current[plate] = (prior and prior[plate]) or { parent = plate:getParent() }
         end
     end
-    return next(current) and current or nil
+    return not table.isempty(current) and current or nil
 end
 
 local function update(vehicle, plates)
@@ -52,9 +52,9 @@ Events.OnTick.Add(function()
         local cell = getCell()
         if not cell then return end
         local nextSet = {}
-        local vehicles = cell:getVehicles()
-        for i = 0, vehicles:size() - 1 do
-            local vehicle = vehicles:get(i)
+        local vehicles = cell:getVehicles():iterator()
+        while vehicles:hasNext() do
+            local vehicle = vehicles:next()
             if vehicle:getSquare() then nextSet[vehicle] = watch(vehicle, tracked[vehicle]) end
         end
         tracked = nextSet

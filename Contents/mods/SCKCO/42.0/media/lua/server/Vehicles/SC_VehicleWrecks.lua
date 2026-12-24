@@ -224,7 +224,7 @@ function SCWrecks.Register(base, sides)
 	for side in pairs(sides or {}) do
 		if SCWrecks.Profiles[side] then supportedSides[side] = true end
 	end
-	if not next(supportedSides) then return end
+	if table.isempty(supportedSides) then return end
 
 	if supportedSides.Front and supportedSides.Rear and supportedSides.Left and supportedSides.Right then
 		SmashedCarDefinitions.cars[base] = {
