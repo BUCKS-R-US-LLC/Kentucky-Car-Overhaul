@@ -47,3 +47,72 @@ function ISVehicleDashboard:render()
 
     ISVehicleDashboard_render(self)
 end
+
+-- Seated character depth.
+-- BaseVehicle:getPassengerPositionWorldPos() floors Z, and ModelSlotRenderData derives the character's
+-- depth from that Z while the vehicle's depth uses its physics height. Occupants get sorted behind the body.
+-- The real seat height is applied only while the world renders: IsoZombie rejects attacks at a Z delta >= 0.2.
+local LEVEL_HEIGHT = 2.44949 -- physics units per floor level
+local seatPos = Vector3f.new()
+local seated, simZ, drawZ = {}, {}, {}
+local seatedCount = 0
+
+local function raiseToSeat(player)
+    local vehicle = player and player:getVehicle()
+    if not vehicle then return end
+
+    local seat = vehicle:getSeat(player)
+    if seat < 0 or not vehicle:showPassenger(seat) then return end
+
+    vehicle:getPassengerLocalPos(seat, seatPos)
+    vehicle:getWorldPos(seatPos, seatPos)
+
+    -- getWorldPos() returns Z as levels + unscaled local height
+    local vehicleZ = vehicle:getDebugZ()
+    local seatZ = vehicleZ + (seatPos:z() - vehicleZ) / LEVEL_HEIGHT
+
+    seatedCount = seatedCount + 1
+    seated[seatedCount] = player
+    simZ[seatedCount] = player:getZ()
+    player:setZ(seatZ)
+    drawZ[seatedCount] = player:getZ()
+end
+
+local function applySeatDepth()
+    if seatedCount > 0 then return end
+
+    if isClient() then
+        local players = getOnlinePlayers()
+        for i = 0, players:size() - 1 do
+            raiseToSeat(players:get(i))
+        end
+        return
+    end
+
+    for i = 0, getNumActivePlayers() - 1 do
+        raiseToSeat(getSpecificPlayer(i))
+    end
+end
+
+local function restoreSeatDepth()
+    for i = 1, seatedCount do
+        local player = seated[i]
+        -- a differing Z was set by something else after the raise, keep it
+        if player:getZ() == drawZ[i] then player:setZ(simZ[i]) end
+        seated[i] = nil
+    end
+    seatedCount = 0
+end
+
+-- fires before the world update when running, and in place of it when paused
+local function onTickEvenPaused()
+    if isGamePaused() then
+        applySeatDepth()
+    else
+        restoreSeatDepth()
+    end
+end
+
+Events.OnTick.Add(applySeatDepth)
+Events.OnTickEvenPaused.Add(onTickEvenPaused)
+Events.OnPreUIDraw.Add(restoreSeatDepth)
